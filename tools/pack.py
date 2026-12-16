@@ -21,17 +21,23 @@ def pack(world, max_w=1024):
             shutil.copy2(p, os.path.join(dst, f))
             if f == 'cover.png':   # lock-screen artwork wants something bigger; nearest-neighbour keeps it crisp
                 im = Image.open(p).convert('RGB'); im.resize((im.width * 3, im.height * 3), Image.NEAREST).save(os.path.join(dst, 'cover_480.png'), optimize=True)
+                # list thumbnail, shown 1:1: averaged down, then snapped back onto the cover's own colours
+                pal = im.quantize(colors=24, dither=Image.NONE)
+                im.resize((80, 80), Image.BOX).quantize(palette=pal, dither=Image.NONE).convert('RGB').save(os.path.join(dst, 'cover_80.png'), optimize=True)
     sdir = os.path.join(src, "sprites")
     if not os.path.isdir(sdir): return
     names = sorted(f[:-4] for f in os.listdir(sdir) if f.endswith(".png"))
     ims = {n: Image.open(os.path.join(sdir, n + ".png")).convert("RGBA") for n in names}
     order = sorted(names, key=lambda n: (-ims[n].height, n))
-    x = y = row = 0; pos = {}; W = 0
-    for n in order:
-        im = ims[n]
-        if x + im.width + 1 > max_w: x = 0; y += row + 1; row = 0
-        pos[n] = (x, y); x += im.width + 1; row = max(row, im.height); W = max(W, x)
-    H = y + row
+    def layout(mw):
+        x = y = row = 0; pos = {}; W = 0
+        for n in order:
+            im = ims[n]
+            if x + im.width + 1 > mw: x = 0; y += row + 1; row = 0
+            pos[n] = (x, y); x += im.width + 1; row = max(row, im.height); W = max(W, x)
+        return pos, W, y + row
+    pos, W, H = layout(max_w)
+    if H > 2048: pos, W, H = layout(2048)   # big worlds: stay inside 2048x2048 where possible
     pot = lambda v: 1 << (max(1, v) - 1).bit_length()
     atlas = Image.new("RGBA", (pot(W), pot(H)), (0, 0, 0, 0))
     frames = {}; anims = {}

@@ -38,6 +38,9 @@ function fitLanding() {
   // the lettering too: as large as fits, on whole device pixels
   const room = Math.min(w - 56, 400, h * 0.5), ls = Math.max(1, Math.floor((room / 200) * dpr)) / dpr;
   document.documentElement.style.setProperty('--logo-w', `${200 * ls}px`);
+  // the list header: the same lettering, sized so five songs still fit underneath
+  const hs = Math.max(1, Math.floor(Math.min((w - 132) / 200, (h * 0.15) / 120) * dpr)) / dpr;
+  document.documentElement.style.setProperty('--head-logo-w', `${200 * hs}px`);
 }
 fitLanding(); window.addEventListener('resize', fitLanding);
 
@@ -46,8 +49,8 @@ async function boot() {
   screen('boot');
   try { await vault.load(); } catch (e) { screen('gate'); $('#gate-msg').textContent = navigator.onLine === false ? 'OFFLINE — CONNECT ONCE TO OPEN THE VAULT' : 'THE VAULT IS NOT ONLINE YET'; $('#gate-form button').disabled = true; return; }
   if (vault.isOpen) {
-    // no passphrase: the landing screen is just a title card with one button
-    try { await vault.openPublic(); document.documentElement.dataset.open = '1'; $('#gate-form button span').textContent = 'ENTER'; screen('gate'); return; } catch { /* fall through to the passphrase */ }
+    // no passphrase: straight to the songs
+    try { await vault.openPublic(); document.documentElement.dataset.open = '1'; return enter(false); } catch { /* fall through to the passphrase */ }
   }
   if (await vault.resume()) return enter(false);
   screen('gate');
@@ -55,7 +58,6 @@ async function boot() {
 }
 $('#gate-form').addEventListener('submit', async (e) => {
   e.preventDefault();
-  if (document.documentElement.dataset.open) return enter(false);
   const input = $('#pass'), msg = $('#gate-msg'), pass = input.value;
   if (!pass.trim()) return;
   msg.textContent = 'TURNING THE LOCK…'; input.blur();
@@ -69,41 +71,87 @@ function enter(fresh) {
   renderTracks();
   $('#vault').hidden = false;
   $('#vault-rev').textContent = `${vault.tracks.length} RECORDINGS · REV ${vault.index.rev}`;
-  screen('vault');
+  screen('vault'); fitList();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitList);
   if (navigator.serviceWorker && navigator.serviceWorker.controller) navigator.serviceWorker.controller.postMessage({ type: 'media-keep', files: vault.mediaFiles() });
   if (fresh) toast('VAULT OPEN');
 }
 
-// ---------- track list ----------
+// ---------- track list: one row per song, all on screen at once ----------
 function renderTracks() {
   const ol = $('#tracks'); ol.textContent = '';
   vault.tracks.forEach((t, i) => {
     const li = document.createElement('li');
     li.className = 'card'; li.dataset.theme = t.theme; li.dataset.i = i; li.style.setProperty('--i', i);
-    const notes = t.notes ? `<p class="card-notes"></p>` : '';
     li.innerHTML = `
-      <header class="card-head"><span class="card-no">${pad2(i + 1)}</span><h2 class="card-title"></h2></header>
-      <button class="card-cover" aria-label="Open ${i + 1}" style="background-image:url('${BASE}art/${t.theme}/cover.png')"></button>
-      <div class="card-info">
-        <p class="card-meta"><b>${fmt(t.duration)}</b> · ${(t.version || 'v1').toUpperCase()}<br>${fmtDate(t.updated)}</p>
-        ${notes}
-        <div class="card-actions">
-          <button class="plate play" aria-label="Play"><i class="ic ic-play"></i></button>
-          <button class="plate dl" aria-label="Download"><i class="ic ic-download"></i></button>
-        </div>
-      </div>`;
+      <button class="card-main">
+        <span class="card-cover" style="background-image:url('${BASE}art/${t.theme}/cover_80.png')"><i class="ic ic-play"></i></span>
+        <span class="card-text">
+          <span class="card-meta"><b class="card-no">${pad2(i + 1)}</b><span class="card-state"></span></span>
+          <span class="card-title"></span>
+        </span>
+      </button>
+      <button class="dl"><i class="ic ic-download"></i></button>`;
     $('.card-title', li).textContent = t.title;
-    if (t.notes) $('.card-notes', li).textContent = t.notes;
-    $('.card-cover', li).setAttribute('aria-label', `Play ${t.title} and open the visualizer`);
-    $('.play', li).setAttribute('aria-label', `Play ${t.title}`);
+    $('.card-main', li).setAttribute('aria-label', `Play ${t.title}`);
     $('.dl', li).setAttribute('aria-label', `Download ${t.title}`);
-    $('.card-cover', li).addEventListener('click', (e) => { if (player.index !== i) player.play(i); else if (!player.playing) player.toggle(); openStage(e.currentTarget); });
-    $('.play', li).addEventListener('click', () => { if (player.index === i) player.toggle(); else player.play(i); });
+    // one tap: the song starts and its world opens
+    $('.card-main', li).addEventListener('click', () => { if (player.index !== i) player.play(i); else if (!player.playing) player.toggle(); openStage($('.card-cover', li)); });
     $('.dl', li).addEventListener('click', (e) => download(t, e.currentTarget));
     ol.appendChild(li);
   });
   syncUI();
 }
+// Fit the rows to the screen: covers and titles land on whole device pixels at the largest size that fits.
+const measure = document.createElement('canvas').getContext('2d');
+function fitList() {
+  const ol = $('#tracks'), li = ol.firstElementChild;
+  if (!li || $('#vault').hidden) return;
+  const dpr = window.devicePixelRatio || 1, root = document.documentElement.style;
+  const h = li.clientHeight;                                       // inside the row's frame
+  root.setProperty('--cover-w', `${h}px`);
+  root.setProperty('--cover-px', `${(80 * Math.max(1, Math.ceil((h * dpr) / 80 - 0.01))) / dpr}px`);
+  const box = $('.card-text', li), tw = box.clientWidth - 4, th = h - 16 - 5 - 6;
+  if (tw <= 0) return;
+  measure.font = '32px VDisplay';
+  const em = (t) => measure.measureText(t).width / 32;
+  const titles = vault.tracks.map((t) => t.title.trim().split(/\s+/));
+  // where a title breaks at a given size: 0 = one line, n = after n words, -1 = does not fit.
+  // Two-line titles must be reasonably balanced — no single stranded letter.
+  const split = (ws, px, balance) => {
+    if (em(ws.join(' ')) * px <= tw) return 0;
+    if (px * 2 > th) return -1;
+    let best = -1, bestW = Infinity;
+    for (let i = 1; i < ws.length; i++) {
+      const a = em(ws.slice(0, i).join(' ')), b = em(ws.slice(i).join(' ')), m = Math.max(a, b);
+      if (m * px <= tw && Math.min(a, b) / m >= balance && m < bestW) { best = i; bestW = m; }
+    }
+    return best;
+  };
+  let px = 16, cuts = titles.map((ws) => Math.max(0, split(ws, 16, 0)));
+  for (let k = Math.floor((32 * dpr) / 16); k >= 1; k--) {
+    const c = (16 * k) / dpr; if (c < 16) break;
+    const at = titles.map((ws) => split(ws, c, 0.42));
+    if (at.every((n) => n >= 0)) { px = c; cuts = at; break; }
+  }
+  root.setProperty('--title-px', `${px}px`);
+  ol.querySelectorAll('.card-title').forEach((el, i) => {
+    const ws = titles[i], n = cuts[i]; el.textContent = '';
+    if (!n) { el.textContent = ws.join(' '); return; }
+    el.append(ws.slice(0, n).join(' '), document.createElement('br'), ws.slice(n).join(' '));
+  });
+}
+// the title over the picture: one line, as large as fits
+function fitHudName() {
+  const el = $('.hud-name'), w = $('.hud-title').clientWidth; if (!w || !el.textContent) return;
+  measure.font = '32px VDisplay';
+  const full = measure.measureText(el.textContent).width / 32, dpr = window.devicePixelRatio || 1;
+  let px = 16;
+  for (let k = Math.floor((32 * dpr) / 16); k >= 1; k--) { const c = (16 * k) / dpr; if (c < 16) break; if (full * c <= w) { px = c; break; } }
+  el.style.fontSize = `${px}px`;
+}
+window.addEventListener('resize', fitList);
+if (window.visualViewport) window.visualViewport.addEventListener('resize', fitList);
 
 // ---------- downloads ----------
 const ready = new Map(); // track id -> File waiting for a second tap (iOS home-screen app needs a gesture)
@@ -134,24 +182,26 @@ function syncUI() {
   const t = player.track, playing = player.playing, busy = player.loading;
   document.querySelectorAll('.card').forEach((c) => {
     const cur = +c.dataset.i === player.index;
-    c.classList.toggle('current', cur); c.classList.toggle('paused', cur && !playing);
-    $('.play .ic', c).className = `ic ${cur && (playing || busy) ? 'ic-pause' : 'ic-play'}`;
+    c.classList.toggle('current', cur); c.classList.toggle('paused', cur && !playing && !busy);
+    const tr = vault.tracks[+c.dataset.i];
+    $('.card-state', c).textContent = cur ? (busy ? 'LOADING' : playing ? 'PLAYING' : 'PAUSED') : `${fmt(tr.duration)} · ${(tr.version || 'v1').toUpperCase()}`;
   });
   const icon = `ic ${playing || busy ? 'ic-pause' : 'ic-play'}`;
   $('#mini-play .ic').className = icon; $('#btn-play .ic').className = icon;
   for (const id of ['#mini-play', '#btn-play']) $(id).setAttribute('aria-label', playing ? 'Pause' : 'Play');
   $('#mini').hidden = !t;
+  if (app.classList.contains('has-mini') !== !!t) { app.classList.toggle('has-mini', !!t); fitList(); }
   $('#btn-loop').setAttribute('aria-pressed', String(!!settings.loop));
   if (!t) return;
   const theme = t.theme;
   $('#mini').dataset.theme = theme; $('#stage').dataset.theme = theme;
-  $('.mini-cover').style.backgroundImage = `url('${BASE}art/${theme}/cover.png')`;
+  $('.mini-cover').style.backgroundImage = `url('${BASE}art/${theme}/cover_80.png')`;
   $('.mini-title').textContent = t.title;
   $('.mini-sub').textContent = busy ? `LOADING ${Math.round(player.loadProgress * 100)}%` : `${fmt(player.time())} / ${fmt(player.duration)}`;
   $('.hud-no').textContent = `${pad2(player.index + 1)} / ${pad2(vault.tracks.length)}`;
-  $('.hud-name').textContent = t.title; $('.hud-ver').textContent = `${(t.version || 'v1').toUpperCase()} · ${fmtDate(t.updated)}`;
+  $('.hud-name').textContent = t.title; $('.hud-ver').textContent = `${(t.version || 'v1').toUpperCase()} · ${fmtDate(t.updated)}`; $('.hud-notes').textContent = t.notes || ''; fitHudName();
   $('#t-dur').textContent = fmt(player.duration);
-  $('#btn-prev').disabled = false; $('#btn-next').disabled = player.index >= vault.tracks.length - 1;
+  $('#btn-prev').disabled = false; $('#btn-next').disabled = $('#mini-next').disabled = player.index >= vault.tracks.length - 1;
   $('#stage').classList.toggle('loading', busy);
   $('#stage-load span').textContent = busy ? `LOADING ${Math.round(player.loadProgress * 100)}%` : '';
   syncTime();
@@ -165,7 +215,7 @@ function syncTime() {
   $('.scrub-fill').style.width = `${p * 100}%`; $('.scrub-knob').style.left = `${p * 100}%`;
   $('#t-now').textContent = fmt(t); $('#scrub').setAttribute('aria-valuenow', Math.round(p * 100)); $('#scrub').setAttribute('aria-valuetext', `${fmt(t)} of ${fmt(d)}`);
 }
-player.addEventListener('state', () => { syncUI(); wake(); });
+player.addEventListener('state', () => { syncUI(); wake(); if (stageOpen && !$('#stage').classList.contains('hud-off')) showHud(); });
 player.addEventListener('track', () => { syncUI(); if (stageOpen) loadWorld(); });
 player.addEventListener('progress', syncUI);
 player.addEventListener('time', syncTime);
@@ -182,7 +232,7 @@ function sizeCanvas() {
   c.style.width = `${w}px`; c.style.height = `${h}px`;
   if (viz) viz.resize();
 }
-window.addEventListener('resize', sizeCanvas);
+window.addEventListener('resize', () => { sizeCanvas(); fitHudName(); });
 window.addEventListener('orientationchange', () => setTimeout(sizeCanvas, 250));
 if (window.visualViewport) window.visualViewport.addEventListener('resize', sizeCanvas);
 
@@ -213,14 +263,15 @@ function openStage(fromEl) {
   if (fromEl) { const r = fromEl.getBoundingClientRect(), W = window.innerWidth, H = window.innerHeight; st.style.setProperty('--from-t', `${r.top}px`); st.style.setProperty('--from-l', `${r.left}px`); st.style.setProperty('--from-r', `${W - r.right}px`); st.style.setProperty('--from-b', `${H - r.bottom}px`); }
   st.hidden = false; st.classList.remove('closing'); st.classList.add('opening');
   setTimeout(() => st.classList.remove('opening'), 500);
-  screen('stage'); sizeCanvas(); loadWorld(); showHud(); wake();
+  screen('stage'); sizeCanvas(); fitHudName(); loadWorld(); showHud(); wake();
   history.pushState({ stage: 1 }, '');
+  try { if (!localStorage.getItem('viruette.hint')) { localStorage.setItem('viruette.hint', '1'); setTimeout(() => { if (stageOpen) toast('X OR SWIPE DOWN GOES BACK — THE SONG KEEPS PLAYING', 4200); }, 900); } } catch {}
 }
 function closeStage(fromPop) {
   if (!stageOpen) return;
   const st = $('#stage'); stageOpen = false;
-  const m = $('.mini-cover').getBoundingClientRect(), W = window.innerWidth, H = window.innerHeight;
-  screen('vault');
+  const W = window.innerWidth, H = window.innerHeight;
+  screen('vault'); fitList();
   const r = $('.mini-cover').getBoundingClientRect();
   st.style.setProperty('--from-t', `${(r.top || H - 70)}px`); st.style.setProperty('--from-l', `${r.left}px`); st.style.setProperty('--from-r', `${W - r.right}px`); st.style.setProperty('--from-b', `${H - r.bottom}px`);
   st.classList.remove('opening'); st.classList.add('closing');
@@ -230,12 +281,25 @@ function closeStage(fromPop) {
 }
 window.addEventListener('popstate', () => { if (!$('#sheet').hidden) return closeSheet(); closeStage(true); });
 
-function showHud() { $('#stage').classList.remove('hud-off'); clearTimeout(hudTimer); if (player.playing && $('#sheet').hidden) hudTimer = setTimeout(() => { if (player.playing && !scrubbing) $('#stage').classList.add('hud-off'); }, 4200); }
-$('#viz').addEventListener('click', () => { const st = $('#stage'); if (st.classList.contains('hud-off')) showHud(); else { st.classList.add('hud-off'); clearTimeout(hudTimer); } });
+// Controls settle after a few seconds, leaving the picture with just a way out (X) and a way on (next).
+function showHud() { $('#stage').classList.remove('hud-off'); clearTimeout(hudTimer); if (player.playing && $('#sheet').hidden) hudTimer = setTimeout(() => { if (player.playing && !scrubbing) $('#stage').classList.add('hud-off'); }, 5000); }
+{
+  // tap the picture: controls on/off · swipe down: back to the list · swipe sideways: next / previous song
+  const c = $('#viz'); let sx = 0, sy = 0, st0 = 0, swiped = false;
+  c.addEventListener('pointerdown', (e) => { sx = e.clientX; sy = e.clientY; st0 = performance.now(); swiped = false; });
+  c.addEventListener('pointerup', (e) => {
+    const dx = e.clientX - sx, dy = e.clientY - sy;
+    if (performance.now() - st0 > 800) return;
+    if (dy > 70 && dy > Math.abs(dx) * 1.5) { swiped = true; closeStage(); }
+    else if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) { swiped = true; if (dx < 0) player.next(); else player.prev(); showHud(); }
+  });
+  c.addEventListener('click', () => { if (swiped) { swiped = false; return; } const st = $('#stage'); if (st.classList.contains('hud-off')) showHud(); else { st.classList.add('hud-off'); clearTimeout(hudTimer); } });
+}
 $('.hud').addEventListener('pointerdown', showHud, true);
 $('#collapse').addEventListener('click', () => closeStage());
 $('#mini-open').addEventListener('click', (e) => openStage($('.mini-cover')));
 $('#mini-play').addEventListener('click', () => player.toggle());
+$('#mini-next').addEventListener('click', () => player.next());
 $('#btn-play').addEventListener('click', () => { player.toggle(); showHud(); });
 $('#btn-next').addEventListener('click', () => player.next());
 $('#btn-prev').addEventListener('click', () => player.prev());

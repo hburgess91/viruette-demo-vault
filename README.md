@@ -16,10 +16,17 @@ This repository is completely separate from Krelworld and shares nothing with it
 | Recordings | `media` branch → served at `/media/` | **Encrypted** files only. One commit, no history. |
 | Raw recordings, passphrase | `vault/` on your computer | Git-ignored. Never uploaded. |
 
+### Using it
+
+Tap a song: it starts playing and its animated world opens. On that screen **X** (or a swipe
+down) goes back to the list while the song keeps playing, **next** (or a swipe left) moves on,
+and a tap on the picture shows or hides the full controls — they also settle on their own after
+a few seconds, leaving only X and next. The list keeps a small player bar at the bottom.
+
 ### Access
 
-The vault is currently **open**: the landing screen is a title card with an ENTER button, and
-anyone who has the link can listen and download. Treat the link like the demos themselves.
+The vault is currently **open**: the link goes straight to the song list (all five on one
+screen), and anyone who has the link can listen and download. Treat the link like the demos themselves.
 
 The recordings are still stored in the vault's encrypted format (AES-256-GCM); in open mode the
 key is simply published alongside the track list, so this is packaging, not protection. It does
