@@ -1,0 +1,11 @@
+{
+ "id": "_calib/tired_backdrop_a",
+ "prompt": "Tall portrait night scene of a deserted futuristic coastal city seen from an empty elevated highway. Pastel violet sky with a huge pale moon and a strange ringed celestial body, glowing neon signs with abstract glyphs, apartment towers with scattered lit windows, the highway curving away toward a calm sea reflecting the lights, palm trees, nobody around. Dreamy, wistful, gently euphoric. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 384,
+ "h": 688,
+ "palette": "tired",
+ "no_background": false,
+ "seed": 12,
+ "images": 1,
+ "seconds": 88
+}

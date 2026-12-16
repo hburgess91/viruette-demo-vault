@@ -1,0 +1,9 @@
+node_modules
+dist
+vault/
+media/
+.env
+*.local
+.DS_Store
+__pycache__
+art/.cache/

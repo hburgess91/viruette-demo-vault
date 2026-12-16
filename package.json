@@ -1,0 +1,15 @@
+{
+  "name": "viruette-demo-vault",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "vault": "node tools/vault.mjs"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

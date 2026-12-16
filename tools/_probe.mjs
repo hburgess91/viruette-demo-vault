@@ -1,0 +1,14 @@
+import { spawnSync } from 'node:child_process';
+import fs from 'node:fs';
+import { analyze, packAnalysis, SR } from '../src/analysis/analyze.js';
+const [,, file, out, ...rest] = process.argv;
+const opts = Object.fromEntries(rest.map((a) => a.split('=')).map(([k, v]) => [k, +v]));
+const r = spawnSync('ffmpeg', ['-v', 'error', '-i', file, '-ac', '1', '-ar', String(SR), '-f', 'f32le', '-'], { maxBuffer: 1 << 30 });
+const pcm = new Float32Array(r.stdout.buffer, r.stdout.byteOffset, r.stdout.length >> 2);
+const t0 = Date.now();
+const res = analyze(pcm, { ...opts, debug: 1 });
+const m = res.meta;
+console.log(file, `${m.duration}s bpm=${m.bpm} grid=${JSON.stringify(m.grid)} down=${m.downbeat} peak=${m.peak} (${Date.now() - t0}ms)`);
+for (const s of m.sections) console.log(`  ${s.t0.toFixed(1).padStart(6)}-${s.t1.toFixed(1).padStart(6)} bars=${String(s.bars).padStart(2)} ${s.letter} ${s.kind.padEnd(5)} lvl=${s.level} loud=${s.loud} bright=${s.bright} bass=${s.bass} busy=${s.busy}`);
+console.log('  impacts', m.impacts.map((i) => `${i.t}(${i.s})`).join(' '), '| quiet', JSON.stringify(m.quiet), '| onsets', m.onsets.low.length / 2, m.onsets.mid.length / 2, m.onsets.high.length / 2);
+fs.writeFileSync(out, packAnalysis(res));
