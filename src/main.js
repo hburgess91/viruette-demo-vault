@@ -45,12 +45,17 @@ fitLanding(); window.addEventListener('resize', fitLanding);
 async function boot() {
   screen('boot');
   try { await vault.load(); } catch (e) { screen('gate'); $('#gate-msg').textContent = navigator.onLine === false ? 'OFFLINE — CONNECT ONCE TO OPEN THE VAULT' : 'THE VAULT IS NOT ONLINE YET'; $('#gate-form button').disabled = true; return; }
+  if (vault.isOpen) {
+    // no passphrase: the landing screen is just a title card with one button
+    try { await vault.openPublic(); document.documentElement.dataset.open = '1'; $('#gate-form button span').textContent = 'ENTER'; screen('gate'); return; } catch { /* fall through to the passphrase */ }
+  }
   if (await vault.resume()) return enter(false);
   screen('gate');
   if (!('ontouchstart' in window)) $('#pass').focus();
 }
 $('#gate-form').addEventListener('submit', async (e) => {
   e.preventDefault();
+  if (document.documentElement.dataset.open) return enter(false);
   const input = $('#pass'), msg = $('#gate-msg'), pass = input.value;
   if (!pass.trim()) return;
   msg.textContent = 'TURNING THE LOCK…'; input.blur();

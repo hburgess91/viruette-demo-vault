@@ -21,6 +21,9 @@ export class Vault {
     this.key = key;
     this.body.tracks.sort((a, b) => a.order - b.order);
   }
+  /** An open vault publishes its key with the track list: no passphrase is asked for. */
+  get isOpen() { return !!(this.index && this.index.open); }
+  async openPublic() { await this._open(vc.b64.from(this.index.open)); }
   /** Try the key remembered on this device. */
   async resume() {
     try { const s = localStorage.getItem(KEY_STORE); if (!s) return false; const { salt, k } = JSON.parse(s); if (salt !== this.index.kdf.salt) return false; await this._open(vc.b64.from(k)); return true; } catch { return false; }

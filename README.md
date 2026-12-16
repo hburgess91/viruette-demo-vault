@@ -4,7 +4,7 @@ A private listening room for unreleased Viruette demos: five songs, each with it
 audio-reactive pixel-art world. Built for a phone held upright.
 
 - **Band link:** `https://hburgess91.github.io/viruette-demo-vault/` (once Pages is switched on, see *First-time setup*)
-- **Access:** one shared passphrase. No accounts, nothing to install. "Add to Home Screen" turns it into an app.
+- **Access:** open — anyone with the link gets in. No passphrase, no accounts, nothing to install. "Add to Home Screen" turns it into an app.
 
 This repository is completely separate from Krelworld and shares nothing with it.
 
@@ -16,18 +16,24 @@ This repository is completely separate from Krelworld and shares nothing with it
 | Recordings | `media` branch → served at `/media/` | **Encrypted** files only. One commit, no history. |
 | Raw recordings, passphrase | `vault/` on your computer | Git-ignored. Never uploaded. |
 
-### Protection
+### Access
 
-Every recording is encrypted on your computer before it goes anywhere: AES-256-GCM, with the
-key derived from the passphrase by PBKDF2-SHA256 (600,000 rounds). The track list — titles,
-notes, dates — is encrypted the same way. The site only ever serves ciphertext; the browser
-decrypts it after the right passphrase is typed. A wrong passphrase gets nothing: there is no
-hidden URL to the audio and nothing to bypass in the page.
+The vault is currently **open**: the landing screen is a title card with an ENTER button, and
+anyone who has the link can listen and download. Treat the link like the demos themselves.
 
-What that means in practice: the encrypted files are publicly downloadable, so the protection
-is exactly as strong as the passphrase. Keep it long (four or more random words) and change it
-with `npm run vault -- passwd` if it leaks. Anyone who has the passphrase can of course keep the
-MP3s — same as with any shared link.
+The recordings are still stored in the vault's encrypted format (AES-256-GCM); in open mode the
+key is simply published alongside the track list, so this is packaging, not protection. It does
+mean the files in the repository are not directly playable or searchable as MP3s.
+
+To put a shared passphrase back — the files are then unreadable without it, not just hidden:
+
+```sh
+npm run vault -- private      # asks for a new passphrase and re-encrypts everything
+npm run vault -- publish
+```
+
+and `npm run vault -- public` removes it again. With a passphrase set, the protection is as
+strong as the passphrase, because the encrypted files themselves are publicly downloadable.
 
 ### Playback and visuals
 
@@ -49,7 +55,7 @@ You need Node 20+, `ffmpeg`, and a clone of this repository.
 
 ```sh
 npm install
-echo "the-passphrase" > vault/.passphrase     # or set VAULT_PASSPHRASE; otherwise you are asked
+echo "the-passphrase" > vault/.passphrase     # the management passphrase (yours, not the band's)
 npm run vault -- pull                         # fetch the current vault into media/ (new machine only)
 ```
 
@@ -73,7 +79,7 @@ npm run vault -- add "New Song.mp3" --id newsong --title "New Song" --theme swam
 npm run vault -- remove newsong
 npm run vault -- events wretched events.json      # hand-timed visual moments, see below
 npm run vault -- reanalyze                        # after an app update that changes the analysis
-npm run vault -- passwd                           # new passphrase, re-encrypts everything
+npm run vault -- passwd                           # new management passphrase, re-encrypts everything
 ```
 
 Track ids: `wretched`, `tired`, `hibernator`, `swam`, `suffocate`. A new song can borrow any of

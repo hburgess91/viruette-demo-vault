@@ -15,6 +15,8 @@
 //   npm run vault -- remove <id>
 //   npm run vault -- reanalyze [id]             rebuild analysis (after an app update)
 //   npm run vault -- passwd                     change the passphrase (re-encrypts everything)
+//   npm run vault -- public                     no passphrase for listeners: anyone with the link gets in
+//   npm run vault -- private                    ask for a passphrase again (sets a new one)
 //   npm run vault -- pull                       fetch the published vault into media/ (new machine)
 //   npm run vault -- publish                    push media/ to the `media` branch (the site rebuilds)
 //
@@ -230,14 +232,32 @@ const cmd = {
     const v = await open();
     const next = opt.pass || (await ask('New passphrase: ')).trim();
     if (vc.normalise(next).length < 10) die('Use a longer passphrase.');
-    const salt = vc.randomSalt(); const key = await vc.importKey(await vc.deriveKeyBytes(next, salt));
+    const salt = vc.randomSalt(); const bytes = await vc.deriveKeyBytes(next, salt); const key = await vc.importKey(bytes);
     for (const t of v.body.tracks) for (const part of ['stream', 'download', 'analysis']) {
       const f = path.join(MEDIA, t[part].file);
       fs.writeFileSync(f, await vc.encrypt(key, await vc.decrypt(v.key, fs.readFileSync(f))));
     }
-    v.index.kdf.salt = salt; v.key = key; await save(v);
+    v.index.kdf.salt = salt; v.key = key; if (v.index.open) v.index.open = vc.b64.to(bytes); await save(v);
     const pf = path.join(ROOT, 'vault', '.passphrase'); if (fs.existsSync(pf)) fs.writeFileSync(pf, next + '\n');
-    say('✔ Passphrase changed. Everyone will be asked for the new one. Remember to publish.');
+    say(v.index.open ? '✔ Passphrase changed (the vault is still open to anyone with the link). Remember to publish.' : '✔ Passphrase changed. Everyone will be asked for the new one. Remember to publish.');
+  },
+
+  // No passphrase for listeners: the key is published with the track list, so the site opens
+  // for anyone who has the link. The files stay in the same format; only the lock comes off.
+  async public() {
+    const index = JSON.parse(fs.readFileSync(INDEX, 'utf8'));
+    const bytes = await vc.deriveKeyBytes(await passphrase(), index.kdf.salt, index.kdf.iterations);
+    try { await vc.decryptJson(await vc.importKey(bytes), index.body); } catch { die('Wrong passphrase.'); }
+    index.open = vc.b64.to(bytes); index.rev = (index.rev || 0) + 1; index.updated = new Date().toISOString();
+    fs.writeFileSync(INDEX, JSON.stringify(index));
+    say('✔ The vault no longer asks for a passphrase. Anyone with the link can listen and download. Remember to publish.');
+  },
+  // Put the lock back. The old key was public, so everything is re-encrypted under a new passphrase.
+  async private(a) {
+    const index = JSON.parse(fs.readFileSync(INDEX, 'utf8'));
+    if (!index.open) return say('The vault already asks for a passphrase.');
+    delete index.open; fs.writeFileSync(INDEX, JSON.stringify(index));
+    await cmd.passwd(a);
   },
 
   // media/ is its own little git checkout of the `media` branch. It is created on first use.

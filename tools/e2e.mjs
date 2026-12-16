@@ -17,15 +17,22 @@ const state = () => P(() => ({ i: __player.index, t: __player.audio.currentTime,
 const until = async (fn, ms = 15000) => { const t0 = Date.now(); while (Date.now() - t0 < ms) { if (await fn()) return true; await page.waitForTimeout(150); } return false; };
 
 await page.goto(base);
-// no passphrase → no track list, and the media is not decodable audio
-ok('locked: no tracks rendered', (await page.locator('#tracks li').count()) === 0);
 const idx = await (await fetch(base + 'media/vault.json')).json();
-ok('index exposes no titles', !/Wretched|Hibernator|Suffocate|Tired|Swam/i.test(JSON.stringify(idx)));
-await page.fill('#pass', 'not the passphrase'); await page.keyboard.press('Enter');
-await page.waitForTimeout(2500);
-ok('wrong passphrase refused', (await page.locator('#tracks li').count()) === 0);
-await page.fill('#pass', pass.toUpperCase().replace(/-/g, ' ')); await page.keyboard.press('Enter');   // forgiving entry: case and spaces
-ok('unlock (typed in capitals with spaces)', await until(async () => (await page.locator('#tracks li').count()) === 5));
+ok('track list not readable as plain text', !/Wretched|Hibernator|Suffocate|Tired|Swam/i.test(JSON.stringify(idx)));
+if (idx.open) {
+  // open vault: a title card with one button, no passphrase field
+  ok('no passphrase field shown', !(await page.locator('#pass').isVisible()));
+  ok('nothing listed before entering', !(await page.locator('#vault').isVisible()));
+  await page.locator('#gate-form button').tap();
+  ok('ENTER opens the list', await until(async () => (await page.locator('#tracks li').count()) === 5 && (await page.locator('#vault').isVisible())));
+} else {
+  ok('locked: no tracks rendered', (await page.locator('#tracks li').count()) === 0);
+  await page.fill('#pass', 'not the passphrase'); await page.keyboard.press('Enter');
+  await page.waitForTimeout(2500);
+  ok('wrong passphrase refused', (await page.locator('#tracks li').count()) === 0);
+  await page.fill('#pass', pass.toUpperCase().replace(/-/g, ' ')); await page.keyboard.press('Enter');   // forgiving entry: case and spaces
+  ok('unlock (typed in capitals with spaces)', await until(async () => (await page.locator('#tracks li').count()) === 5));
+}
 const titles = await page.locator('.card-title').allTextContents();
 ok('track order', JSON.stringify(titles) === JSON.stringify(['Wretched F', "I'm Not Tired Yet", 'Hibernator', 'I Swam Backwards', 'I Suffocate']), titles.join(' | '));
 
@@ -78,11 +85,18 @@ const file = await dl.path(); const sha = (p) => crypto.createHash('sha256').upd
 ok('download name', /^VIRUETTE - Hibernator \(v\d+\)\.mp3$/.test(dl.suggestedFilename()), dl.suggestedFilename());
 ok('download is the original recording', sha(file) === sha(new URL('../vault/source/Hibernator.mp3', import.meta.url)));
 ok('playback survived the download', !(await state()).paused);
-// reload: stays unlocked on this device; lock forgets
 await page.reload();
-ok('reload stays unlocked', await until(async () => (await page.locator('#tracks li').count()) === 5));
-await page.locator('#open-settings').tap(); await page.waitForTimeout(300); await page.locator('#lock-vault').tap(); await page.waitForTimeout(800);
-ok('lock returns to the gate', (await page.locator('#gate').isVisible()) && (await P(() => !localStorage.getItem('viruette.key.v1'))));
+if (idx.open) {
+  ok('reload shows the title card again', await until(() => page.locator('#gate-form button').isVisible()));
+  await page.locator('#gate-form button').tap();
+  ok('and one tap is back in', await until(async () => (await page.locator('#tracks li').count()) === 5));
+  await page.locator('#open-settings').tap(); await page.waitForTimeout(300);
+  ok('no lock control in settings', !(await page.locator('#lock-vault').isVisible()));
+} else {
+  ok('reload stays unlocked', await until(async () => (await page.locator('#tracks li').count()) === 5));
+  await page.locator('#open-settings').tap(); await page.waitForTimeout(300); await page.locator('#lock-vault').tap(); await page.waitForTimeout(800);
+  ok('lock returns to the gate', (await page.locator('#gate').isVisible()) && (await P(() => !localStorage.getItem('viruette.key.v1'))));
+}
 console.log(errs.length ? 'console errors:\n' + [...new Set(errs)].slice(0, 10).join('\n') : 'no console errors');
 console.log(fails ? `${fails} FAILED` : 'ALL PASSED');
 await browser.close(); process.exit(fails ? 1 : 0);

@@ -67,6 +67,7 @@ ol { list-style: none; }
 .sub { font: 32px/1 'VDisplay', monospace; letter-spacing: 4px; margin: 14px 0 0 4px; text-align: center; color: var(--grey); animation: logo-in 1.1s 0.3s steps(9) both; }
 #gate-form { margin-top: auto; width: 100%; display: grid; gap: 12px; background: linear-gradient(to bottom, rgba(7, 6, 10, 0), rgba(7, 6, 10, 0.86) 22%); padding: 56px 0 6px; transition: opacity 0.4s steps(5); }
 #app[data-screen='boot'] #gate-form { opacity: 0; pointer-events: none; }
+[data-open] #gate-form label, [data-open] #gate-form .field, [data-open] #lock-vault { display: none; }
 #gate-form label { font-size: 16px; letter-spacing: 3px; color: var(--grey); }
 .field { position: relative; border: 2px solid var(--bone); background: rgba(7, 6, 10, 0.82); height: 56px; display: flex; align-items: center; box-shadow: 4px 4px 0 var(--a1); }
 .field input { flex: 1; min-width: 0; height: 100%; padding: 0 14px; background: none; border: 0; outline: 0; color: var(--bone); font: 16px/1 'VBody', ui-monospace, monospace; letter-spacing: 1px; user-select: text; -webkit-user-select: text; caret-color: var(--a2); border-radius: 0; }
