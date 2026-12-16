@@ -19,6 +19,8 @@ def pack(world, max_w=1024):
         p = os.path.join(src, f)
         if os.path.isfile(p) and f.lower().endswith((".png", ".json", ".ttf")):
             shutil.copy2(p, os.path.join(dst, f))
+            if f == 'cover.png':   # lock-screen artwork wants something bigger; nearest-neighbour keeps it crisp
+                im = Image.open(p).convert('RGB'); im.resize((im.width * 3, im.height * 3), Image.NEAREST).save(os.path.join(dst, 'cover_480.png'), optimize=True)
     sdir = os.path.join(src, "sprites")
     if not os.path.isdir(sdir): return
     names = sorted(f[:-4] for f in os.listdir(sdir) if f.endswith(".png"))

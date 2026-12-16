@@ -1,0 +1,16 @@
+{
+  "name": "VIRUETTE — Proofs of Concept",
+  "short_name": "Viruette",
+  "description": "Unreleased demos. An interactive pixel-art EP.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07060a",
+  "theme_color": "#07060a",
+  "icons": [
+    { "src": "art/ui/icon_192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "art/ui/icon_512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "art/ui/icon_maskable_512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

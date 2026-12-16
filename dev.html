@@ -1,0 +1,27 @@
+<!doctype html>
+<meta charset="utf-8"><title>viz harness</title>
+<style>html,body{margin:0;background:#111;height:100%}canvas{display:block;image-rendering:pixelated}</style>
+<canvas id="c"></canvas>
+<script type="module">
+// Development harness: renders a world at chosen song times without playing audio.
+//   /dev.html?pass=<passphrase>&track=wretched&w=390&h=844
+import { Vault } from '/src/vault/media.js';
+import { Features } from '/src/viz/features.js';
+import { Visualizer } from '/src/viz/engine.js';
+const q = new URLSearchParams(location.search);
+const c = document.getElementById('c');
+c.style.width = (q.get('w') || 390) + 'px'; c.style.height = (q.get('h') || 844) + 'px';
+const vault = new Vault(); await vault.load();
+if (!(await vault.unlock(q.get('pass')))) throw new Error('bad passphrase');
+const track = vault.tracks.find((t) => t.id === q.get('track')) || vault.tracks[0];
+const m = await vault.prepare(track);
+const features = new Features(m.analysis, track);
+const settings = { reduceMotion: q.has('calm'), reduceFlash: q.has('calm'), quality: 'fixed' };
+const viz = new Visualizer(c, settings);
+await viz.setWorld(q.get('theme') || track.theme, features, +(q.get('seed') || 7));
+let T = 0; viz.getTime = () => T; viz.isPlaying = () => true;
+window.features = features; window.viz = viz;
+// advance through time in small steps so stateful bits (cuts, particles) behave as in playback
+window.renderAt = (t, warm = 0.5) => { for (let x = Math.max(0, t - warm); x < t; x += 1 / 30) { T = x; viz.frame(1 / 30); } T = t; viz.frame(1 / 30); return viz.g.drawCalls; };
+window.ready = true;
+</script>

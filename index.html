@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>VIRUETTE — Proofs of Concept</title>
+<meta name="description" content="VIRUETTE — Proofs of Concept">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#07060a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Viruette">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="art/ui/favicon.png">
+<link rel="apple-touch-icon" href="art/ui/apple-touch-icon.png">
+<link rel="preload" href="art/ui/display.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="art/ui/body.ttf" as="font" type="font/ttf" crossorigin>
+</head>
+<body>
+<div id="app" data-screen="boot">
+
+  <!-- Landing / passphrase -->
+  <section id="gate" aria-label="Enter the vault">
+    <div class="gate-art" aria-hidden="true"></div>
+    <div class="gate-glow" aria-hidden="true"></div>
+    <div class="gate-body">
+      <h1 class="logo"><img src="art/ui/logo.png" alt="VIRUETTE" draggable="false"></h1>
+      <p class="sub">PROOFS OF CONCEPT</p>
+      <form id="gate-form" autocomplete="off">
+        <label for="pass">PASSPHRASE</label>
+        <div class="field"><input id="pass" name="vault-pass" type="text" inputmode="text" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="off" enterkeyhint="go" aria-describedby="gate-msg"><span class="caret" aria-hidden="true"></span></div>
+        <button class="btn wide" type="submit"><span>OPEN</span></button>
+        <p id="gate-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Track list -->
+  <main id="vault" aria-label="Proofs of Concept" hidden>
+    <header class="vault-head">
+      <img class="logo-small" src="art/ui/logo.png" alt="VIRUETTE" draggable="false">
+      <span class="vault-tag">PROOFS OF CONCEPT</span>
+      <button class="icon-btn" id="open-settings" aria-label="Settings"><i class="ic ic-settings"></i></button>
+    </header>
+    <ol id="tracks"></ol>
+    <footer class="vault-foot"><span id="vault-rev"></span></footer>
+  </main>
+
+  <!-- Persistent mini player -->
+  <div id="mini" hidden>
+    <button class="mini-open" id="mini-open" aria-label="Open visualizer">
+      <span class="mini-cover"></span>
+      <span class="mini-text"><span class="mini-title"></span><span class="mini-sub"></span></span>
+    </button>
+    <button class="icon-btn" id="mini-play" aria-label="Play"><i class="ic ic-play"></i></button>
+    <div class="mini-bar"><i></i></div>
+  </div>
+
+  <!-- Immersive visualizer -->
+  <section id="stage" aria-label="Visualizer" hidden>
+    <div class="stage-side" aria-hidden="true"></div>
+    <canvas id="viz"></canvas>
+    <div id="stage-load" aria-hidden="true"><i class="reel"></i><span></span></div>
+    <div class="hud">
+      <div class="hud-top">
+        <button class="icon-btn" id="collapse" aria-label="Back to track list"><i class="ic ic-down"></i></button>
+        <div class="hud-title"><span class="hud-no"></span><span class="hud-name"></span><span class="hud-ver"></span></div>
+        <button class="icon-btn" id="stage-settings" aria-label="Settings"><i class="ic ic-settings"></i></button>
+      </div>
+      <div class="hud-bottom">
+        <div class="scrub" id="scrub" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div class="scrub-rail"><i class="scrub-fill"></i><i class="scrub-knob"></i></div>
+        </div>
+        <div class="times"><span id="t-now">0:00</span><span id="t-dur">0:00</span></div>
+        <div class="transport">
+          <button class="icon-btn toggle" id="btn-loop" aria-label="Loop this song" aria-pressed="false"><i class="ic ic-loop"></i></button>
+          <button class="icon-btn" id="btn-prev" aria-label="Previous"><i class="ic ic-prev"></i></button>
+          <button class="icon-btn big" id="btn-play" aria-label="Play"><i class="ic ic-play"></i></button>
+          <button class="icon-btn" id="btn-next" aria-label="Next"><i class="ic ic-next"></i></button>
+          <button class="icon-btn" id="btn-dl" aria-label="Download"><i class="ic ic-download"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Settings sheet -->
+  <div id="sheet" hidden>
+    <div class="sheet-back"></div>
+    <div class="sheet-panel" role="dialog" aria-modal="true" aria-label="Settings">
+      <h2>SETTINGS</h2>
+      <button class="row" data-set="autoplay" role="switch"><span>Play next song automatically</span><i class="sw"></i></button>
+      <button class="row" data-set="loop" role="switch"><span>Loop current song</span><i class="sw"></i></button>
+      <button class="row" data-set="reduceMotion" role="switch"><span>Reduce motion</span><i class="sw"></i></button>
+      <button class="row" data-set="reduceFlash" role="switch"><span>Reduce flashing</span><i class="sw"></i></button>
+      <button class="row" data-set="lowPower" role="switch"><span>Battery saver</span><i class="sw"></i></button>
+      <button class="row danger" id="lock-vault"><span>Lock vault on this device</span><i class="ic ic-lock"></i></button>
+      <button class="btn wide" id="sheet-close"><span>CLOSE</span></button>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
