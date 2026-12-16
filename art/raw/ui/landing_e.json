@@ -1,0 +1,12 @@
+{
+ "id": "ui/landing_e",
+ "prompt": "Tall portrait night interior of an abandoned Cold War concrete archive bunker: the vault. Low in the picture, centred, a massive circular steel vault door stands ajar on its hinge; hard crimson red light pours out of the opening behind it and falls as a dithered wedge across the concrete floor. Tall steel shelving on the left and right walls crammed with magnetic tape reels, film cans and cassette cases; three dead CRT monitors stacked on the floor; thick black cables trailing across the floor toward the door. The top third of the picture is nearly black: a bare concrete ceiling with faint conduit pipes lost in darkness, no detail, no lamps. Almost monochrome: black and dark warm greys, sparse pale bone highlights on edges, one single crimson light source. Stark, severe, uninhabited, slightly occult. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, dense ordered dithering between neighbouring tones, no outlines, hard edges, no anti-aliasing, no text.",
+ "w": 384,
+ "h": 688,
+ "palette": "ui",
+ "no_background": false,
+ "seed": 105,
+ "style": "art/raw/_calib/wretched_backdrop_a.png",
+ "images": 1,
+ "seconds": 105
+}

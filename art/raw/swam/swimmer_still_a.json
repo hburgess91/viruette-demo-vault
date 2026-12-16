@@ -1,0 +1,11 @@
+{
+ "id": "swam/swimmer_still_a",
+ "prompt": "A fully clothed adult swimming breaststroke underwater, facing right, body horizontal, both arms stretched forward, legs trailing behind, loose pale shirt and dark trousers, hair drifting, small figure about 70 pixels long, no facial detail, weightless, melancholic. Strict side view profile, single object centred with empty margin around it, nothing cropped. Retro 16-bit PC-98 / Amiga game sprite, crisp hard-edged pixel art, no outline, dithered shading, limited palette, no anti-aliasing, not cute, not cartoon, realistic proportions, no bubbles, no text.",
+ "w": 96,
+ "h": 64,
+ "palette": "swam",
+ "no_background": true,
+ "seed": 431,
+ "images": 9,
+ "seconds": 191
+}

@@ -1,0 +1,11 @@
+{
+ "id": "swam/jelly_b_still",
+ "prompt": "A small jellyfish with a muted purple dome bell and a few short trailing tentacles, pale lavender highlights, hanging vertically, bell at the top. Strict side view profile, single object centred with empty margin around it, nothing cropped. Retro 16-bit PC-98 / Amiga game sprite, crisp hard-edged pixel art, no outline, dithered shading, limited palette, no anti-aliasing, not cute, not cartoon, realistic proportions, no bubbles, no text.",
+ "w": 32,
+ "h": 48,
+ "palette": "swam",
+ "no_background": true,
+ "seed": 452,
+ "images": 36,
+ "seconds": 123
+}

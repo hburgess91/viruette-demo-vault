@@ -1,0 +1,13 @@
+{
+ "id": "swam/jelly_b_anim_a",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "jellyfish pulsing slowly in place: the bell contracts and expands, the tentacles trail and sway, seamless loop",
+ "first_frame": "art/raw/swam/_first/jelly_b.png",
+ "no_background": true,
+ "seed": 504,
+ "extra": {
+  "frame_count": 4
+ },
+ "images": 5,
+ "seconds": 19
+}

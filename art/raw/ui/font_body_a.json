@@ -1,0 +1,13 @@
+{
+ "id": "ui/font_body_a",
+ "endpoint": "generate-font-pro",
+ "prompt": "very legible tiny pixel font for user interface body text, clean simple sans-serif, 1 pixel strokes, clear distinct lowercase and digits, monochrome, like a classic 8-bit computer system font",
+ "seed": 211,
+ "extra": {
+  "weight": "Regular",
+  "glyph_px": 8,
+  "font_name": "Viruette Body"
+ },
+ "images": 1,
+ "seconds": 117
+}

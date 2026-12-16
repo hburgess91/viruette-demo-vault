@@ -1,0 +1,13 @@
+{
+ "id": "ui/font_body_b",
+ "endpoint": "generate-font-pro",
+ "prompt": "small plain readable pixel sans-serif font, 5x7 dot matrix terminal lettering, even spacing, 1 pixel stroke, highly legible lowercase, monochrome",
+ "seed": 212,
+ "extra": {
+  "weight": "Regular",
+  "glyph_px": 8,
+  "font_name": "Viruette Body"
+ },
+ "images": 1,
+ "seconds": 111
+}

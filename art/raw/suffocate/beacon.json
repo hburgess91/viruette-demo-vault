@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/beacon",
+ "endpoint": "generate-image-v2",
+ "prompt": "A small rotating warning beacon lamp: a red dome light on a short dark grey base, front view. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+ "w": 16,
+ "h": 16,
+ "palette": "suffocate",
+ "no_background": true,
+ "seed": 554,
+ "images": 64,
+ "seconds": 111
+}

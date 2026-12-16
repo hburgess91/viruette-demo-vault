@@ -1,0 +1,11 @@
+{
+ "id": "ui/reel",
+ "prompt": "a single open reel magnetic tape spool seen straight from the front, circular, three large round holes around a small hub, bone white flange with dark grey tape wound inside, flat, hard pixels, icon, centred",
+ "w": 32,
+ "h": 32,
+ "palette": "ui",
+ "no_background": true,
+ "seed": 601,
+ "images": 64,
+ "seconds": 117
+}

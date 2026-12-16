@@ -1,0 +1,13 @@
+{
+ "id": "swam/jelly_b_anim_c",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "the jellyfish bell contracts strongly, squeezing into a much narrower and taller bullet shape, while the tentacles are pulled in and stream straight down below it. In place, no particles, no sparkles, colours unchanged.",
+ "first_frame": "art/raw/swam/_first/jelly_b.png",
+ "no_background": true,
+ "seed": 524,
+ "extra": {
+  "frame_count": 4
+ },
+ "images": 5,
+ "seconds": 19
+}

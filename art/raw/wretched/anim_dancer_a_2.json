@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim_dancer_a_2",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Dancing stiff angular robotic disco in place: the arms snap between sharp right-angle poses like a mannequin, the head turns sharply, small mechanical hip shifts. The feet stay planted on the same spot. Side view, silhouette.",
+ "first_frame": "art/raw/wretched/raw_dancer_a.1.png",
+ "no_background": true,
+ "seed": 202,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": {
+   "type": "base64",
+   "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADBUlEQVR4nO1aP2sUQRR/81hWCGE9JARZSFgSC8FSSJtKsbGytcwHCGmutLIIFgELP4JYqF9Am6sEOwtJcRHyR46gEpIjHMcSMjLLnhybu70dZt7M21t/sLB3t/Nm35v3fvPuvRG3wgVoMhAaDvQ18e/Tt/Jha1muLLYkAMgoDLP7/LMzBOABR3sb8sn97ex+OQjhBAD6aZpdURiqr5URhIt3ET444NnSXfmpf5YpXAInBkBoONDXxKPVX1lsgU+g19kB4CIdeJ1feMoDqjD9XHOAACYIXE7WjuN/K7/b65kaSNowpnAZAvtba/Lxu7MbcT9hOxSaISRqEQILD5Ymkl6e/HgJD+HCA9TK/+pew9MvN91+SjKkEwJVn3dvgM5mIl9/H4LK+mahYIj6h8DR3obc+TaopLzmNilLwoeHB+xvrcnn7y+hOzivPEYjFCYZh48HdDYTbeVLkP1VLnwuQrDJAzp5zFtSfhxkNYLApvIq5gmUL4PxlilscYCq7pgqP6M+QGIABEsFDqV8UYF+mgp1PYruaMlTzG7K7l5IMBp7aaX4+G+3NTxNPVvheSsZIwIBip7w4c+pULU/HeQpsyi5gK0BIkP3dVkkQWg4EBjBFfFZN8C9cLaYjy8S4Ai0IWS315tJSm9e/aTMB3jvAgoH6TVwBNoUNmpv2cjfdfIGFgboFxKfHE4bnex2gfVk1Wi8i04xUgr/cXjMpv7vqi8gbJHnyeX5/CRC7TjO2uG6yP8Vytob4MBgC6TeDRAajgAYw0VGiNBwIPUEqkFiMl5xACURIhBj5+UxfB0OjWRQEiFCA47BeDNAO46l6eqPEiKqMEBgsvouawDODPB5cAXcgVSCVavMVpuMkkOQSrBqktoE1U6AJFIB4PCKZwnMmQG6FrvElAQpiA9Jyao1/4pKWi+wCEfnBHWPxlo/CeItD1hPVqcpT9Ls5OgBctrcmmPq6QFTwKZYisTym90X4L76Cv8rQkAHZ0TWFA+Q82AAaaiI6fhae0Dt+gLC01gtoKuJuOIv7/QNzvdfPbgAAAAASUVORK5CYII=",
+   "format": "png"
+  }
+ },
+ "note": "animate-with-text-v3 rejects target_palette; frames are snapped to the wretched palette in post",
+ "images": 9,
+ "seconds": 37
+}

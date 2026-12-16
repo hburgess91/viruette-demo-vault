@@ -1,0 +1,11 @@
+{
+ "id": "wretched/raw_club_1",
+ "prompt": "Tall portrait interior of an empty underground Cold War East Berlin discotheque at night, 1977, seen straight-on from the dance floor. Low raw concrete ceiling with a steel lighting rig of red and orange spotlights and one mirror ball hanging in the centre, square concrete pillars left and right, tall black speaker stacks against the walls, a dimly lit bar with bottles at the back wall. The lower-middle of the picture is a wide, completely empty, flat dark dance floor of square tiles with faint red reflections. Absolutely no people, deserted. Symmetrical stark geometric composition, heavy black shadows, crimson and sodium-orange light. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 384,
+ "h": 688,
+ "palette": "wretched",
+ "no_background": false,
+ "seed": 22,
+ "images": 1,
+ "seconds": 93
+}

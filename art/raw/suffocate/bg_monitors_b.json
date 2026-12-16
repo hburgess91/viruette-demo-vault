@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/bg_monitors_b",
+ "endpoint": "generate-image-v2",
+ "prompt": "Tall portrait interior of an abandoned surveillance control room, seen straight-on. The back wall is filled by a steel rack holding a grid of twelve boxy CRT monitors, three columns by four rows, every screen switched off: blank flat black glass, nothing displayed. Below them a metal desk with a control console and one single empty swivel chair seen from behind, tangled black cables spilling over the floor and hanging from the ceiling, a fluorescent tube overhead, burgundy walls, cold steel grey equipment, one small toxic green standby lamp. Nobody present. Airless, oppressive, heavy black shadows. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 384,
+ "h": 688,
+ "palette": "suffocate",
+ "no_background": false,
+ "seed": 512,
+ "images": 1,
+ "seconds": 98
+}

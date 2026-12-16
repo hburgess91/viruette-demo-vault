@@ -1,0 +1,11 @@
+{
+ "id": "swam/bg_abyss_a",
+ "prompt": "Tall portrait scene of the deepest ocean abyss, very dark, almost black water. Colossal broken ancient stone statue heads lying half buried and tilted on the seabed, the huge skeleton of a whale with an arching rib cage and long skull resting among them, a sheer trench cliff wall on one side dotted with small bioluminescent growths, tiny seafoam green and pale white glowing points. Only the faintest deep teal light picks out the shapes; most of the frame is near-black. Lonely, immense, silent. No fish, no bubbles, no light rays, no people. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 384,
+ "h": 688,
+ "palette": "swam",
+ "no_background": false,
+ "seed": 421,
+ "images": 1,
+ "seconds": 148
+}

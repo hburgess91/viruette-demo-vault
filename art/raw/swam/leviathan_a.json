@@ -1,0 +1,11 @@
+{
+ "id": "swam/leviathan_a",
+ "prompt": "Side view silhouette of an enormous eel-like sea leviathan, half whale half eel, facing right, very long sinuous tapering body spanning the full width, low dorsal ridge of fins, small pectoral fin, blunt whale-like head with a long closed jaw, one tiny pale glowing eye. Solid near-black flat silhouette, almost no interior detail, seen far away. Flat two-colour pixel art silhouette, hard edges, no outline, no anti-aliasing, no text, nothing cropped.",
+ "w": 256,
+ "h": 128,
+ "palette": "swam",
+ "no_background": true,
+ "seed": 491,
+ "images": 1,
+ "seconds": 80
+}

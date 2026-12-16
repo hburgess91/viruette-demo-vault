@@ -1,0 +1,19 @@
+{
+ "id": "tired/anim/drifter_8",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "The sleeping person floats weightless in place, long hair and loose clothes drift and sway slowly as if underwater, body rises and sinks very slightly, gentle continuous dreamlike motion, seamless loop.",
+ "first_frame": "art/raw/tired/stills/drifter_still.png",
+ "no_background": true,
+ "seed": 112,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": {
+   "type": "base64",
+   "base64": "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",
+   "format": "png"
+  }
+ },
+ "note": "animate-with-text-v3 rejects target_palette (422); frames are palette-snapped in post",
+ "images": 9,
+ "seconds": 37
+}

@@ -1,0 +1,11 @@
+{
+ "id": "ui/emblem_b",
+ "prompt": "bold app icon emblem: a single staring eye in the hub of a tape reel with three round holes, bone white with a crimson red iris on black ink background, flat graphic occult symbol, thick shapes, symmetric, hard pixels, no text",
+ "w": 48,
+ "h": 48,
+ "palette": "ui",
+ "no_background": false,
+ "seed": 502,
+ "images": 25,
+ "seconds": 80
+}

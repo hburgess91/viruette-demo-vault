@@ -1,0 +1,11 @@
+{
+ "id": "wretched/raw_cover_b",
+ "prompt": "Album cover: a single black silhouette of a dancer frozen in a stiff angular robotic disco pose, standing inside a heavy square concrete frame, lit from behind by a crimson and orange disc, a mirror ball above. Bold graphic 1970s Eastern European poster design, stark flat shapes, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 160,
+ "h": 160,
+ "palette": "wretched",
+ "no_background": false,
+ "seed": 72,
+ "images": 4,
+ "seconds": 74
+}

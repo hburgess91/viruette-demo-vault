@@ -101,7 +101,7 @@ class Suffocate {
     const c = this.c, T = c.assets.tex, K = this.K;
     c.g.pass(this.prog, target, {
       u_wall: T.wall, u_wall2: T.wall2, u_floor: T.floor, u_ceil: T.ceil, u_res: [target.w, target.h], u_half: p.half,
-      u_z: f.beat * (0.55 + p.D * 0.35) + zOff, u_twist: p.twist, u_bend: p.bend, u_roll: p.roll, u_light: light, u_flick: Math.floor(f.hatN / 2), u_seed: (c.seed % 97) * 0.13,
+      u_z: f.beat * (0.55 + p.D * 0.35) + zOff, u_twist: p.twist, u_bend: p.bend, u_roll: p.roll, u_light: light, u_flick: c.settings.reduceFlash ? 0 : Math.floor(f.hatN / 2), u_seed: (c.seed % 97) * 0.13,
       u_green: p.green, u_fog: mixRgb(K.soot, K.wine2, 0.5 + 0.5 * p.breath), u_tube: K.white, u_toxic: K.toxic,
     });
   }
@@ -115,6 +115,7 @@ class Suffocate {
     let light = (0.55 + f.loud * 0.5 + f.kick * 0.25) * waking * starve;
     if (!waking || waking < 1) light = Math.max(light, (f.kick > 0.5 || f.snare > 0.5) ? 0.5 : 0.02);   // count-in: each hit strikes the tube
     if (outro) light *= 1 - smooth(0, 4, f.sectionAge) * 0.85;
+    if (c.settings.reduceFlash) light = (0.25 + 0.45 * waking) * (outro ? 1 - smooth(0, 4, f.sectionAge) * 0.85 : 1);   // steady light, no strikes or brown-outs
 
     if (this.shot === 'corridor') {
       this.corridor(c.scene(), f, p, 0, light);

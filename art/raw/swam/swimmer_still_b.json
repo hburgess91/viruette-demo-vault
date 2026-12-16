@@ -1,0 +1,11 @@
+{
+ "id": "swam/swimmer_still_b",
+ "prompt": "Small pixel figure of a clothed woman in a pale dress swimming underwater, seen exactly from the side, facing right, horizontal body, arms reaching forward in a breaststroke, legs together behind, hair flowing back, no facial detail, weightless and slow. Strict side view profile, single object centred with empty margin around it, nothing cropped. Retro 16-bit PC-98 / Amiga game sprite, crisp hard-edged pixel art, no outline, dithered shading, limited palette, no anti-aliasing, not cute, not cartoon, realistic proportions, no bubbles, no text.",
+ "w": 96,
+ "h": 64,
+ "palette": "swam",
+ "no_background": true,
+ "seed": 432,
+ "images": 9,
+ "seconds": 154
+}

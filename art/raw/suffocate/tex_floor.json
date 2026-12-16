@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/tex_floor",
+ "endpoint": "generate-image-v2",
+ "prompt": "Seamless tileable texture of an industrial metal floor grating seen from directly above: a regular steel grid of small dark openings, worn dark grey metal. Flat orthographic front-on seamless tileable game texture, even flat lighting, no perspective, no vignette, no border frame, crisp dithered pixel art, 16-bit era, limited palette, no anti-aliasing, no text.",
+ "w": 64,
+ "h": 64,
+ "palette": "suffocate",
+ "no_background": false,
+ "seed": 523,
+ "images": 16,
+ "seconds": 55
+}

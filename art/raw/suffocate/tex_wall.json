@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/tex_wall",
+ "endpoint": "generate-image-v2",
+ "prompt": "Seamless tileable texture of a riveted grey steel wall panel with one horizontal pipe run across it and dark grime streaks, burgundy rust stains. Flat orthographic front-on seamless tileable game texture, even flat lighting, no perspective, no vignette, no border frame, crisp dithered pixel art, 16-bit era, limited palette, no anti-aliasing, no text.",
+ "w": 64,
+ "h": 64,
+ "palette": "suffocate",
+ "no_background": false,
+ "seed": 521,
+ "images": 16,
+ "seconds": 56
+}

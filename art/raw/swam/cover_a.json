@@ -1,0 +1,11 @@
+{
+ "id": "swam/cover_a",
+ "prompt": "Square album cover illustration: a small clothed human figure sinking upside-down, head first, in deep teal water above the drowned rooftop and chimney of a sunken house, pale washed-blue light fading down from the top of the frame, a telephone pole, drifting kelp, immense empty dark water. Melancholic, dreamlike, lonely. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text, no letters, no border.",
+ "w": 160,
+ "h": 160,
+ "palette": "swam",
+ "no_background": false,
+ "seed": 495,
+ "images": 4,
+ "seconds": 133
+}

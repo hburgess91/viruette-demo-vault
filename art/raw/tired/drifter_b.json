@@ -1,0 +1,11 @@
+{
+ "id": "tired/drifter_b",
+ "prompt": "A sleeping person floating weightless horizontally in mid-air, lying on their back seen from the side, pale lavender skin and loose pale clothes, long hair and fabric drifting gently as if underwater, arms relaxed, dreamlike. Small distant figure, whole body visible inside the frame, isolated, no ground, no bed, no shadow, no outline, not cute, realistic proportions. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 96,
+ "h": 64,
+ "palette": "tired",
+ "no_background": true,
+ "seed": 72,
+ "images": 9,
+ "seconds": 136
+}

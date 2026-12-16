@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/valve",
+ "endpoint": "generate-image-v2",
+ "prompt": "A round industrial hand-wheel valve seen head-on: a spoked circular steel wheel with a central hub, burgundy red painted, worn. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+ "w": 32,
+ "h": 32,
+ "palette": "suffocate",
+ "no_background": true,
+ "seed": 555,
+ "images": 64,
+ "seconds": 111
+}

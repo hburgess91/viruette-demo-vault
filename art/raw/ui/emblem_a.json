@@ -1,0 +1,11 @@
+{
+ "id": "ui/emblem_a",
+ "prompt": "bold app icon emblem: a sharp V-shaped sigil inside a magnetic tape reel circle, bone white and crimson red on black ink background, flat graphic symbol, thick shapes, symmetric, readable at tiny size, hard pixels, no text",
+ "w": 48,
+ "h": 48,
+ "palette": "ui",
+ "no_background": false,
+ "seed": 501,
+ "images": 25,
+ "seconds": 62
+}

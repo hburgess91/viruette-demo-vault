@@ -1,0 +1,14 @@
+{
+ "id": "wretched/anim_walker_1",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Walking to the right in place, a steady looping walk cycle with long strides, the long coat swaying, hands in pockets. Exact side view in profile, silhouette, the figure stays centred and does not travel.",
+ "first_frame": "art/raw/wretched/raw_walker2.1.png",
+ "no_background": true,
+ "seed": 231,
+ "extra": {
+  "frame_count": 8
+ },
+ "note": "animate-with-text-v3 rejects target_palette; frames are snapped to the wretched palette in post",
+ "images": 9,
+ "seconds": 31
+}

@@ -1,0 +1,11 @@
+{
+ "id": "tired/cloud",
+ "prompt": "A thin long wispy horizontal night cloud, flat stratus streak, dithered violet and lavender, isolated, no moon, no stars. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 128,
+ "h": 48,
+ "palette": "tired",
+ "no_background": true,
+ "seed": 84,
+ "images": 9,
+ "seconds": 118
+}

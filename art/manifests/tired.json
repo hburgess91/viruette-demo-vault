@@ -1,0 +1,338 @@
+{
+ "assets": [
+  {
+   "id": "tired/strip_far_a",
+   "prompt": "Parallax background layer for a side-scrolling game: flat side-on elevation of a far distant night skyline of slender futuristic towers and spires, a continuous row of building silhouettes spanning the full width edge to edge, varied heights, only the two or three darkest violet and indigo tones, sparse tiny lit windows, small pink antenna lights on the tallest spires. Flat orthographic front view, no perspective, no ground, no street, no moon, no clouds. The buildings fill the lower part and run off the bottom edge; empty sky above. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 140,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 21
+  },
+  {
+   "id": "tired/strip_far_b",
+   "prompt": "Parallax background layer for a side-scrolling game: flat side-on elevation of a far distant night skyline of slender futuristic towers and spires, a continuous row of building silhouettes spanning the full width edge to edge, varied heights, only the two or three darkest violet and indigo tones, sparse tiny lit windows, small pink antenna lights on the tallest spires. Flat orthographic front view, no perspective, no ground, no street, no moon, no clouds. The buildings fill the lower part and run off the bottom edge; empty sky above. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 160,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 22
+  },
+  {
+   "id": "tired/strip_far_c",
+   "prompt": "Parallax background layer for a side-scrolling game: flat side-on elevation of a far distant night skyline of slender futuristic towers and spires, a continuous row of building silhouettes spanning the full width edge to edge, varied heights, only the two or three darkest violet and indigo tones, sparse tiny lit windows, small pink antenna lights on the tallest spires. Flat orthographic front view, no perspective, no ground, no street, no moon, no clouds. The buildings fill the lower part and run off the bottom edge; empty sky above. The sky is one flat plain solid pale pink colour with nothing in it. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 160,
+   "palette": "tired",
+   "no_background": false,
+   "seed": 23
+  },
+  {
+   "id": "tired/strip_city_a",
+   "prompt": "Parallax layer for a side-scrolling game: flat side-on elevation of a row of futuristic apartment and office buildings at night, standing shoulder to shoulder across the full width edge to edge, varied heights, dark violet facades, glowing turquoise and pink neon signs with abstract glyphs, balconies, rooftop water tanks, antennas, scattered lit windows. Flat orthographic front view, no perspective, no street, no ground, no moon. The buildings run off the bottom edge; empty sky above. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 220,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 31
+  },
+  {
+   "id": "tired/strip_city_b",
+   "prompt": "Parallax layer for a side-scrolling game: flat side-on elevation of a row of futuristic apartment and office buildings at night, standing shoulder to shoulder across the full width edge to edge, varied heights, dark violet facades, glowing turquoise and pink neon signs with abstract glyphs, balconies, rooftop water tanks, antennas, scattered lit windows. Flat orthographic front view, no perspective, no street, no ground, no moon. The buildings run off the bottom edge; empty sky above. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 240,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 32
+  },
+  {
+   "id": "tired/strip_city_c",
+   "prompt": "Parallax layer for a side-scrolling game: flat side-on elevation of a row of futuristic apartment and office buildings at night, standing shoulder to shoulder across the full width edge to edge, varied heights, dark violet facades, glowing turquoise and pink neon signs with abstract glyphs, balconies, rooftop water tanks, antennas, scattered lit windows. Flat orthographic front view, no perspective, no street, no ground, no moon. The buildings run off the bottom edge; empty sky above. The sky is one flat plain solid pale pink colour with nothing in it. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 240,
+   "palette": "tired",
+   "no_background": false,
+   "seed": 33
+  },
+  {
+   "id": "tired/strip_rail_a",
+   "prompt": "Parallax foreground layer for a side-scrolling game: strict side-on elevation of the edge of an elevated highway at night, a long perfectly horizontal steel guardrail with evenly spaced short support posts running across the full width edge to edge, below it a thick horizontal concrete road slab lip in dark indigo with a thin turquoise highlight line along its top. Flat orthographic side view, perfectly horizontal, no perspective, no vehicles, no buildings, nothing above the guardrail. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 96,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 41
+  },
+  {
+   "id": "tired/strip_rail_b",
+   "prompt": "Parallax foreground layer for a side-scrolling game: strict side-on elevation of the edge of an elevated highway at night, a long perfectly horizontal steel guardrail with evenly spaced short support posts running across the full width edge to edge, below it a thick horizontal concrete road slab lip in dark indigo with a thin turquoise highlight line along its top. Flat orthographic side view, perfectly horizontal, no perspective, no vehicles, no buildings, nothing above the guardrail. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 128,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 42
+  },
+  {
+   "id": "tired/strip_rail_c",
+   "prompt": "Parallax foreground layer for a side-scrolling game: strict side-on elevation of the edge of an elevated highway at night, a long perfectly horizontal steel guardrail with evenly spaced short support posts running across the full width edge to edge, below it a thick horizontal concrete road slab lip in dark indigo with a thin turquoise highlight line along its top. Flat orthographic side view, perfectly horizontal, no perspective, no vehicles, no buildings, nothing above the guardrail. The sky above is one flat plain solid pale pink colour with nothing in it. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 128,
+   "palette": "tired",
+   "no_background": false,
+   "seed": 43
+  },
+  {
+   "id": "tired/lamp",
+   "prompt": "A single tall slender futuristic highway street lamp post seen exactly side-on, thin dark violet metal pole with a curved arm at the top holding a glowing turquoise lamp head, small base at the bottom centre. Full object visible, isolated, no ground, no shadow, no outline. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 64,
+   "h": 128,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 51
+  },
+  {
+   "id": "tired/palm",
+   "prompt": "A single tall palm tree at night seen side-on as a dark indigo silhouette, slim slightly curved trunk, drooping fronds, a few lavender rim-light pixels on the edges of the fronds. Full tree visible from base to top, isolated, no ground, no shadow. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 64,
+   "h": 128,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 52
+  },
+  {
+   "id": "tired/rider_a",
+   "prompt": "A lone motorcyclist riding a sleek futuristic motorcycle, strict side view profile facing right, rider leaning forward in dark violet jacket and helmet, small silhouette, turquoise tail light and lavender rim light, both wheels fully visible. Whole motorcycle visible inside the frame, isolated, no ground, no shadow, no outline, not cute, realistic proportions. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 96,
+   "h": 64,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 61
+  },
+  {
+   "id": "tired/rider_b",
+   "prompt": "A lone motorcyclist riding a sleek futuristic motorcycle, strict side view profile facing right, rider leaning forward in dark violet jacket and helmet, small silhouette, turquoise tail light and lavender rim light, both wheels fully visible. Whole motorcycle visible inside the frame, isolated, no ground, no shadow, no outline, not cute, realistic proportions. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 96,
+   "h": 64,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 62
+  },
+  {
+   "id": "tired/drifter_a",
+   "prompt": "A sleeping person floating weightless horizontally in mid-air, lying on their back seen from the side, pale lavender skin and loose pale clothes, long hair and fabric drifting gently as if underwater, arms relaxed, dreamlike. Small distant figure, whole body visible inside the frame, isolated, no ground, no bed, no shadow, no outline, not cute, realistic proportions. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 96,
+   "h": 64,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 71
+  },
+  {
+   "id": "tired/drifter_b",
+   "prompt": "A sleeping person floating weightless horizontally in mid-air, lying on their back seen from the side, pale lavender skin and loose pale clothes, long hair and fabric drifting gently as if underwater, arms relaxed, dreamlike. Small distant figure, whole body visible inside the frame, isolated, no ground, no bed, no shadow, no outline, not cute, realistic proportions. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 96,
+   "h": 64,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 72
+  },
+  {
+   "id": "tired/moon",
+   "prompt": "A pale full moon disc, perfectly round, pale lavender and off-white with dithered violet craters and maria, flat, no glow, no halo, no stars, isolated, fills the frame. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 96,
+   "h": 96,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 81
+  },
+  {
+   "id": "tired/planet",
+   "prompt": "A ringed gas planet seen in a night sky, violet and lavender banded sphere with a wide tilted thin ring around it, dithered shading, flat, no glow, no stars, isolated, whole ring visible inside the frame. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 128,
+   "h": 96,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 82
+  },
+  {
+   "id": "tired/comet",
+   "prompt": "A small bright comet with a pale off-white head and a long thin dithered turquoise and lavender tail streaking diagonally, isolated, no stars, no glow blur. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 64,
+   "h": 32,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 83
+  },
+  {
+   "id": "tired/cloud",
+   "prompt": "A thin long wispy horizontal night cloud, flat stratus streak, dithered violet and lavender, isolated, no moon, no stars. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 128,
+   "h": 48,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 84
+  },
+  {
+   "id": "tired/sign",
+   "prompt": "A glowing neon sign board on a short dark metal pole, seen flat front-on, rectangular panel with abstract alien glyphs in turquoise and pink neon tubes on a dark indigo board, futuristic roadside sign, whole sign and pole visible, isolated, no ground, no shadow. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 48,
+   "h": 64,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 85
+  },
+  {
+   "id": "tired/cover",
+   "prompt": "Album cover: a huge pale full moon and a ringed planet in a violet night sky over an empty straight highway vanishing to the horizon in the centre, a dark low building at the side with one single lit window, calm sea line, graphic, minimal, calm, symmetrical. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 160,
+   "h": 160,
+   "palette": "tired",
+   "no_background": false,
+   "seed": 86
+  },
+  {
+   "id": "tired/anim/rider_4",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The motorcycle rides to the right at steady speed staying in place in the frame, both wheels spinning fast, the rider bobs very slightly up and down with the suspension, nothing else changes, seamless loop.",
+   "first_frame": "art/raw/tired/stills/rider_still.png",
+   "no_background": true,
+   "seed": 101,
+   "extra": {
+    "frame_count": 4
+   },
+   "note": "animate-with-text-v3 rejects target_palette (422); frames are palette-snapped in post"
+  },
+  {
+   "id": "tired/anim/rider_8",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The motorcycle rides to the right at steady speed staying in place in the frame, both wheels spinning fast, the rider bobs very slightly up and down with the suspension, nothing else changes, seamless loop.",
+   "first_frame": "art/raw/tired/stills/rider_still.png",
+   "no_background": true,
+   "seed": 102,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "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",
+     "format": "png"
+    }
+   },
+   "note": "animate-with-text-v3 rejects target_palette (422); frames are palette-snapped in post"
+  },
+  {
+   "id": "tired/anim/drifter_4",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The sleeping person floats weightless in place, long hair and loose clothes drift and sway slowly as if underwater, body rises and sinks very slightly, gentle continuous dreamlike motion, seamless loop.",
+   "first_frame": "art/raw/tired/stills/drifter_still.png",
+   "no_background": true,
+   "seed": 111,
+   "extra": {
+    "frame_count": 4
+   },
+   "note": "animate-with-text-v3 rejects target_palette (422); frames are palette-snapped in post"
+  },
+  {
+   "id": "tired/anim/drifter_8",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The sleeping person floats weightless in place, long hair and loose clothes drift and sway slowly as if underwater, body rises and sinks very slightly, gentle continuous dreamlike motion, seamless loop.",
+   "first_frame": "art/raw/tired/stills/drifter_still.png",
+   "no_background": true,
+   "seed": 112,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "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",
+     "format": "png"
+    }
+   },
+   "note": "animate-with-text-v3 rejects target_palette (422); frames are palette-snapped in post"
+  },
+  {
+   "id": "tired/anim/drifter_b_8",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The sleeping person floats weightless in place, long hair and loose clothes drift and sway slowly as if underwater, body rises and sinks very slightly, gentle continuous dreamlike motion, seamless loop.",
+   "first_frame": "art/raw/tired/stills/drifter_still_b.png",
+   "no_background": true,
+   "seed": 113,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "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",
+     "format": "png"
+    }
+   },
+   "note": "animate-with-text-v3 rejects target_palette (422); frames are palette-snapped in post"
+  },
+  {
+   "id": "tired/lamp_n1",
+   "prompt": "A single tall slender futuristic highway street lamp post seen exactly side-on, thin dark violet metal pole standing vertically in the centre, a short curved arm at the top holding a small glowing turquoise lamp head, small base at the bottom centre, very narrow tall object. Full object visible from base to top, isolated, no ground, no shadow, no outline. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 32,
+   "h": 128,
+   "no_background": true,
+   "seed": 151,
+   "palette": "tired"
+  },
+  {
+   "id": "tired/lamp_n2",
+   "prompt": "A single tall slender futuristic highway street lamp post seen exactly side-on, thin dark violet metal pole standing vertically in the centre, symmetrical T-shaped top with two short arms and two small glowing turquoise lamp heads, one on each side, small base at the bottom centre, very narrow tall object. Full object visible from base to top, isolated, no ground, no shadow, no outline. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 32,
+   "h": 128,
+   "no_background": true,
+   "seed": 152,
+   "palette": "tired"
+  },
+  {
+   "id": "tired/lamp_n3",
+   "prompt": "A single tall slender futuristic highway street lamp post seen exactly side-on, thin dark violet metal pole standing vertically in the centre, topped by a single glowing turquoise lantern head sitting directly on top of the pole, small base at the bottom centre, very narrow tall object. Full object visible from base to top, isolated, no ground, no shadow, no outline. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 32,
+   "h": 128,
+   "no_background": true,
+   "seed": 153,
+   "palette": "tired"
+  },
+  {
+   "id": "tired/anim/drifter_8b",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The sleeping figure stays in the same pose and place, floating weightless. Only the long hair sways slowly like seaweed underwater and the loose dress ripples gently along its hem; arms and legs barely move. Slow, calm, dreamlike, seamless loop.",
+   "first_frame": "art/raw/tired/stills/drifter_still.png",
+   "no_background": true,
+   "seed": 121,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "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",
+     "format": "png"
+    }
+   },
+   "note": "animate-with-text-v3 rejects target_palette (422); frames are palette-snapped in post"
+  },
+  {
+   "id": "tired/anim/drifter_8c",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Underwater-like slow drift: the long hair fans out and curls slowly, the fabric of the clothes billows softly in a wave from shoulders to feet, the body hovers almost motionless in the same horizontal pose. Seamless loop.",
+   "first_frame": "art/raw/tired/stills/drifter_still.png",
+   "no_background": true,
+   "seed": 122,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABACAYAAADlNHIOAAAGG0lEQVR4nO2bz0sjZxjHv1N6WHowOZUQrBuIEQlzCOKhoIc9LeseQhHxUKR47GG3l5WlSI7iQeql+AeEkpMEKTmo7MmDgi1SQgkhNAqxWyT0UGL+gekhPOOTJ+9MZvLrddz5QDDJvJlMnu/z8zUxnn0xjRB9fKb7Aj51QgE0EwqgmVAAzYQCaCYUQDOhAJoJBdBMKIBmQgE0EwqgmVAAzXyu+wKGJb99btH9zd1lQ+e1DIIR1N3QXLZorWzM46RQQ/WuCQBIx2PYKa0FSoRACpDfPrdSmSjq5Zb9XBC9HwhgDchli1YqEwUA0N+gGh8IYA1Y2Zi3PT/IhicCFQEXhxULAK4rzSdhfCBAEUDGr5dbykJL3VAqE8XSuhkYcQIRAbzVVHFxWLHrwkmh1nf9Y+LRC0AdD9Dxfpl6uLFTmSiqd8FKT49agH7G554PdLz/3fsXE7zC4RlLDSDDrXz/Ldr//enbG1cXD6zsywy48a8rza41VBMIyvs7JW/vwV+vs2YMNYjlskVr1ozhutLErBkD90aOyntV8ELKXwt0t5xOxu9Hs/pRWRtuKvfaRBgqAsj4QMdo9XKr668XVAWTjE7n5l2PXO/FcBeHFStpRhyPJ80ImtWPlg4hBhYgly1aMi0Q/YwvPVga56Zyr2w3+RQM9De+k8c7QULE0l9NTISBU1AuW7SAhyio3jUdC+BJoQag48n57XOLUtarjeeO57+p3PecY2Vj3n7sZPx+3i7fw2ntpKJhYAF4KiABAIAXTwCu6ahebilFkIY5LdxCej7vkIDeKHKDxE2aka77TmvHKcTQbSiloXQ8hnQ8htKHsp3D9/fOHF/nZHyJNP7+3pmdwshoXox/U7m3b/VyC/VyC6eFW/taZcQRSTPSkzJHyVja0FQmire5PBJTCfxc/BU/4JuulvLVxnOl0cg4tC6VifZE07v3L5A0I/Y6p/PQenldAHqEp/Vu0XBxWLG8RoKftQMLQHlcko7HsL93hsRUAul45/jm7rJBKYs+/Gnhtqu3p3O5pSvA3du5FyfNiOe0ROu4EJSeSOxUJmpHgpNx6TNK4d0YWIDqnVoAJzZ3lw36AJRWvLaq9IG4eKr05acOqOA1gYx/WrjtWeeWkrzOPMTQNcApCgDYhXlhbsu+YJnT3Tgp1OwOyku9GAVcxJvKPVKZqF3X6Cbhx/zuQ41tOzodj9kCEEvrpiF7eUIOXwDstnNYz3bCqQ2VKeno6o1xdPVwXO5RAYP/c2hgAcjLgY6nuz3m7JTWjFmze5r1Ugt4SvAaQU44dTwSEiK/fW5xA/OaRo8HvZaB5gAawoDu7QiCC1C9a6LRbgAA/vjrJ18XynMt5Wc+V/QryDKdSHihdRvK6PXjmAd814DpmawFPOR3p+0Inn4SUwkA3bXAC0vrpkEfWmVA2T6quhi6qZBdk9fIGCW+ImB6JmttZr4D4J5m5HESwykSpDCqSKGQp/CXUzA3ugrpvXLnVUaBWwSNMhJ8CUD7ODulNYPSkJMQKgEA4Pd/P+DLZ3M967nRF+a2LC/pqt+E6sVQUkxAvUVx8ONvXXtRg3Q8KjwLQAanHcp+Aki4CI12o289mJ7JWv/8XZrIriR9y07Co0IKoII6Ij9fDPBVA45rlz3PeTE+h9LQwtyW5VYTJmV8oONUKoPxmkJr3KZcGi7f5vKe39tXG8q9VqaYdDym7Ig4jXYDr+e/tl8DAK9ZR6X7e51L66ahSmtcHFUNArq3H/x0eyMfxJxEkGKp6oNMczqQIqgig2+rnBRqQ12vrxog32h18cDiE68cxuRzbtC8wDfxdArhZ0dzGHx1QauLB9bR1RuDP5YDF6UYeo5QieN27DGIMAl8T8IyEvhUrBJBIo3PBQW6RSaBn7IIvifhndKasbp4oCyc6XgMiakE8uVfegx9XLvEce3S9uxGu4FGuwF+LqAjCD3HheBr/E7Uj5mR/kCDzwbSsxfmtiyKDOnRcvCSj1UijeyiNTOWX8jwtAQ8dD5POZUMSiB/ovSUeNRfzv0UCAXQTCiAZkIBNBMKoJlQAM2EAmgmFEAzoQCaCQXQTCiAZkIBNBMKoJn/AQR/x8q3KzDGAAAAAElFTkSuQmCC",
+     "format": "png"
+    }
+   },
+   "note": "animate-with-text-v3 rejects target_palette (422); frames are palette-snapped in post"
+  },
+  {
+   "id": "tired/comet_long",
+   "prompt": "A comet streaking across the image: small bright pale off-white round head at the lower left, a very long thin tapering tail of dithered turquoise and lavender sparkles stretching all the way to the upper right corner, spanning the full width of the image, isolated, no stars, no glow blur, no outline. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 64,
+   "h": 32,
+   "no_background": true,
+   "seed": 183,
+   "palette": "tired"
+  }
+ ]
+}

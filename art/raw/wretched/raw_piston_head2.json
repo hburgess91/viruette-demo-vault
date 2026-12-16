@@ -1,0 +1,11 @@
+{
+ "id": "wretched/raw_piston_head2",
+ "prompt": "A massive steel industrial press ram piston head seen exactly from the front, symmetrical: a big heavy riveted rectangular steel block that fills the whole image from the left edge to the right edge, with a short thick round collar on the top centre where the rod attaches and a flat hammer face at the bottom. Dark grey steel plates, rivets, rust streaks, a thin orange highlight. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, flat shading with ordered dithering, no outline, no anti-aliasing.",
+ "w": 48,
+ "h": 48,
+ "palette": "wretched",
+ "no_background": true,
+ "seed": 163,
+ "images": 25,
+ "seconds": 93
+}

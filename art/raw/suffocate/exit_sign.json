@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/exit_sign",
+ "endpoint": "generate-image-v2",
+ "prompt": "A small glowing green rectangular emergency exit sign showing only a simple arrow pointing right, bright green on dark green, no letters. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+ "w": 32,
+ "h": 16,
+ "palette": "suffocate",
+ "no_background": true,
+ "seed": 553,
+ "images": 64,
+ "seconds": 264
+}

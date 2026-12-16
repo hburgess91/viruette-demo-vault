@@ -1,0 +1,11 @@
+{
+ "id": "swam/piano",
+ "prompt": "A black grand piano with its lid propped open, three legs, seen from the side, tilted slightly as if sinking underwater, dark body with teal highlights and a pale keyboard edge. Strict side view profile, single object centred with empty margin around it, nothing cropped. Retro 16-bit PC-98 / Amiga game sprite, crisp hard-edged pixel art, no outline, dithered shading, limited palette, no anti-aliasing, not cute, not cartoon, realistic proportions, no bubbles, no text.",
+ "w": 96,
+ "h": 64,
+ "palette": "swam",
+ "no_background": true,
+ "seed": 484,
+ "images": 9,
+ "seconds": 123
+}

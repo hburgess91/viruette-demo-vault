@@ -56,6 +56,9 @@ ol { list-style: none; }
 .gate-art { position: absolute; inset: 0; background: var(--ink) url('/art/ui/landing.png') center bottom / var(--land-w, 768px) auto no-repeat; }
 .gate-glow { position: absolute; inset: 0; background: radial-gradient(60% 40% at 50% 62%, rgba(168, 42, 34, 0.35), transparent 70%); mix-blend-mode: screen; animation: breathe 5.2s steps(12) infinite alternate; pointer-events: none; }
 @keyframes breathe { from { opacity: 0.25; } to { opacity: 1; } }
+.wide .gate-art { background-position: center 42%; }
+.wide .sub { text-shadow: 0 2px 0 var(--ink), 2px 0 0 var(--ink), -2px 0 0 var(--ink), 0 -2px 0 var(--ink); color: var(--bone); }
+.gate-art::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to right, var(--ink) calc(50% - var(--land-w, 768px) / 2), transparent calc(50% - var(--land-w, 768px) / 2 + 48px), transparent calc(50% + var(--land-w, 768px) / 2 - 48px), var(--ink) calc(50% + var(--land-w, 768px) / 2)); }
 .gate-body { position: relative; width: min(100%, 420px); padding: calc(var(--sat) + 7vh) 28px calc(var(--sab) + 24px); display: flex; flex-direction: column; align-items: center; min-height: 100%; }
 .logo { width: 100%; display: flex; justify-content: center; }
 .logo img { width: min(100%, 400px); height: auto; animation: logo-in 1.1s steps(9) both; }

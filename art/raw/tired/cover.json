@@ -1,0 +1,11 @@
+{
+ "id": "tired/cover",
+ "prompt": "Album cover: a huge pale full moon and a ringed planet in a violet night sky over an empty straight highway vanishing to the horizon in the centre, a dark low building at the side with one single lit window, calm sea line, graphic, minimal, calm, symmetrical. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 160,
+ "h": 160,
+ "palette": "tired",
+ "no_background": false,
+ "seed": 86,
+ "images": 4,
+ "seconds": 74
+}

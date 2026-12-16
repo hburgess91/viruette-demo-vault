@@ -1,0 +1,11 @@
+{
+ "id": "swam/door",
+ "prompt": "A wooden panelled house door torn from its frame, with a round door knob and a small window pane, seen flat from the front, tilted slightly as if drifting underwater, washed blue-grey wood. Strict side view profile, single object centred with empty margin around it, nothing cropped. Retro 16-bit PC-98 / Amiga game sprite, crisp hard-edged pixel art, no outline, dithered shading, limited palette, no anti-aliasing, not cute, not cartoon, realistic proportions, no bubbles, no text.",
+ "w": 48,
+ "h": 80,
+ "palette": "swam",
+ "no_background": true,
+ "seed": 487,
+ "images": 16,
+ "seconds": 82
+}

@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/door",
+ "endpoint": "generate-image-v2",
+ "prompt": "A heavy closed steel bulkhead door seen straight-on, front view: a rounded-corner riveted hatch door filling the frame with a round hand-wheel in the centre, thick frame, burgundy rust streaks, cold grey steel. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+ "w": 64,
+ "h": 96,
+ "palette": "suffocate",
+ "no_background": true,
+ "seed": 552,
+ "images": 9,
+ "seconds": 154
+}

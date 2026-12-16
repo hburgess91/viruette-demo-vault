@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/camera",
+ "endpoint": "generate-image-v2",
+ "prompt": "A wall-mounted CCTV security camera seen from the side, side view: a boxy grey steel camera body with a lens pointing right, on an angled wall bracket arm, small toxic green status light. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+ "w": 48,
+ "h": 32,
+ "palette": "suffocate",
+ "no_background": true,
+ "seed": 551,
+ "images": 36,
+ "seconds": 179
+}

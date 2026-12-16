@@ -1,0 +1,11 @@
+{
+ "id": "tired/strip_far_b",
+ "prompt": "Parallax background layer for a side-scrolling game: flat side-on elevation of a far distant night skyline of slender futuristic towers and spires, a continuous row of building silhouettes spanning the full width edge to edge, varied heights, only the two or three darkest violet and indigo tones, sparse tiny lit windows, small pink antenna lights on the tallest spires. Flat orthographic front view, no perspective, no ground, no street, no moon, no clouds. The buildings fill the lower part and run off the bottom edge; empty sky above. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 384,
+ "h": 160,
+ "palette": "tired",
+ "no_background": true,
+ "seed": 22,
+ "images": 1,
+ "seconds": 136
+}

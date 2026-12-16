@@ -1,0 +1,11 @@
+{
+ "id": "tired/comet_long",
+ "prompt": "A comet streaking across the image: small bright pale off-white round head at the lower left, a very long thin tapering tail of dithered turquoise and lavender sparkles stretching all the way to the upper right corner, spanning the full width of the image, isolated, no stars, no glow blur, no outline. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 64,
+ "h": 32,
+ "no_background": true,
+ "seed": 183,
+ "palette": "tired",
+ "images": 25,
+ "seconds": 112
+}

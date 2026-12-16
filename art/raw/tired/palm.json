@@ -1,0 +1,11 @@
+{
+ "id": "tired/palm",
+ "prompt": "A single tall palm tree at night seen side-on as a dark indigo silhouette, slim slightly curved trunk, drooping fronds, a few lavender rim-light pixels on the edges of the fronds. Full tree visible from base to top, isolated, no ground, no shadow. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 64,
+ "h": 128,
+ "palette": "tired",
+ "no_background": true,
+ "seed": 52,
+ "images": 4,
+ "seconds": 55
+}

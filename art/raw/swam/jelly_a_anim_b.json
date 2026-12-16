@@ -1,0 +1,18 @@
+{
+ "id": "swam/jelly_a_anim_b",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "jellyfish swimming pulse in place: the bell squeezes narrow and tall pushing water, then relaxes wide and flat again, tentacles trailing and swaying behind, seamless loop",
+ "first_frame": "art/raw/swam/_first/jelly_a.png",
+ "no_background": true,
+ "seed": 513,
+ "extra": {
+  "frame_count": 4,
+  "last_frame": {
+   "type": "base64",
+   "base64": "iVBORw0KGgoAAAANSUhEUgAAADAAAABACAYAAABcIPRGAAAEe0lEQVR4nO1aP2jjVhz+VIIHp5hQghGHhweXSYPQdJhQggfX7XAYUY7i0aOHEkLIFI4bSglHCSZ4uqGDuSmjCDe0rodQigmdjAdNDmgwxogSjGk9GIM6mKc+Pck5P+n52qP6pqf3z7/v/f6+lwApUqRIkeL/DGUbm+bKpkfbmYLq9//RfiP993ZkbZQrm16moGIxmuDyzUnknHPAA4DFaIJZ15JCJvEm+/WGBwCVWgkAUDpQH5vu4/z7aylEEi3OlU3v+VkNpQMVRyrBdHcPe39NMd3dw+C+/971t8MJ3l1eJyIRe2GubHrUVI5UAgCY7u4BAFo//wRATBtx/SPWoijhAeC73+42Ws8TS6IJ4QWs8MCKwKaC82CJxCXxichkGmlYUOFLB6ovUJTpRI3fDieB8UKl6AeFTSFEAAAuXtb8NhWAFYgXnj/l0oEamMeSOPm6KCrO5gR401kn/O1wEhBqnfDrSFy8rAlpQUgD1GF5AaOEigI7j9+HttmgsAmETYgFLwz7LbJHEggRoHH+vwQhAoP7PvSnRqDvMad93+ny4/pTA79OHCxGm2tRKOZSR6YkaMY9/vKryPmi44P7Ps4aV0K5IFYio+3frSsAwDPzJDSv80s78F35oh6aQ9d//u1r5DUCp32Dud0Tkil2KTHrWgolsxy7mNs9JVc2vUJlFctHnWB25vvZ9bOupWS1Q09UeCBhFKKqnts9JasdeoVKEYZOAgIXKsXApaZQKWI5dgN75MpmLOGBhAR4GDpBf+DAtR2fCADkNQLXdnBx9AJO+8bvpwfAEhJFLAKs+llYpy2MOnfIa8TvoyaT1wi+MauY2z1l50neH09y+oAEDcy6lrJfb3g7T/KY2z2FnmZ/4PhmBCCgEQDCRds6SDEhejXMlU1v+TD1T921HRnbPwqpPgAAi4nta4E1Jeu0hcXEVvbrDW/WtRSRZPUYpBKg4ZDUqwBW9s+a0TYglcD5j13frtk8wNu/TEglcNV8BbN5DNd2QidP6lVktUMpjstCug/0B07ge9S5Q+f6FoZOQOpVoUJtE8QiQEsJvn9u9xSnfeM7L83AeW2V4AydJEpaUUisAZYMTUps8qIwdIJ3l9eh9euS4qaQbkIA/LdRNg/0Bw6WYxfZZ7rU39oKgbPGFYCwBgD8+z7AmwzfzmqH3vOz1dMLrwFSr2I5diPflz4YARFUaiUsxy4MncDQVxWp2TwOzUviB9IJzO2eYp22/NIaWJURLJZjV5opSSGwLqzyV8S8RmCdtjC3e0rS6EOxNRPiExr/LQtbIxBV/2yjvJZOIKNqHqlXI088rxGYzWOpNdFWoxALQyehlwoZECbAOit1xCiHHDbfBhyYv2LKwgfVAAA/CsnaN/HfiWl1yd/GKNg+PqzKqEwTa4C+yLF9w+ZbLCb26s3nYRq5jn1OWZdHNoF0EzJ0ghftV6E+2aZDIYUA+8TIlw0fJXY+/eyff/ZQNU/74bWXUTW/T0YJQbGVKLT88yFkKtQnPjpkVC1w+ilSpEiRIoVM/A35NV2v6m3YFgAAAABJRU5ErkJggg==",
+   "format": "png"
+  }
+ },
+ "images": 5,
+ "seconds": 19
+}

@@ -1,0 +1,18 @@
+{
+ "id": "swam/swimmer_anim_b",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "one single slow breaststroke swimming cycle underwater, staying in the same spot: the arms sweep outward and back along the body, the knees bend and the legs do a wide frog kick, then the arms fold under the chest and stretch forward again to the starting pose. Clothes and hair drift weightlessly. Side view facing right, no outline, seamless loop.",
+ "first_frame": "art/raw/swam/_first/swimmer.png",
+ "no_background": true,
+ "seed": 525,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": {
+   "type": "base64",
+   "base64": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABACAYAAADlNHIOAAAEkElEQVR4nO2aP2gcRxTGP5lF1R4ciwhHMOE4uVjCcYgUtotDuBBCxRXCGJFaHCqCCCpUq1ARQpoIYVQZk1oIY4IISxDBhSoFzHFcYBuLLVwEE8SClO5gU8iz92529q9u7rzO+zXam5md3f2+mXlvdgUwDMMwDMMwDMMwDMMwDMMwDPO5MzfrG9CBYVoBAAxvrlKfT7SlZDlvUhjTupBOZMFX7Q3YdRuHzr7SCCr692t7kf7iztNBaWcAFZEIDgB4sfMSfdcL24pygUp0FYfOvnYTSmmAYVpBnIgtux4eHzsOAMCu24Wu07Lr6B5sajXhnq6OdWGYVrBqb8D1XBw6+3A9F67nhvV05Nt1O1Z8apSA9gOMDNRJaWcAcLtGz9e+DgBg5f4ygNFodz0308iXjei7XmjE1vNdPFt5qHUGTC0I0zX7rg8kzjdMK9hub8W2k0c0RZhDZ4xg6/nuXW4vF9NLt0wrOL++BAC0K42JjSphbNbAmsbybgcA4J8OUO00sf74QfmDMBVf0K40AEwu1RNGiIwoLy27jmqnGSnXvQTdOQgbphWoNjO0/qj3KlJ+fn2J8+vL1POzMry5mhveXM397h5H0s40XM+dSsBVUchZKtjJ2QWA+JEiG9BaXFL2qWtGxCFmiuu52FhbC8vpLNA9+oGcBoiHEqLLPFt5CGA8SM5/ZeOPv34DAPTf9cK2uowwTCu4Z9bC38evf1W2uxh4qD8x8MU/9+GfDsLyvuthebczFfGBHAYYphUI4ekNU6qdJuymgWbtm7DsqPcqIvakjFCN8rjBoaL2aAHVf324gyH80wG6B5thXR7x5fvIc26hGaDixc7LSFn3YBNy8KUII+JMAEZGqMgjtsyHhfdoLS6NGUChZqRxcnYRZk1AvqVrYlNMmEONOHYc7P35Y+q5aTOiXWng5OwCdnO0bXEHw7E2VEBZPCGQoNppovZo4fb4owEfFt5j/hc/cm1VZiQj+hbX1TYDskCN+OntG+wcrod1SSNdIM+KdqUxZiodZUmoMi+K6D/NgDhUM6RIzLiTAUnv3UVdkhBZDAFGy9Dg77dhfFEtbXQmyf333/ViryfqkpY7mUkF6MKd0KCclIICt2LJ4shkMaNdaSTGFCBZ6LS+p/khRlA41ZMDYNKSkGW0qigiZBJJ5pTCgLR9AIUGprRRO2myLDeUWYkP5HgbaphWIIKhHPUBdRo6K1qLS6HQ9K+AmjBL8YGMBlDx4zYr3YPNcI8waTOy7BdU7eX0VhVkZyk+kHMnDBT7T4OsS1BcXMiTvsp8t/Q0PJ612CoyL0F5bn54czVnmFawcXKEXt8DoCfoqpYXgRD+UxSdou9T20cDfMcHAKxvR9/R51lSqNByfk8pi/AC7Z8kq2tV+I5faHTH/aZBVBhTNuEFU/km7H3pJ9ZneTtKoRkMUD7RKdoN8B0fO9uPI8tHXEyIa0eDqaDMwgu0GvDkQQ2v4Y+Vpb0qUAkNfB5iq9D6UIZpBavdH7D387cAouJ/inn5tNH+sEkfcf5vYjMMwzAMwzAMwzAMwzAMwzAMwzAz4D9vFGdvrp9DngAAAABJRU5ErkJggg==",
+   "format": "png"
+  }
+ },
+ "images": 9,
+ "seconds": 25
+}

@@ -1,0 +1,11 @@
+{
+ "id": "wretched/raw_dancer_b",
+ "prompt": "A woman with a sharp bob haircut, tight top and wide flared trousers dancing stiff angular robotic disco, arms bent at right angles like a mannequin, one knee bent. Full body, side view, standing on the ground, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+ "w": 64,
+ "h": 64,
+ "palette": "wretched",
+ "no_background": true,
+ "seed": 52,
+ "images": 16,
+ "seconds": 68
+}

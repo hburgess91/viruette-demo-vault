@@ -1,0 +1,11 @@
+{
+ "id": "wretched/raw_street_1",
+ "prompt": "Tall portrait night scene of an oppressive Cold War East Berlin street, 1977, completely deserted, no people. One monumental brutalist concrete tower block rising up the centre of the frame, a television tower and gantry cranes and factory chimneys on the skyline, at street level the entrance of an underground discotheque with a red neon sign made of abstract angular glyphs, tall sodium street lamps with orange light, wet empty road reflecting the lights in the foreground. Stark geometric composition, heavy black shadows, harsh sodium light. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 384,
+ "h": 688,
+ "palette": "wretched",
+ "no_background": false,
+ "seed": 42,
+ "images": 1,
+ "seconds": 112
+}

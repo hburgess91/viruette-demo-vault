@@ -1,0 +1,14 @@
+{
+ "id": "tired/anim/drifter_4",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "The sleeping person floats weightless in place, long hair and loose clothes drift and sway slowly as if underwater, body rises and sinks very slightly, gentle continuous dreamlike motion, seamless loop.",
+ "first_frame": "art/raw/tired/stills/drifter_still.png",
+ "no_background": true,
+ "seed": 111,
+ "extra": {
+  "frame_count": 4
+ },
+ "note": "animate-with-text-v3 rejects target_palette (422); frames are palette-snapped in post",
+ "images": 5,
+ "seconds": 19
+}

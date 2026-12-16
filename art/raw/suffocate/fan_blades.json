@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/fan_blades",
+ "endpoint": "generate-image-v2",
+ "prompt": "A heavy industrial ventilation fan rotor seen exactly head-on, perfectly circular and symmetrical, centred: a round steel hub with bolts and six broad thick steel blades radiating outwards, dark grey worn steel with burgundy rust, no housing, no frame, no cage, only the rotor. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+ "w": 168,
+ "h": 168,
+ "palette": "suffocate",
+ "no_background": true,
+ "seed": 531,
+ "images": 4,
+ "seconds": 80
+}

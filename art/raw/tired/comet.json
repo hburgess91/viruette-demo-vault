@@ -1,0 +1,11 @@
+{
+ "id": "tired/comet",
+ "prompt": "A small bright comet with a pale off-white head and a long thin dithered turquoise and lavender tail streaking diagonally, isolated, no stars, no glow blur. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 64,
+ "h": 32,
+ "palette": "tired",
+ "no_background": true,
+ "seed": 83,
+ "images": 25,
+ "seconds": 143
+}

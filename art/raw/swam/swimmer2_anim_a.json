@@ -1,0 +1,18 @@
+{
+ "id": "swam/swimmer2_anim_a",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "one single slow breaststroke swimming cycle underwater, staying in the same spot: the arms sweep outward and back along the body, the knees bend and the legs do a wide frog kick, then the arms fold under the chest and stretch forward again to the starting pose. Clothes and hair drift weightlessly. Side view facing right, no outline, seamless loop.",
+ "first_frame": "art/raw/swam/_first/swimmer2.png",
+ "no_background": true,
+ "seed": 526,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": {
+   "type": "base64",
+   "base64": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABACAYAAADlNHIOAAADGUlEQVR4nO3ZPWgTYRwG8KcQghQpQSSUkOHA4hBKcSqlOHQIWkqHjMVJRDo4SAcncRJx0NVBHKQ4FCfJUKS0IhmKxE6lVAdJ4YYQQugQRDuEwDn9z7v3PnJ36V1y4flN6X3kLs9z996bFCAiIiIiIiIiIiIiIiIiIkqRmXLFmClXjFGfRxBToz6BOEkJv79UpwBgurRsZAp5z+1luyRNTAFq2G7rRLY469i/12ybr5MsYmIKEG5FeA1H1iKsBaj7x2niCgCA0tqW0ezpjuX9VgcAkCnkkS3OOkJXJVFCJu4DJG2mXDF0/QgAML24YC6/ODqBOv6rd0C/1XFsE7eJvAPUIUeufC8S+u35VWxulAEAlaW5dA1B28+qBgDcf1EZi1Ldxn2/Inbef7D9nYoCJHRVnCXUja55zKWpXKDjTJeWzX2sQ0y/1TGD7+6eIrc+b65LqoDIzwCv8B99emX7wBc/v428DDmHutE1Hrx+C62Vw+Hpnq0Ma/hJutRwsrMlI3Mt57n+Msqwhu5FyvDb9uTsGACg1/q4qf9xFNC53vQ9huwnot71QwdSrTcMwH7LWu8AN8MUEaSAsE7OjlFr/J+Srsw5v6ipao027hxesS37pV3Fy4flUJ9tqAIkfPH0+RvbepkOeglSRGltyzyGrh/h64/P4U4yJLkzBqk12thZ3Rj6Ao70BmrwgDN8P4OK0bRFz3XNno79g+3Ax4pT+/u57e8oD+7QD2Fr+N3dU3N5s6ejmNUCvYemLdpK8AtcZZ1KytW6cONWoH3Dbu8n97cL9Xt0td4wwpYQujG3MV/I3DtoEVFIcTIUWYeMQcF6DS9hCxT586L5Ouq0NbYpovWnX7lqw1zpXtQCRNAi1BA351YcGbxr1Fwf9G7bDiuRLxsyK8oU8ihmNTPEsIWozw63B7J1RvP47qpjnVUcgYaV+AkMmqIGlSnksX+w7Xvl+81oxiF8YMQ/xkUtQ4a29ScbgebsVuMSvBirkwnj3t5HY1D44xa2m9T+P8At/DQErkptASKNoRMREREREREREREREREREVEC/gF5Kj0v5n5iPQAAAABJRU5ErkJggg==",
+   "format": "png"
+  }
+ },
+ "images": 9,
+ "seconds": 25
+}

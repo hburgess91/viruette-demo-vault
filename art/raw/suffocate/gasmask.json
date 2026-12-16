@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/gasmask",
+ "endpoint": "generate-image-v2",
+ "prompt": "A military gas mask seen exactly head-on, symmetrical: two large round glass eye lenses, a round filter canister at the mouth, dark rubber, straps, cold grey highlights, one toxic green reflection in the lenses. Menacing, no face visible. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+ "w": 64,
+ "h": 64,
+ "palette": "suffocate",
+ "no_background": true,
+ "seed": 556,
+ "images": 16,
+ "seconds": 105
+}

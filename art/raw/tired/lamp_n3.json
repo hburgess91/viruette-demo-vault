@@ -1,0 +1,11 @@
+{
+ "id": "tired/lamp_n3",
+ "prompt": "A single tall slender futuristic highway street lamp post seen exactly side-on, thin dark violet metal pole standing vertically in the centre, topped by a single glowing turquoise lantern head sitting directly on top of the pole, small base at the bottom centre, very narrow tall object. Full object visible from base to top, isolated, no ground, no shadow, no outline. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 32,
+ "h": 128,
+ "no_background": true,
+ "seed": 153,
+ "palette": "tired",
+ "images": 4,
+ "seconds": 68
+}

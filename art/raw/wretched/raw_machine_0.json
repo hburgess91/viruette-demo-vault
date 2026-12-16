@@ -1,0 +1,11 @@
+{
+ "id": "wretched/raw_machine_0",
+ "prompt": "Tall portrait interior of a vast deserted Cold War power plant machine hall at night, seen straight-on. Huge riveted steel boilers and turbines, fat pipes running up the walls, round pressure gauges with pale dials, steel catwalks and ladders stacked in horizontal tiers, big cog wheels, and low in the centre a furnace mouth glowing fierce orange. No people. Stark geometric composition, heavy black shadows, cold grey steel, rust, crimson and orange furnace light. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 384,
+ "h": 688,
+ "palette": "wretched",
+ "no_background": false,
+ "seed": 31,
+ "images": 1,
+ "seconds": 93
+}

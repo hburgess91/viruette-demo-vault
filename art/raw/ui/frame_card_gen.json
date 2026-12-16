@@ -1,0 +1,12 @@
+{
+ "id": "ui/frame_card_gen",
+ "endpoint": "generate-ui-v2",
+ "prompt": "empty square frame border, thin double-rule line plate in pale bone colour on black, small rivet ornaments in the four corners, flat austere printed-matter look, 1 pixel lines, symmetric, hollow transparent centre, no gold, no gems, no wood",
+ "w": 48,
+ "h": 48,
+ "palette": "ui",
+ "no_background": true,
+ "seed": 401,
+ "images": 32,
+ "seconds": 130
+}

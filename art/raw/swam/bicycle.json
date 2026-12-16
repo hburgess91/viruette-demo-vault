@@ -1,0 +1,11 @@
+{
+ "id": "swam/bicycle",
+ "prompt": "An old city bicycle with two spoked wheels, frame, handlebars and saddle, seen exactly from the side, tilted slightly as if drifting underwater, thin pale metal lines. Strict side view profile, single object centred with empty margin around it, nothing cropped. Retro 16-bit PC-98 / Amiga game sprite, crisp hard-edged pixel art, no outline, dithered shading, limited palette, no anti-aliasing, not cute, not cartoon, realistic proportions, no bubbles, no text.",
+ "w": 64,
+ "h": 48,
+ "palette": "swam",
+ "no_background": true,
+ "seed": 488,
+ "images": 16,
+ "seconds": 95
+}

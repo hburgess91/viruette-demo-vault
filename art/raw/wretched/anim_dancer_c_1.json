@@ -1,0 +1,14 @@
+{
+ "id": "wretched/anim_dancer_c_1",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Dancing stiff angular robotic disco in place: the arms snap between sharp right-angle poses like a mannequin, the head turns sharply, small mechanical hip shifts. The feet stay planted on the same spot. Side view, silhouette.",
+ "first_frame": "art/raw/wretched/raw_dancer_c2.4.png",
+ "no_background": true,
+ "seed": 221,
+ "extra": {
+  "frame_count": 8
+ },
+ "note": "animate-with-text-v3 rejects target_palette; frames are snapped to the wretched palette in post",
+ "images": 9,
+ "seconds": 31
+}

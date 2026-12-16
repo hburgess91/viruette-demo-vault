@@ -1,0 +1,11 @@
+{
+ "id": "swam/kelp_still",
+ "prompt": "A single tall strand of kelp seaweed growing straight up from the bottom edge to near the top, long wavy blades, deep teal and seafoam green, narrow vertical plant. Strict side view profile, single object centred with empty margin around it, nothing cropped. Retro 16-bit PC-98 / Amiga game sprite, crisp hard-edged pixel art, no outline, dithered shading, limited palette, no anti-aliasing, not cute, not cartoon, realistic proportions, no bubbles, no text.",
+ "w": 32,
+ "h": 128,
+ "palette": "swam",
+ "no_background": true,
+ "seed": 471,
+ "images": 4,
+ "seconds": 68
+}

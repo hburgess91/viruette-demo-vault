@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/tex_ceil",
+ "endpoint": "generate-image-v2",
+ "prompt": "Seamless tileable texture of a dark steel ceiling panel seen from directly below with one single long white fluorescent tube lamp running horizontally across the middle from the left edge to the right edge, dark grey panel seams and rivets. Flat orthographic front-on seamless tileable game texture, even flat lighting, no perspective, no vignette, no border frame, crisp dithered pixel art, 16-bit era, limited palette, no anti-aliasing, no text.",
+ "w": 64,
+ "h": 64,
+ "palette": "suffocate",
+ "no_background": false,
+ "seed": 524,
+ "images": 16,
+ "seconds": 74
+}

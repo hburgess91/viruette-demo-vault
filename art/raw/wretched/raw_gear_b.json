@@ -1,0 +1,11 @@
+{
+ "id": "wretched/raw_gear_b",
+ "prompt": "A large flat steel industrial cog wheel gear seen exactly from the front, perfectly circular with many square teeth all around, round hub in the centre with six spokes and bolts, grey steel with rust patches. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, flat shading with ordered dithering, no outline, no anti-aliasing, single object centred with empty margin around it.",
+ "w": 96,
+ "h": 96,
+ "palette": "wretched",
+ "no_background": true,
+ "seed": 62,
+ "images": 4,
+ "seconds": 68
+}

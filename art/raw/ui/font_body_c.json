@@ -1,0 +1,13 @@
+{
+ "id": "ui/font_body_c",
+ "endpoint": "generate-font-pro",
+ "prompt": "classic 8x8 bitmap computer terminal font, plain sans-serif, every stroke exactly 1 pixel thick, uniform thin weight on all letters, clear lowercase with distinct ascenders and descenders, clean digits, monochrome",
+ "seed": 213,
+ "extra": {
+  "weight": "Regular",
+  "glyph_px": 8,
+  "font_name": "Viruette Body"
+ },
+ "images": 1,
+ "seconds": 111
+}

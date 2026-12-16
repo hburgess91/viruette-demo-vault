@@ -1,0 +1,282 @@
+{
+ "assets": [
+  {
+   "id": "suffocate/bg_fanroom_a",
+   "endpoint": "generate-image-v2",
+   "prompt": "Tall portrait interior of a claustrophobic industrial ventilation shaft chamber, seen straight-on from the floor. The upper centre of the back wall is dominated by one enormous circular fan housing: a thick riveted steel ring around a perfectly round, completely empty pitch-black hole, no fan blades, no grille, just darkness inside. Steel ducts and pipes run down both side walls, black cables hang down from the ceiling, a dim fluorescent tube, a metal grated floor at the bottom, one closed heavy steel bulkhead door with a hand-wheel at floor level. Burgundy rust-stained steel walls, cold grey metal, two small toxic green indicator lamps. Nobody present. Airless, oppressive, heavy black shadows. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "suffocate",
+   "no_background": false,
+   "seed": 501
+  },
+  {
+   "id": "suffocate/bg_fanroom_b",
+   "endpoint": "generate-image-v2",
+   "prompt": "Tall portrait interior of a claustrophobic industrial ventilation shaft chamber, seen straight-on from the floor. The upper centre of the back wall is dominated by one enormous circular fan housing: a thick riveted steel ring around a perfectly round, completely empty pitch-black hole, no fan blades, no grille, just darkness inside. Steel ducts and pipes run down both side walls, black cables hang down from the ceiling, a dim fluorescent tube, a metal grated floor at the bottom, one closed heavy steel bulkhead door with a hand-wheel at floor level. Burgundy rust-stained steel walls, cold grey metal, two small toxic green indicator lamps. Nobody present. Airless, oppressive, heavy black shadows. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "suffocate",
+   "no_background": false,
+   "seed": 502
+  },
+  {
+   "id": "suffocate/bg_monitors_a",
+   "endpoint": "generate-image-v2",
+   "prompt": "Tall portrait interior of an abandoned surveillance control room, seen straight-on. The back wall is filled by a steel rack holding a grid of twelve boxy CRT monitors, three columns by four rows, every screen switched off: blank flat black glass, nothing displayed. Below them a metal desk with a control console and one single empty swivel chair seen from behind, tangled black cables spilling over the floor and hanging from the ceiling, a fluorescent tube overhead, burgundy walls, cold steel grey equipment, one small toxic green standby lamp. Nobody present. Airless, oppressive, heavy black shadows. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "suffocate",
+   "no_background": false,
+   "seed": 511
+  },
+  {
+   "id": "suffocate/bg_monitors_b",
+   "endpoint": "generate-image-v2",
+   "prompt": "Tall portrait interior of an abandoned surveillance control room, seen straight-on. The back wall is filled by a steel rack holding a grid of twelve boxy CRT monitors, three columns by four rows, every screen switched off: blank flat black glass, nothing displayed. Below them a metal desk with a control console and one single empty swivel chair seen from behind, tangled black cables spilling over the floor and hanging from the ceiling, a fluorescent tube overhead, burgundy walls, cold steel grey equipment, one small toxic green standby lamp. Nobody present. Airless, oppressive, heavy black shadows. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "suffocate",
+   "no_background": false,
+   "seed": 512
+  },
+  {
+   "id": "suffocate/tex_wall",
+   "endpoint": "generate-image-v2",
+   "prompt": "Seamless tileable texture of a riveted grey steel wall panel with one horizontal pipe run across it and dark grime streaks, burgundy rust stains. Flat orthographic front-on seamless tileable game texture, even flat lighting, no perspective, no vignette, no border frame, crisp dithered pixel art, 16-bit era, limited palette, no anti-aliasing, no text.",
+   "w": 64,
+   "h": 64,
+   "palette": "suffocate",
+   "no_background": false,
+   "seed": 521
+  },
+  {
+   "id": "suffocate/tex_wall2",
+   "endpoint": "generate-image-v2",
+   "prompt": "Seamless tileable texture of a grey steel wall panel with a louvred ventilation grille (horizontal slats) and a horizontal burgundy hazard stripe band, rivets, grime. Flat orthographic front-on seamless tileable game texture, even flat lighting, no perspective, no vignette, no border frame, crisp dithered pixel art, 16-bit era, limited palette, no anti-aliasing, no text.",
+   "w": 64,
+   "h": 64,
+   "palette": "suffocate",
+   "no_background": false,
+   "seed": 522
+  },
+  {
+   "id": "suffocate/tex_floor",
+   "endpoint": "generate-image-v2",
+   "prompt": "Seamless tileable texture of an industrial metal floor grating seen from directly above: a regular steel grid of small dark openings, worn dark grey metal. Flat orthographic front-on seamless tileable game texture, even flat lighting, no perspective, no vignette, no border frame, crisp dithered pixel art, 16-bit era, limited palette, no anti-aliasing, no text.",
+   "w": 64,
+   "h": 64,
+   "palette": "suffocate",
+   "no_background": false,
+   "seed": 523
+  },
+  {
+   "id": "suffocate/tex_ceil",
+   "endpoint": "generate-image-v2",
+   "prompt": "Seamless tileable texture of a dark steel ceiling panel seen from directly below with one single long white fluorescent tube lamp running horizontally across the middle from the left edge to the right edge, dark grey panel seams and rivets. Flat orthographic front-on seamless tileable game texture, even flat lighting, no perspective, no vignette, no border frame, crisp dithered pixel art, 16-bit era, limited palette, no anti-aliasing, no text.",
+   "w": 64,
+   "h": 64,
+   "palette": "suffocate",
+   "no_background": false,
+   "seed": 524
+  },
+  {
+   "id": "suffocate/fan_blades",
+   "endpoint": "generate-image-v2",
+   "prompt": "A heavy industrial ventilation fan rotor seen exactly head-on, perfectly circular and symmetrical, centred: a round steel hub with bolts and six broad thick steel blades radiating outwards, dark grey worn steel with burgundy rust, no housing, no frame, no cage, only the rotor. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+   "w": 168,
+   "h": 168,
+   "palette": "suffocate",
+   "no_background": true,
+   "seed": 531
+  },
+  {
+   "id": "suffocate/figure_1",
+   "endpoint": "generate-image-v2",
+   "prompt": "A gaunt standing humanoid silhouette facing the viewer, front view, full body from head to feet, very tall and thin, arms hanging straight down too long, small head, slightly wrong proportions, featureless near-black body with no face, a thin one pixel rim light of cold pale grey along one side. Unsettling watcher figure standing still. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+   "w": 48,
+   "h": 96,
+   "palette": "suffocate",
+   "no_background": true,
+   "seed": 541
+  },
+  {
+   "id": "suffocate/figure_2",
+   "endpoint": "generate-image-v2",
+   "prompt": "A gaunt standing humanoid silhouette facing the viewer, front view, full body from head to feet, very tall and thin, arms hanging straight down too long, small head, slightly wrong proportions, featureless near-black body with no face, a thin one pixel rim light of cold pale grey along one side. Unsettling watcher figure standing still. Narrow sloping shoulders, head tilted slightly. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+   "w": 48,
+   "h": 96,
+   "palette": "suffocate",
+   "no_background": true,
+   "seed": 542
+  },
+  {
+   "id": "suffocate/camera",
+   "endpoint": "generate-image-v2",
+   "prompt": "A wall-mounted CCTV security camera seen from the side, side view: a boxy grey steel camera body with a lens pointing right, on an angled wall bracket arm, small toxic green status light. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+   "w": 48,
+   "h": 32,
+   "palette": "suffocate",
+   "no_background": true,
+   "seed": 551
+  },
+  {
+   "id": "suffocate/door",
+   "endpoint": "generate-image-v2",
+   "prompt": "A heavy closed steel bulkhead door seen straight-on, front view: a rounded-corner riveted hatch door filling the frame with a round hand-wheel in the centre, thick frame, burgundy rust streaks, cold grey steel. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+   "w": 64,
+   "h": 96,
+   "palette": "suffocate",
+   "no_background": true,
+   "seed": 552
+  },
+  {
+   "id": "suffocate/exit_sign",
+   "endpoint": "generate-image-v2",
+   "prompt": "A small glowing green rectangular emergency exit sign showing only a simple arrow pointing right, bright green on dark green, no letters. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+   "w": 32,
+   "h": 16,
+   "palette": "suffocate",
+   "no_background": true,
+   "seed": 553
+  },
+  {
+   "id": "suffocate/beacon",
+   "endpoint": "generate-image-v2",
+   "prompt": "A small rotating warning beacon lamp: a red dome light on a short dark grey base, front view. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+   "w": 16,
+   "h": 16,
+   "palette": "suffocate",
+   "no_background": true,
+   "seed": 554
+  },
+  {
+   "id": "suffocate/valve",
+   "endpoint": "generate-image-v2",
+   "prompt": "A round industrial hand-wheel valve seen head-on: a spoked circular steel wheel with a central hub, burgundy red painted, worn. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+   "w": 32,
+   "h": 32,
+   "palette": "suffocate",
+   "no_background": true,
+   "seed": 555
+  },
+  {
+   "id": "suffocate/gasmask",
+   "endpoint": "generate-image-v2",
+   "prompt": "A military gas mask seen exactly head-on, symmetrical: two large round glass eye lenses, a round filter canister at the mouth, dark rubber, straps, cold grey highlights, one toxic green reflection in the lenses. Menacing, no face visible. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+   "w": 64,
+   "h": 64,
+   "palette": "suffocate",
+   "no_background": true,
+   "seed": 556
+  },
+  {
+   "id": "suffocate/hand",
+   "endpoint": "generate-image-v2",
+   "prompt": "A single open human hand pressed flat against glass, palm facing the viewer, five long thin fingers spread and pointing up, wrist at the bottom, pale cold fluorescent grey-white skin with dithered grey shading. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+   "w": 64,
+   "h": 96,
+   "palette": "suffocate",
+   "no_background": true,
+   "seed": 557
+  },
+  {
+   "id": "suffocate/cover_a",
+   "endpoint": "generate-image-v2",
+   "prompt": "A long narrow industrial corridor in one-point perspective vanishing into darkness, steel walls with pipes, fluorescent ceiling tubes, one single small bright toxic green light at the far end, a tiny gaunt black silhouette figure standing far away in the middle. Burgundy and cold grey steel, oppressive, airless. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 160,
+   "h": 160,
+   "palette": "suffocate",
+   "no_background": false,
+   "seed": 561
+  },
+  {
+   "id": "suffocate/cover_b",
+   "endpoint": "generate-image-v2",
+   "prompt": "A gas mask filling the whole frame seen head-on, symmetrical, two huge round dark glass lenses each reflecting a small toxic green fluorescent light, round filter canister, dark rubber with cold grey highlights, burgundy darkness behind. Menacing album cover. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 160,
+   "h": 160,
+   "palette": "suffocate",
+   "no_background": false,
+   "seed": 562
+  },
+  {
+   "id": "suffocate/figure_c_anim_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The dark standing figure stays rooted in place, body, arms and legs perfectly still; only its head twitches: the head jerks sharply sideways to its shoulder, snaps back upright. Unnatural twitchy glitch movement, loops back to the first pose.",
+   "note": "no palette field: animate-with-text-v3 rejects target_palette (422); frames are snapped to the suffocate palette in post",
+   "first_frame": "art/raw/suffocate/figure_1.7.png",
+   "seed": 601,
+   "no_background": true,
+   "extra": {
+    "frame_count": 4
+   }
+  },
+  {
+   "id": "suffocate/figure_c_anim_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The dark standing figure stays rooted in place, body, arms and legs perfectly still; only its head twitches: the head jerks sharply sideways to its shoulder, snaps back upright. Unnatural twitchy glitch movement, loops back to the first pose.",
+   "note": "no palette field: animate-with-text-v3 rejects target_palette (422); frames are snapped to the suffocate palette in post",
+   "first_frame": "art/raw/suffocate/figure_2.8.png",
+   "seed": 602,
+   "no_background": true,
+   "extra": {
+    "frame_count": 4
+   }
+  },
+  {
+   "id": "suffocate/camera_anim_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The security camera pans: the camera head swivels on its fixed wall bracket, turning from pointing right to pointing toward the viewer and back again. The wall bracket does not move. Mechanical surveillance sweep, loops back to the first pose.",
+   "note": "no palette field: animate-with-text-v3 rejects target_palette (422); frames are snapped to the suffocate palette in post",
+   "first_frame": "art/raw/suffocate/camera.23.png",
+   "seed": 611,
+   "no_background": true,
+   "extra": {
+    "frame_count": 4
+   }
+  },
+  {
+   "id": "suffocate/camera_anim_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The security camera pans: the camera head swivels on its fixed wall bracket, turning from pointing right to pointing toward the viewer and back again. The wall bracket does not move. Mechanical surveillance sweep, loops back to the first pose.",
+   "note": "no palette field: animate-with-text-v3 rejects target_palette (422); frames are snapped to the suffocate palette in post",
+   "first_frame": "art/raw/suffocate/camera.16.png",
+   "seed": 612,
+   "no_background": true,
+   "extra": {
+    "frame_count": 4
+   }
+  },
+  {
+   "id": "suffocate/fan_blades_192a",
+   "endpoint": "generate-image-v2",
+   "prompt": "A huge heavy industrial ventilation fan rotor seen exactly head-on in flat orthographic view, perfectly circular and radially symmetrical, centred, filling the whole image from edge to edge: a round bolted steel hub in the exact centre and six identical broad thick pitched steel blades evenly spaced, radiating outwards to the image edges. Dark grey worn steel with burgundy rust on the blade edges. No housing, no ring, no frame, no cage, only the rotor. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+   "w": 192,
+   "h": 192,
+   "palette": "suffocate",
+   "no_background": true,
+   "seed": 631
+  },
+  {
+   "id": "suffocate/fan_blades_192b",
+   "endpoint": "generate-image-v2",
+   "prompt": "A huge heavy industrial ventilation fan rotor seen exactly head-on in flat orthographic view, perfectly circular and radially symmetrical, centred, filling the whole image from edge to edge: a round bolted steel hub in the exact centre and six identical broad thick pitched steel blades evenly spaced, radiating outwards to the image edges. Dark grey worn steel with burgundy rust on the blade edges. No housing, no ring, no frame, no cage, only the rotor. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+   "w": 192,
+   "h": 192,
+   "palette": "suffocate",
+   "no_background": true,
+   "seed": 632
+  },
+  {
+   "id": "suffocate/fan_blades_192c",
+   "endpoint": "generate-image-v2",
+   "prompt": "A huge heavy industrial ventilation fan rotor seen exactly head-on in flat orthographic view, perfectly circular and radially symmetrical, centred, filling the whole image from edge to edge: a round bolted steel hub in the exact centre and five identical broad thick pitched steel blades evenly spaced, radiating outwards to the image edges. Dark grey worn steel with burgundy rust on the blade edges. No housing, no ring, no frame, no cage, only the rotor. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+   "w": 192,
+   "h": 192,
+   "palette": "suffocate",
+   "no_background": true,
+   "seed": 633
+  }
+ ]
+}

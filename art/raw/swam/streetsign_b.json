@@ -1,0 +1,11 @@
+{
+ "id": "swam/streetsign_b",
+ "prompt": "A street corner sign post seen from the side: a tall thin straight metal pole with two narrow blank rectangular street-name blades crossed at the top, pole slightly bent, washed blue-grey metal, tilted a little as if drifting underwater, no lettering. Single object filling most of the frame, nothing cropped. Retro 16-bit PC-98 / Amiga game sprite, bold clean readable silhouette, crisp hard-edged pixel art, no outline, flat shading with few colours, limited palette, no anti-aliasing, no noise, not cute, not cartoon, no bubbles, no text.",
+ "w": 32,
+ "h": 64,
+ "palette": "swam",
+ "no_background": true,
+ "seed": 531,
+ "images": 25,
+ "seconds": 87
+}

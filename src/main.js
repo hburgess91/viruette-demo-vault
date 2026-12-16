@@ -27,11 +27,14 @@ let viz = null, stageOpen = false, hudTimer = 0, wakeLock = null;
 function toast(msg, ms = 2600) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('on'), ms); }
 function screen(name) { app.dataset.screen = name; }
 
-// ---------- landing art: integer device-pixel scale that covers the screen ----------
+// ---------- landing art: whole device pixels per art pixel ----------
 function fitLanding() {
-  const dpr = window.devicePixelRatio || 1, need = Math.max(window.innerWidth / 384, window.innerHeight / 688);
+  const dpr = window.devicePixelRatio || 1, w = window.innerWidth, h = window.innerHeight;
+  // upright screens are covered edge to edge; wide ones get the artwork as a centred panel
+  const need = w / h > 0.8 ? h / 688 : Math.max(w / 384, h / 688);
   const scale = Math.ceil(need * dpr - 0.001) / dpr;
   document.documentElement.style.setProperty('--land-w', `${384 * scale}px`);
+  document.documentElement.classList.toggle('wide', w / h > 0.8);
 }
 fitLanding(); window.addEventListener('resize', fitLanding);
 

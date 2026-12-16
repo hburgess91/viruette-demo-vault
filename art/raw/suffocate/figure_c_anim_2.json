@@ -1,0 +1,14 @@
+{
+ "id": "suffocate/figure_c_anim_2",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "The dark standing figure stays rooted in place, body, arms and legs perfectly still; only its head twitches: the head jerks sharply sideways to its shoulder, snaps back upright. Unnatural twitchy glitch movement, loops back to the first pose.",
+ "note": "no palette field: animate-with-text-v3 rejects target_palette (422); frames are snapped to the suffocate palette in post",
+ "first_frame": "art/raw/suffocate/figure_2.8.png",
+ "seed": 602,
+ "no_background": true,
+ "extra": {
+  "frame_count": 4
+ },
+ "images": 5,
+ "seconds": 12
+}

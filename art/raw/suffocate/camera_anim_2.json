@@ -1,0 +1,14 @@
+{
+ "id": "suffocate/camera_anim_2",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "The security camera pans: the camera head swivels on its fixed wall bracket, turning from pointing right to pointing toward the viewer and back again. The wall bracket does not move. Mechanical surveillance sweep, loops back to the first pose.",
+ "note": "no palette field: animate-with-text-v3 rejects target_palette (422); frames are snapped to the suffocate palette in post",
+ "first_frame": "art/raw/suffocate/camera.16.png",
+ "seed": 612,
+ "no_background": true,
+ "extra": {
+  "frame_count": 4
+ },
+ "images": 5,
+ "seconds": 19
+}

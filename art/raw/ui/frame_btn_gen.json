@@ -1,0 +1,12 @@
+{
+ "id": "ui/frame_btn_gen",
+ "endpoint": "generate-ui-v2",
+ "prompt": "square flat button plate, raised, dark grey with bone coloured 1 pixel border and highlight on top edge, dark shadow on bottom edge, chamfered corners, austere monochrome, hard pixels, symmetric",
+ "w": 32,
+ "h": 32,
+ "palette": "ui",
+ "no_background": true,
+ "seed": 403,
+ "images": 128,
+ "seconds": 198
+}

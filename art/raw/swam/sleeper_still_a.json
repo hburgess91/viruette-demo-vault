@@ -1,0 +1,11 @@
+{
+ "id": "swam/sleeper_still_a",
+ "prompt": "A limp unconscious clothed person drifting underwater, seen from the side, body horizontal and slack, back arched, arms and legs hanging down loosely, head tilted back, pale shirt and dark trousers, hair floating up, no facial detail, like a sleeper sinking slowly. Strict side view profile, single object centred with empty margin around it, nothing cropped. Retro 16-bit PC-98 / Amiga game sprite, crisp hard-edged pixel art, no outline, dithered shading, limited palette, no anti-aliasing, not cute, not cartoon, realistic proportions, no bubbles, no text.",
+ "w": 96,
+ "h": 64,
+ "palette": "swam",
+ "no_background": true,
+ "seed": 441,
+ "images": 9,
+ "seconds": 135
+}

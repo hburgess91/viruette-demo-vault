@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/figure_1",
+ "endpoint": "generate-image-v2",
+ "prompt": "A gaunt standing humanoid silhouette facing the viewer, front view, full body from head to feet, very tall and thin, arms hanging straight down too long, small head, slightly wrong proportions, featureless near-black body with no face, a thin one pixel rim light of cold pale grey along one side. Unsettling watcher figure standing still. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+ "w": 48,
+ "h": 96,
+ "palette": "suffocate",
+ "no_background": true,
+ "seed": 541,
+ "images": 9,
+ "seconds": 68
+}

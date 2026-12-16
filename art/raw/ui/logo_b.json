@@ -1,0 +1,11 @@
+{
+ "id": "ui/logo_b",
+ "prompt": "Pixel art wordmark reading VIRUETTE in tall narrow angular blackletter-meets-stencil capitals, eight letters V-I-R-U-E-T-T-E, bone white with thin crimson drop shadow, severe experimental record label logo, flat, hard pixels",
+ "w": 200,
+ "h": 56,
+ "palette": "ui",
+ "no_background": true,
+ "seed": 302,
+ "images": 1,
+ "seconds": 111
+}

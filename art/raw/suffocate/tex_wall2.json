@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/tex_wall2",
+ "endpoint": "generate-image-v2",
+ "prompt": "Seamless tileable texture of a grey steel wall panel with a louvred ventilation grille (horizontal slats) and a horizontal burgundy hazard stripe band, rivets, grime. Flat orthographic front-on seamless tileable game texture, even flat lighting, no perspective, no vignette, no border frame, crisp dithered pixel art, 16-bit era, limited palette, no anti-aliasing, no text.",
+ "w": 64,
+ "h": 64,
+ "palette": "suffocate",
+ "no_background": false,
+ "seed": 522,
+ "images": 16,
+ "seconds": 80
+}

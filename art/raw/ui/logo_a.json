@@ -1,0 +1,11 @@
+{
+ "id": "ui/logo_a",
+ "prompt": "The single word VIRUETTE as a wide band logotype in bespoke pixel lettering: tall, condensed, angular capital letters with sharp diagonal cuts, slightly ritual and occult, pale bone coloured letters with a 1 pixel crimson red offset shadow, flat, crisp hard pixels, no anti-aliasing, no ornament, letters V I R U E T T E",
+ "w": 200,
+ "h": 56,
+ "palette": "ui",
+ "no_background": true,
+ "seed": 301,
+ "images": 1,
+ "seconds": 111
+}

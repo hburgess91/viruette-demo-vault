@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/cover_b",
+ "endpoint": "generate-image-v2",
+ "prompt": "A gas mask filling the whole frame seen head-on, symmetrical, two huge round dark glass lenses each reflecting a small toxic green fluorescent light, round filter canister, dark rubber with cold grey highlights, burgundy darkness behind. Menacing album cover. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 160,
+ "h": 160,
+ "palette": "suffocate",
+ "no_background": false,
+ "seed": 562,
+ "images": 4,
+ "seconds": 74
+}

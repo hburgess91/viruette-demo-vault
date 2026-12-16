@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/bg_fanroom_b",
+ "endpoint": "generate-image-v2",
+ "prompt": "Tall portrait interior of a claustrophobic industrial ventilation shaft chamber, seen straight-on from the floor. The upper centre of the back wall is dominated by one enormous circular fan housing: a thick riveted steel ring around a perfectly round, completely empty pitch-black hole, no fan blades, no grille, just darkness inside. Steel ducts and pipes run down both side walls, black cables hang down from the ceiling, a dim fluorescent tube, a metal grated floor at the bottom, one closed heavy steel bulkhead door with a hand-wheel at floor level. Burgundy rust-stained steel walls, cold grey metal, two small toxic green indicator lamps. Nobody present. Airless, oppressive, heavy black shadows. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 384,
+ "h": 688,
+ "palette": "suffocate",
+ "no_background": false,
+ "seed": 502,
+ "images": 1,
+ "seconds": 124
+}

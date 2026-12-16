@@ -1,0 +1,13 @@
+{
+ "id": "ui/font_display_b",
+ "endpoint": "generate-font-pro",
+ "prompt": "condensed geometric pixel display font with stencil breaks, tall narrow capitals, angular chamfered corners, constructivist poster lettering, austere, monochrome, crisp hard pixels",
+ "seed": 202,
+ "extra": {
+  "weight": "Bold",
+  "glyph_px": 16,
+  "font_name": "Viruette Display"
+ },
+ "images": 1,
+ "seconds": 123
+}

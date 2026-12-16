@@ -1,0 +1,13 @@
+{
+ "id": "swam/angler_anim_a",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "anglerfish hovering in place, tail fin and small fins waving slowly, the lure on its stalk swaying, jaw opening and closing slightly, seamless idle loop",
+ "first_frame": "art/raw/swam/_first/angler.png",
+ "no_background": true,
+ "seed": 505,
+ "extra": {
+  "frame_count": 4
+ },
+ "images": 5,
+ "seconds": 19
+}

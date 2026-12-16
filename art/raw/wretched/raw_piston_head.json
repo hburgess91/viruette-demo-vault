@@ -1,0 +1,11 @@
+{
+ "id": "wretched/raw_piston_head",
+ "prompt": "A heavy steel industrial piston head block seen from the side, a wide riveted rectangular steel hammer block with a collar on top where the rod attaches, grey steel with rust and an orange highlight. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, flat shading with ordered dithering, no outline, no anti-aliasing, single object centred with empty margin around it.",
+ "w": 48,
+ "h": 48,
+ "palette": "wretched",
+ "no_background": true,
+ "seed": 63,
+ "images": 25,
+ "seconds": 99
+}

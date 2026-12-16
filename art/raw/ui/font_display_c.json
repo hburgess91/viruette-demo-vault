@@ -1,0 +1,13 @@
+{
+ "id": "ui/font_display_c",
+ "endpoint": "generate-font-pro",
+ "prompt": "ultra condensed tall narrow capitals pixel display font, compressed grotesque like a 1970s experimental record sleeve headline, straight vertical stems, chamfered angular corners instead of curves, sharp diagonal terminals, uniform 2 pixel strokes, clear distinct letter shapes, severe, monochrome, hard pixels",
+ "seed": 203,
+ "extra": {
+  "weight": "Bold",
+  "glyph_px": 16,
+  "font_name": "Viruette Display"
+ },
+ "images": 1,
+ "seconds": 124
+}

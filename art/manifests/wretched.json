@@ -1,0 +1,329 @@
+{
+ "assets": [
+  {
+   "id": "wretched/raw_club_0",
+   "prompt": "Tall portrait interior of an empty underground Cold War East Berlin discotheque at night, 1977, seen straight-on from the dance floor. Low raw concrete ceiling with a steel lighting rig of red and orange spotlights and one mirror ball hanging in the centre, square concrete pillars left and right, tall black speaker stacks against the walls, a dimly lit bar with bottles at the back wall. The lower-middle of the picture is a wide, completely empty, flat dark dance floor of square tiles with faint red reflections. Absolutely no people, deserted. Symmetrical stark geometric composition, heavy black shadows, crimson and sodium-orange light. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "wretched",
+   "no_background": false,
+   "seed": 21
+  },
+  {
+   "id": "wretched/raw_club_1",
+   "prompt": "Tall portrait interior of an empty underground Cold War East Berlin discotheque at night, 1977, seen straight-on from the dance floor. Low raw concrete ceiling with a steel lighting rig of red and orange spotlights and one mirror ball hanging in the centre, square concrete pillars left and right, tall black speaker stacks against the walls, a dimly lit bar with bottles at the back wall. The lower-middle of the picture is a wide, completely empty, flat dark dance floor of square tiles with faint red reflections. Absolutely no people, deserted. Symmetrical stark geometric composition, heavy black shadows, crimson and sodium-orange light. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "wretched",
+   "no_background": false,
+   "seed": 22,
+   "picked": "-> bg_club.png (mirror ball swapped for mirrorball_00, lower floor rebuilt/relit in PIL)"
+  },
+  {
+   "id": "wretched/raw_club_2",
+   "prompt": "Tall portrait interior of an empty underground Cold War East Berlin discotheque at night, 1977, seen straight-on from the dance floor. Low raw concrete ceiling with a steel lighting rig of red and orange spotlights and one mirror ball hanging in the centre, square concrete pillars left and right, tall black speaker stacks against the walls, a dimly lit bar with bottles at the back wall. The lower-middle of the picture is a wide, completely empty, flat dark dance floor of square tiles with faint red reflections. Absolutely no people, deserted. Symmetrical stark geometric composition, heavy black shadows, crimson and sodium-orange light. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "wretched",
+   "no_background": false,
+   "seed": 23
+  },
+  {
+   "id": "wretched/raw_machine_0",
+   "prompt": "Tall portrait interior of a vast deserted Cold War power plant machine hall at night, seen straight-on. Huge riveted steel boilers and turbines, fat pipes running up the walls, round pressure gauges with pale dials, steel catwalks and ladders stacked in horizontal tiers, big cog wheels, and low in the centre a furnace mouth glowing fierce orange. No people. Stark geometric composition, heavy black shadows, cold grey steel, rust, crimson and orange furnace light. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "wretched",
+   "no_background": false,
+   "seed": 31
+  },
+  {
+   "id": "wretched/raw_machine_1",
+   "prompt": "Tall portrait interior of a vast deserted Cold War power plant machine hall at night, seen straight-on. Huge riveted steel boilers and turbines, fat pipes running up the walls, round pressure gauges with pale dials, steel catwalks and ladders stacked in horizontal tiers, big cog wheels, and low in the centre a furnace mouth glowing fierce orange. No people. Stark geometric composition, heavy black shadows, cold grey steel, rust, crimson and orange furnace light. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "wretched",
+   "no_background": false,
+   "seed": 32
+  },
+  {
+   "id": "wretched/raw_machine_2",
+   "prompt": "Tall portrait interior of a vast deserted Cold War power plant machine hall at night, seen straight-on. Huge riveted steel boilers and turbines, fat pipes running up the walls, round pressure gauges with pale dials, steel catwalks and ladders stacked in horizontal tiers, big cog wheels, and low in the centre a furnace mouth glowing fierce orange. No people. Stark geometric composition, heavy black shadows, cold grey steel, rust, crimson and orange furnace light. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "wretched",
+   "no_background": false,
+   "seed": 33,
+   "picked": "-> bg_machine.png (hanging chain painted out)"
+  },
+  {
+   "id": "wretched/raw_street_0",
+   "prompt": "Tall portrait night scene of an oppressive Cold War East Berlin street, 1977, completely deserted, no people. One monumental brutalist concrete tower block rising up the centre of the frame, a television tower and gantry cranes and factory chimneys on the skyline, at street level the entrance of an underground discotheque with a red neon sign made of abstract angular glyphs, tall sodium street lamps with orange light, wet empty road reflecting the lights in the foreground. Stark geometric composition, heavy black shadows, harsh sodium light. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "wretched",
+   "no_background": false,
+   "seed": 41
+  },
+  {
+   "id": "wretched/raw_street_1",
+   "prompt": "Tall portrait night scene of an oppressive Cold War East Berlin street, 1977, completely deserted, no people. One monumental brutalist concrete tower block rising up the centre of the frame, a television tower and gantry cranes and factory chimneys on the skyline, at street level the entrance of an underground discotheque with a red neon sign made of abstract angular glyphs, tall sodium street lamps with orange light, wet empty road reflecting the lights in the foreground. Stark geometric composition, heavy black shadows, harsh sodium light. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "wretched",
+   "no_background": false,
+   "seed": 42
+  },
+  {
+   "id": "wretched/raw_dancer_a",
+   "prompt": "A tall thin man in a long ankle-length trench coat dancing stiff angular robotic disco, one arm bent up at a right angle, the other arm bent down, legs straight. Full body, side view, standing on the ground, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 51,
+   "picked": "candidate .1 = first frame of dancer_a"
+  },
+  {
+   "id": "wretched/raw_dancer_b",
+   "prompt": "A woman with a sharp bob haircut, tight top and wide flared trousers dancing stiff angular robotic disco, arms bent at right angles like a mannequin, one knee bent. Full body, side view, standing on the ground, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 52
+  },
+  {
+   "id": "wretched/raw_dancer_c",
+   "prompt": "A stocky man with a shaved head, bomber jacket and heavy boots dancing stiff angular robotic disco, elbows out at right angles, fists up, legs apart. Full body, side view, standing on the ground, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 53
+  },
+  {
+   "id": "wretched/raw_walker",
+   "prompt": "A man in a long belted trench coat with turned-up collar and a hat walking to the right, mid-stride, hands in pockets. Full body, side view, standing on the ground, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 54
+  },
+  {
+   "id": "wretched/raw_gear_a",
+   "prompt": "A flat steel industrial cog wheel gear seen exactly from the front, perfectly circular with square teeth all around, round hub hole in the centre with spokes, grey steel with rust patches. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, flat shading with ordered dithering, no outline, no anti-aliasing, single object centred with empty margin around it.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 61,
+   "picked": "candidate .14 -> gear_a.png"
+  },
+  {
+   "id": "wretched/raw_gear_b",
+   "prompt": "A large flat steel industrial cog wheel gear seen exactly from the front, perfectly circular with many square teeth all around, round hub in the centre with six spokes and bolts, grey steel with rust patches. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, flat shading with ordered dithering, no outline, no anti-aliasing, single object centred with empty margin around it.",
+   "w": 96,
+   "h": 96,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 62,
+   "picked": "candidate .0 -> gear_b.png"
+  },
+  {
+   "id": "wretched/raw_piston_head",
+   "prompt": "A heavy steel industrial piston head block seen from the side, a wide riveted rectangular steel hammer block with a collar on top where the rod attaches, grey steel with rust and an orange highlight. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, flat shading with ordered dithering, no outline, no anti-aliasing, single object centred with empty margin around it.",
+   "w": 48,
+   "h": 48,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 63
+  },
+  {
+   "id": "wretched/raw_piston_rod",
+   "prompt": "A vertical polished steel piston rod, a straight cylindrical metal shaft running from the very top edge to the very bottom edge of the image, grey steel with a pale highlight stripe and dark edge. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, flat shading with ordered dithering, no outline, no anti-aliasing, single object centred with empty margin around it.",
+   "w": 16,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 64,
+   "picked": "unused; piston_rod.png is built from the piston head collar cross-section"
+  },
+  {
+   "id": "wretched/raw_mirrorball",
+   "prompt": "A disco mirror ball, a perfect sphere covered in a grid of small square mirror tiles, some tiles glinting pale yellow, others dark grey and crimson. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, flat shading with ordered dithering, no outline, no anti-aliasing, single object centred with empty margin around it.",
+   "w": 32,
+   "h": 32,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 65
+  },
+  {
+   "id": "wretched/raw_smoke",
+   "prompt": "A small puff of grey steam smoke, a round billowing cloud, dithered grey and dark tones. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, flat shading with ordered dithering, no outline, no anti-aliasing, single object centred with empty margin around it.",
+   "w": 24,
+   "h": 24,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 66
+  },
+  {
+   "id": "wretched/raw_cover_a",
+   "prompt": "Album cover: a monumental brutalist concrete tower block seen from below against a black sky, with one huge glowing red neon sign shaped like an angular letter F glyph mounted on it, tiny lit windows, crimson and orange glow. Bold graphic 1970s Eastern European poster design, stark flat shapes, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 160,
+   "h": 160,
+   "palette": "wretched",
+   "no_background": false,
+   "seed": 71,
+   "picked": "candidate .1 -> cover.png"
+  },
+  {
+   "id": "wretched/raw_cover_b",
+   "prompt": "Album cover: a single black silhouette of a dancer frozen in a stiff angular robotic disco pose, standing inside a heavy square concrete frame, lit from behind by a crimson and orange disc, a mirror ball above. Bold graphic 1970s Eastern European poster design, stark flat shapes, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 160,
+   "h": 160,
+   "palette": "wretched",
+   "no_background": false,
+   "seed": 72
+  },
+  {
+   "id": "wretched/raw_dancer_b2",
+   "prompt": "A slender woman with a sharp chin-length bob haircut, tight turtleneck and wide flared bell-bottom trousers on platform shoes, dancing stiff angular robotic disco, one arm bent up at a right angle and the other bent down like a mannequin. Full body, side view, standing on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 152,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "picked": "candidate .0 = first frame of dancer_b"
+  },
+  {
+   "id": "wretched/raw_dancer_c2",
+   "prompt": "A lean man with a shaved bald head, short bomber jacket, tight jeans and heavy lace-up boots, dancing stiff angular robotic disco, elbows out at right angles, fists up, legs apart. Full body, side view, standing on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 153,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "picked": "candidate .4 = first frame of dancer_c"
+  },
+  {
+   "id": "wretched/raw_walker2",
+   "prompt": "A tall man in a long belted trench coat with turned-up collar and a small fedora hat walking to the right, mid-stride, hands in pockets, seen exactly from the side in profile. Full body, side view, standing on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 154,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "picked": "candidate .1 = first frame of walker"
+  },
+  {
+   "id": "wretched/anim_dancer_a_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Dancing stiff angular robotic disco in place: the arms snap between sharp right-angle poses like a mannequin, the head turns sharply, small mechanical hip shifts. The feet stay planted on the same spot. Side view, silhouette.",
+   "first_frame": "art/raw/wretched/raw_dancer_a.1.png",
+   "no_background": true,
+   "seed": 201,
+   "extra": {
+    "frame_count": 8
+   },
+   "note": "animate-with-text-v3 rejects target_palette; frames are snapped to the wretched palette in post",
+   "picked": "-> dancer_a_00..07 = images 0,2,3,4,5,6,7,8"
+  },
+  {
+   "id": "wretched/anim_dancer_a_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Dancing stiff angular robotic disco in place: the arms snap between sharp right-angle poses like a mannequin, the head turns sharply, small mechanical hip shifts. The feet stay planted on the same spot. Side view, silhouette.",
+   "first_frame": "art/raw/wretched/raw_dancer_a.1.png",
+   "no_background": true,
+   "seed": 202,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADBUlEQVR4nO1aP2sUQRR/81hWCGE9JARZSFgSC8FSSJtKsbGytcwHCGmutLIIFgELP4JYqF9Am6sEOwtJcRHyR46gEpIjHMcSMjLLnhybu70dZt7M21t/sLB3t/Nm35v3fvPuvRG3wgVoMhAaDvQ18e/Tt/Jha1muLLYkAMgoDLP7/LMzBOABR3sb8sn97ex+OQjhBAD6aZpdURiqr5URhIt3ET444NnSXfmpf5YpXAInBkBoONDXxKPVX1lsgU+g19kB4CIdeJ1feMoDqjD9XHOAACYIXE7WjuN/K7/b65kaSNowpnAZAvtba/Lxu7MbcT9hOxSaISRqEQILD5Ymkl6e/HgJD+HCA9TK/+pew9MvN91+SjKkEwJVn3dvgM5mIl9/H4LK+mahYIj6h8DR3obc+TaopLzmNilLwoeHB+xvrcnn7y+hOzivPEYjFCYZh48HdDYTbeVLkP1VLnwuQrDJAzp5zFtSfhxkNYLApvIq5gmUL4PxlilscYCq7pgqP6M+QGIABEsFDqV8UYF+mgp1PYruaMlTzG7K7l5IMBp7aaX4+G+3NTxNPVvheSsZIwIBip7w4c+pULU/HeQpsyi5gK0BIkP3dVkkQWg4EBjBFfFZN8C9cLaYjy8S4Ai0IWS315tJSm9e/aTMB3jvAgoH6TVwBNoUNmpv2cjfdfIGFgboFxKfHE4bnex2gfVk1Wi8i04xUgr/cXjMpv7vqi8gbJHnyeX5/CRC7TjO2uG6yP8Vytob4MBgC6TeDRAajgAYw0VGiNBwIPUEqkFiMl5xACURIhBj5+UxfB0OjWRQEiFCA47BeDNAO46l6eqPEiKqMEBgsvouawDODPB5cAXcgVSCVavMVpuMkkOQSrBqktoE1U6AJFIB4PCKZwnMmQG6FrvElAQpiA9Jyao1/4pKWi+wCEfnBHWPxlo/CeItD1hPVqcpT9Ls5OgBctrcmmPq6QFTwKZYisTym90X4L76Cv8rQkAHZ0TWFA+Q82AAaaiI6fhae0Dt+gLC01gtoKuJuOIv7/QNzvdfPbgAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "animate-with-text-v3 rejects target_palette; frames are snapped to the wretched palette in post"
+  },
+  {
+   "id": "wretched/anim_dancer_b_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Dancing stiff angular robotic disco in place: the arms snap between sharp right-angle poses like a mannequin, the head turns sharply, small mechanical hip shifts. The feet stay planted on the same spot. Side view, silhouette.",
+   "first_frame": "art/raw/wretched/raw_dancer_b2.png",
+   "no_background": true,
+   "seed": 211,
+   "extra": {
+    "frame_count": 8
+   },
+   "note": "animate-with-text-v3 rejects target_palette; frames are snapped to the wretched palette in post",
+   "picked": "-> dancer_b_00..07 = images 0,1,2,3,4,6,7,8"
+  },
+  {
+   "id": "wretched/anim_dancer_c_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Dancing stiff angular robotic disco in place: the arms snap between sharp right-angle poses like a mannequin, the head turns sharply, small mechanical hip shifts. The feet stay planted on the same spot. Side view, silhouette.",
+   "first_frame": "art/raw/wretched/raw_dancer_c2.4.png",
+   "no_background": true,
+   "seed": 221,
+   "extra": {
+    "frame_count": 8
+   },
+   "note": "animate-with-text-v3 rejects target_palette; frames are snapped to the wretched palette in post",
+   "picked": "-> dancer_c_00..07 = images 0,2,4,6,8,7,5,3 (ping-pong)"
+  },
+  {
+   "id": "wretched/anim_walker_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Walking to the right in place, a steady looping walk cycle with long strides, the long coat swaying, hands in pockets. Exact side view in profile, silhouette, the figure stays centred and does not travel.",
+   "first_frame": "art/raw/wretched/raw_walker2.1.png",
+   "no_background": true,
+   "seed": 231,
+   "extra": {
+    "frame_count": 8
+   },
+   "note": "animate-with-text-v3 rejects target_palette; frames are snapped to the wretched palette in post",
+   "picked": "-> walker_00..07 = images 0,1,2,3,5,6,7,8"
+  },
+  {
+   "id": "wretched/raw_piston_head2",
+   "prompt": "A massive steel industrial press ram piston head seen exactly from the front, symmetrical: a big heavy riveted rectangular steel block that fills the whole image from the left edge to the right edge, with a short thick round collar on the top centre where the rod attaches and a flat hammer face at the bottom. Dark grey steel plates, rivets, rust streaks, a thin orange highlight. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, flat shading with ordered dithering, no outline, no anti-aliasing.",
+   "w": 48,
+   "h": 48,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 163,
+   "picked": "candidate .5 -> piston_head.png"
+  },
+  {
+   "id": "wretched/anim_mirrorball_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The mirror ball rotates slowly around its vertical axis, the square mirror tiles slide sideways across the sphere and glint one after another. The ball stays exactly in place.",
+   "first_frame": "art/raw/wretched/raw_mirrorball.22.png",
+   "no_background": true,
+   "seed": 241,
+   "extra": {
+    "frame_count": 4
+   },
+   "note": "animate-with-text-v3 rejects target_palette; frames are snapped to the wretched palette in post",
+   "picked": "rejected (tiles smear); mirrorball_00..03 are a pre-rendered faceted sphere"
+  },
+  {
+   "id": "wretched/anim_smoke_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The puff of smoke grows larger, billows outward, thins out and dissipates into wisps.",
+   "first_frame": "art/raw/wretched/raw_smoke.40.png",
+   "no_background": true,
+   "seed": 251,
+   "extra": {
+    "frame_count": 4
+   },
+   "note": "animate-with-text-v3 rejects target_palette; frames are snapped to the wretched palette in post",
+   "picked": "rejected; smoke_00..03 are procedural dithered puffs"
+  }
+ ]
+}

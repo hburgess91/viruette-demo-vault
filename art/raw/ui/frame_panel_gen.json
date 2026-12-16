@@ -1,0 +1,12 @@
+{
+ "id": "ui/frame_panel_gen",
+ "endpoint": "generate-ui-v2",
+ "prompt": "empty square heavy panel frame border, dark grey steel plate with thick bone-coloured outer rule and thin inner rule, notched chamfered corners with small crimson marks, flat austere industrial occult look, symmetric, hollow transparent centre, no gold, no gems, no wood",
+ "w": 48,
+ "h": 48,
+ "palette": "ui",
+ "no_background": true,
+ "seed": 402,
+ "images": 32,
+ "seconds": 137
+}

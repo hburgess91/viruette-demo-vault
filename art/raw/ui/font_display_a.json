@@ -1,0 +1,13 @@
+{
+ "id": "ui/font_display_a",
+ "endpoint": "generate-font-pro",
+ "prompt": "tall condensed angular display typeface, industrial stencil lettering crossed with a 1970s experimental record sleeve, sharp diagonal cuts, narrow letters, severe and slightly occult, monochrome, hard pixels, no anti-aliasing",
+ "seed": 201,
+ "extra": {
+  "weight": "Bold",
+  "glyph_px": 16,
+  "font_name": "Viruette Display"
+ },
+ "images": 1,
+ "seconds": 123
+}

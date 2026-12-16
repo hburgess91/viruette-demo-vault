@@ -1,0 +1,192 @@
+{
+ "assets": [
+  {
+   "id": "ui/landing_a",
+   "prompt": "Tall portrait night interior of an abandoned concrete archive bunker: the vault. In the lower half of the picture a heavy circular steel vault door stands ajar, intense crimson red light leaking out through the gap and spilling across the floor. Steel shelves on both sides stacked with magnetic tape reels and cassettes, a few dead dark CRT monitors, black cables snaking across the concrete floor. The upper third of the picture is empty: bare dark concrete wall and ceiling fading into black, nothing there. Almost monochrome: black and dark warm greys with a few pale bone-coloured highlights, and one single crimson light source. Stark, severe, uninhabited, slightly occult. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, hard edges, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "ui",
+   "no_background": false,
+   "seed": 101
+  },
+  {
+   "id": "ui/landing_b",
+   "prompt": "Tall portrait night interior of an abandoned concrete archive bunker: the vault. In the lower half of the picture a heavy circular steel vault door stands ajar, intense crimson red light leaking out through the gap and spilling across the floor. Steel shelves on both sides stacked with magnetic tape reels and cassettes, a few dead dark CRT monitors, black cables snaking across the concrete floor. The upper third of the picture is empty: bare dark concrete wall and ceiling fading into black, nothing there. Almost monochrome: black and dark warm greys with a few pale bone-coloured highlights, and one single crimson light source. Stark, severe, uninhabited, slightly occult. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, hard edges, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "ui",
+   "no_background": false,
+   "seed": 102
+  },
+  {
+   "id": "ui/landing_c",
+   "prompt": "Tall portrait night interior of an abandoned concrete archive bunker: the vault. In the lower half of the picture a heavy circular steel vault door stands ajar, intense crimson red light leaking out through the gap and spilling across the floor. Steel shelves on both sides stacked with magnetic tape reels and cassettes, a few dead dark CRT monitors, black cables snaking across the concrete floor. The upper third of the picture is empty: bare dark concrete wall and ceiling fading into black, nothing there. Almost monochrome: black and dark warm greys with a few pale bone-coloured highlights, and one single crimson light source. Stark, severe, uninhabited, slightly occult. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, hard edges, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "ui",
+   "no_background": false,
+   "seed": 103
+  },
+  {
+   "id": "ui/font_display_a",
+   "endpoint": "generate-font-pro",
+   "prompt": "tall condensed angular display typeface, industrial stencil lettering crossed with a 1970s experimental record sleeve, sharp diagonal cuts, narrow letters, severe and slightly occult, monochrome, hard pixels, no anti-aliasing",
+   "seed": 201,
+   "extra": {
+    "weight": "Bold",
+    "glyph_px": 16,
+    "font_name": "Viruette Display"
+   }
+  },
+  {
+   "id": "ui/font_display_b",
+   "endpoint": "generate-font-pro",
+   "prompt": "condensed geometric pixel display font with stencil breaks, tall narrow capitals, angular chamfered corners, constructivist poster lettering, austere, monochrome, crisp hard pixels",
+   "seed": 202,
+   "extra": {
+    "weight": "Bold",
+    "glyph_px": 16,
+    "font_name": "Viruette Display"
+   }
+  },
+  {
+   "id": "ui/font_body_a",
+   "endpoint": "generate-font-pro",
+   "prompt": "very legible tiny pixel font for user interface body text, clean simple sans-serif, 1 pixel strokes, clear distinct lowercase and digits, monochrome, like a classic 8-bit computer system font",
+   "seed": 211,
+   "extra": {
+    "weight": "Regular",
+    "glyph_px": 8,
+    "font_name": "Viruette Body"
+   }
+  },
+  {
+   "id": "ui/font_body_b",
+   "endpoint": "generate-font-pro",
+   "prompt": "small plain readable pixel sans-serif font, 5x7 dot matrix terminal lettering, even spacing, 1 pixel stroke, highly legible lowercase, monochrome",
+   "seed": 212,
+   "extra": {
+    "weight": "Regular",
+    "glyph_px": 8,
+    "font_name": "Viruette Body"
+   }
+  },
+  {
+   "id": "ui/logo_a",
+   "prompt": "The single word VIRUETTE as a wide band logotype in bespoke pixel lettering: tall, condensed, angular capital letters with sharp diagonal cuts, slightly ritual and occult, pale bone coloured letters with a 1 pixel crimson red offset shadow, flat, crisp hard pixels, no anti-aliasing, no ornament, letters V I R U E T T E",
+   "w": 200,
+   "h": 56,
+   "palette": "ui",
+   "no_background": true,
+   "seed": 301
+  },
+  {
+   "id": "ui/logo_b",
+   "prompt": "Pixel art wordmark reading VIRUETTE in tall narrow angular blackletter-meets-stencil capitals, eight letters V-I-R-U-E-T-T-E, bone white with thin crimson drop shadow, severe experimental record label logo, flat, hard pixels",
+   "w": 200,
+   "h": 56,
+   "palette": "ui",
+   "no_background": true,
+   "seed": 302
+  },
+  {
+   "id": "ui/frame_card_gen",
+   "endpoint": "generate-ui-v2",
+   "prompt": "empty square frame border, thin double-rule line plate in pale bone colour on black, small rivet ornaments in the four corners, flat austere printed-matter look, 1 pixel lines, symmetric, hollow transparent centre, no gold, no gems, no wood",
+   "w": 48,
+   "h": 48,
+   "palette": "ui",
+   "no_background": true,
+   "seed": 401
+  },
+  {
+   "id": "ui/frame_panel_gen",
+   "endpoint": "generate-ui-v2",
+   "prompt": "empty square heavy panel frame border, dark grey steel plate with thick bone-coloured outer rule and thin inner rule, notched chamfered corners with small crimson marks, flat austere industrial occult look, symmetric, hollow transparent centre, no gold, no gems, no wood",
+   "w": 48,
+   "h": 48,
+   "palette": "ui",
+   "no_background": true,
+   "seed": 402
+  },
+  {
+   "id": "ui/frame_btn_gen",
+   "endpoint": "generate-ui-v2",
+   "prompt": "square flat button plate, raised, dark grey with bone coloured 1 pixel border and highlight on top edge, dark shadow on bottom edge, chamfered corners, austere monochrome, hard pixels, symmetric",
+   "w": 32,
+   "h": 32,
+   "palette": "ui",
+   "no_background": true,
+   "seed": 403
+  },
+  {
+   "id": "ui/emblem_a",
+   "prompt": "bold app icon emblem: a sharp V-shaped sigil inside a magnetic tape reel circle, bone white and crimson red on black ink background, flat graphic symbol, thick shapes, symmetric, readable at tiny size, hard pixels, no text",
+   "w": 48,
+   "h": 48,
+   "palette": "ui",
+   "no_background": false,
+   "seed": 501
+  },
+  {
+   "id": "ui/emblem_b",
+   "prompt": "bold app icon emblem: a single staring eye in the hub of a tape reel with three round holes, bone white with a crimson red iris on black ink background, flat graphic occult symbol, thick shapes, symmetric, hard pixels, no text",
+   "w": 48,
+   "h": 48,
+   "palette": "ui",
+   "no_background": false,
+   "seed": 502
+  },
+  {
+   "id": "ui/reel",
+   "prompt": "a single open reel magnetic tape spool seen straight from the front, circular, three large round holes around a small hub, bone white flange with dark grey tape wound inside, flat, hard pixels, icon, centred",
+   "w": 32,
+   "h": 32,
+   "palette": "ui",
+   "no_background": true,
+   "seed": 601
+  },
+  {
+   "id": "ui/landing_d",
+   "prompt": "Tall portrait night interior of an abandoned Cold War concrete archive bunker: the vault. Low in the picture, centred, a massive circular steel vault door stands ajar on its hinge; hard crimson red light pours out of the opening behind it and falls as a dithered wedge across the concrete floor. Tall steel shelving on the left and right walls crammed with magnetic tape reels, film cans and cassette cases; three dead CRT monitors stacked on the floor; thick black cables trailing across the floor toward the door. The top third of the picture is nearly black: a bare concrete ceiling with faint conduit pipes lost in darkness, no detail, no lamps. Almost monochrome: black and dark warm greys, sparse pale bone highlights on edges, one single crimson light source. Stark, severe, uninhabited, slightly occult. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, dense ordered dithering between neighbouring tones, no outlines, hard edges, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "ui",
+   "no_background": false,
+   "seed": 104,
+   "style": "art/raw/_calib/wretched_backdrop_a.png"
+  },
+  {
+   "id": "ui/landing_e",
+   "prompt": "Tall portrait night interior of an abandoned Cold War concrete archive bunker: the vault. Low in the picture, centred, a massive circular steel vault door stands ajar on its hinge; hard crimson red light pours out of the opening behind it and falls as a dithered wedge across the concrete floor. Tall steel shelving on the left and right walls crammed with magnetic tape reels, film cans and cassette cases; three dead CRT monitors stacked on the floor; thick black cables trailing across the floor toward the door. The top third of the picture is nearly black: a bare concrete ceiling with faint conduit pipes lost in darkness, no detail, no lamps. Almost monochrome: black and dark warm greys, sparse pale bone highlights on edges, one single crimson light source. Stark, severe, uninhabited, slightly occult. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, dense ordered dithering between neighbouring tones, no outlines, hard edges, no anti-aliasing, no text.",
+   "w": 384,
+   "h": 688,
+   "palette": "ui",
+   "no_background": false,
+   "seed": 105,
+   "style": "art/raw/_calib/wretched_backdrop_a.png"
+  },
+  {
+   "id": "ui/font_display_c",
+   "endpoint": "generate-font-pro",
+   "prompt": "ultra condensed tall narrow capitals pixel display font, compressed grotesque like a 1970s experimental record sleeve headline, straight vertical stems, chamfered angular corners instead of curves, sharp diagonal terminals, uniform 2 pixel strokes, clear distinct letter shapes, severe, monochrome, hard pixels",
+   "seed": 203,
+   "extra": {
+    "weight": "Bold",
+    "glyph_px": 16,
+    "font_name": "Viruette Display"
+   }
+  },
+  {
+   "id": "ui/font_body_c",
+   "endpoint": "generate-font-pro",
+   "prompt": "classic 8x8 bitmap computer terminal font, plain sans-serif, every stroke exactly 1 pixel thick, uniform thin weight on all letters, clear lowercase with distinct ascenders and descenders, clean digits, monochrome",
+   "seed": 213,
+   "extra": {
+    "weight": "Regular",
+    "glyph_px": 8,
+    "font_name": "Viruette Body"
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/cover_a",
+ "endpoint": "generate-image-v2",
+ "prompt": "A long narrow industrial corridor in one-point perspective vanishing into darkness, steel walls with pipes, fluorescent ceiling tubes, one single small bright toxic green light at the far end, a tiny gaunt black silhouette figure standing far away in the middle. Burgundy and cold grey steel, oppressive, airless. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 160,
+ "h": 160,
+ "palette": "suffocate",
+ "no_background": false,
+ "seed": 561,
+ "images": 4,
+ "seconds": 80
+}

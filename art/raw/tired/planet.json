@@ -1,0 +1,11 @@
+{
+ "id": "tired/planet",
+ "prompt": "A ringed gas planet seen in a night sky, violet and lavender banded sphere with a wide tilted thin ring around it, dithered shading, flat, no glow, no stars, isolated, whole ring visible inside the frame. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 128,
+ "h": 96,
+ "palette": "tired",
+ "no_background": true,
+ "seed": 82,
+ "images": 4,
+ "seconds": 68
+}

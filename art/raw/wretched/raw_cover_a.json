@@ -1,0 +1,11 @@
+{
+ "id": "wretched/raw_cover_a",
+ "prompt": "Album cover: a monumental brutalist concrete tower block seen from below against a black sky, with one huge glowing red neon sign shaped like an angular letter F glyph mounted on it, tiny lit windows, crimson and orange glow. Bold graphic 1970s Eastern European poster design, stark flat shapes, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 160,
+ "h": 160,
+ "palette": "wretched",
+ "no_background": false,
+ "seed": 71,
+ "images": 4,
+ "seconds": 74
+}

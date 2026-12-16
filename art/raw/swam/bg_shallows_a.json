@@ -1,0 +1,11 @@
+{
+ "id": "swam/bg_shallows_a",
+ "prompt": "Tall portrait underwater scene of a drowned, flooded suburb seen from below the surface, completely submerged. Pale washed-blue water at the top of the frame darkening band by band to deep teal and then near-black empty water at the very bottom. Sunken gabled house rooftops with chimneys and dormer windows, leaning wooden telephone poles with sagging wires, old street lamps, a child's swing set standing on the silted street, long kelp growing out of broken windows, two or three windows faintly lit seafoam green. Uninhabited, silent, melancholic and dreamlike. No fish, no bubbles, no light rays, no people, no sky. Retro PC-98 and Amiga era adventure game background, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 384,
+ "h": 688,
+ "palette": "swam",
+ "no_background": false,
+ "seed": 401,
+ "images": 1,
+ "seconds": 136
+}

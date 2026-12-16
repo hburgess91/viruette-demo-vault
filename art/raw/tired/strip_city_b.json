@@ -1,0 +1,11 @@
+{
+ "id": "tired/strip_city_b",
+ "prompt": "Parallax layer for a side-scrolling game: flat side-on elevation of a row of futuristic apartment and office buildings at night, standing shoulder to shoulder across the full width edge to edge, varied heights, dark violet facades, glowing turquoise and pink neon signs with abstract glyphs, balconies, rooftop water tanks, antennas, scattered lit windows. Flat orthographic front view, no perspective, no street, no ground, no moon. The buildings run off the bottom edge; empty sky above. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 384,
+ "h": 240,
+ "palette": "tired",
+ "no_background": true,
+ "seed": 32,
+ "images": 1,
+ "seconds": 142
+}

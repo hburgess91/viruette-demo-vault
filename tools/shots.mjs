@@ -6,7 +6,7 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 import fs from 'node:fs';
 const [,, track = 'wretched', times = '10', out = '/tmp/shots.png', seed = '7', extra = ''] = process.argv;
 const pass = fs.readFileSync(new URL('../vault/.passphrase', import.meta.url), 'utf8').trim();
-const W = 300, H = 650, ts = times.split(',').map(Number);
+const W = +(process.env.SHOT_W || 300), H = +(process.env.SHOT_H || 650), ts = times.split(',').map(Number);
 const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 const page = await browser.newPage({ viewport: { width: W * ts.length, height: H }, deviceScaleFactor: 1 });
 const errs = []; page.on('console', (m) => { if (m.type() === 'error') errs.push(m.text()); }); page.on('pageerror', (e) => errs.push(String(e)));

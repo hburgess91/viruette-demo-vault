@@ -1,0 +1,11 @@
+{
+ "id": "swam/angler_still",
+ "prompt": "A deep sea anglerfish facing right, dark bulky body, huge jaw with needle teeth, a thin stalk over its head ending in a small pale glowing lure, tiny eye, dark teal and purple body. Strict side view profile, single object centred with empty margin around it, nothing cropped. Retro 16-bit PC-98 / Amiga game sprite, crisp hard-edged pixel art, no outline, dithered shading, limited palette, no anti-aliasing, not cute, not cartoon, realistic proportions, no bubbles, no text.",
+ "w": 64,
+ "h": 48,
+ "palette": "swam",
+ "no_background": true,
+ "seed": 461,
+ "images": 16,
+ "seconds": 93
+}

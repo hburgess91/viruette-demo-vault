@@ -1,0 +1,11 @@
+{
+ "id": "tired/sign",
+ "prompt": "A glowing neon sign board on a short dark metal pole, seen flat front-on, rectangular panel with abstract alien glyphs in turquoise and pink neon tubes on a dark indigo board, futuristic roadside sign, whole sign and pole visible, isolated, no ground, no shadow. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 48,
+ "h": 64,
+ "palette": "tired",
+ "no_background": true,
+ "seed": 85,
+ "images": 16,
+ "seconds": 112
+}

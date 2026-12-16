@@ -1,0 +1,12 @@
+{
+ "id": "suffocate/hand",
+ "endpoint": "generate-image-v2",
+ "prompt": "A single open human hand pressed flat against glass, palm facing the viewer, five long thin fingers spread and pointing up, wrist at the bottom, pale cold fluorescent grey-white skin with dithered grey shading. Retro PC-98 and Amiga era game sprite, crisp hard-edged pixel art, dithered shading, limited palette, no anti-aliasing, no cartoon outline, no text, not cute.",
+ "w": 64,
+ "h": 96,
+ "palette": "suffocate",
+ "no_background": true,
+ "seed": 557,
+ "images": 9,
+ "seconds": 136
+}

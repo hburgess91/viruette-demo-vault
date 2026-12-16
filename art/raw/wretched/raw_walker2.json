@@ -1,0 +1,12 @@
+{
+ "id": "wretched/raw_walker2",
+ "prompt": "A tall man in a long belted trench coat with turned-up collar and a small fedora hat walking to the right, mid-stride, hands in pockets, seen exactly from the side in profile. Full body, side view, standing on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+ "w": 64,
+ "h": 64,
+ "palette": "wretched",
+ "no_background": true,
+ "seed": 154,
+ "style": "art/raw/wretched/raw_dancer_a.1.png",
+ "images": 16,
+ "seconds": 93
+}
