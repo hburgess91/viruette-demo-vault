@@ -7,7 +7,9 @@ import crypto from 'node:crypto';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const base = process.argv[2] || 'http://localhost:5173/';
 const pass = fs.readFileSync(new URL('../vault/.passphrase', import.meta.url), 'utf8').trim();
-const browser = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--autoplay-policy=no-user-gesture-required'] });
+// behind an HTTPS proxy (CI sandboxes): pass it to the browser too
+const proxyFromEnv = () => { const p = process.env.HTTPS_PROXY || process.env.https_proxy; if (!p || /localhost|127\.0\.0\.1/.test(base)) return undefined; const u = new URL(p); return { server: `${u.protocol}//${u.host}`, username: decodeURIComponent(u.username) || undefined, password: decodeURIComponent(u.password) || undefined }; };
+const browser = await chromium.launch({ proxy: proxyFromEnv(), args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--autoplay-policy=no-user-gesture-required'] });
 const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, acceptDownloads: true });
 const page = await ctx.newPage();
 const errs = []; page.on('console', (m) => { if (m.type() === 'error') errs.push(m.text()); }); page.on('pageerror', (e) => errs.push('PAGE ' + e));
