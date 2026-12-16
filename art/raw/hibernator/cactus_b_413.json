@@ -1,0 +1,11 @@
+{
+ "id": "hibernator/cactus_b_413",
+ "prompt": "A short stubby prickly desert cactus, barrel body with one small crooked arm, dark petroleum blue-green in shadow with a thin ochre sunlit rim on the left, long thorns, gritty and sinister, drawn like the tall weathered saguaro of a 16-bit adventure game background. Straight-on front view at eye level, like a roadside object seen from a passing car (not top-down, not isometric). The whole object fits inside the frame with a small margin, standing upright with its base on the bottom edge of the image. Lit by a low sun from the upper left, dark dithered shadow side on the right. Plain transparent background, no ground, no sand patch, no cast shadow. Retro PC-98 and Amiga era 16-bit pixel art, crisp hard-edged pixels, dense ordered dithering between rust, ochre and bone tones, limited palette, no anti-aliasing, no black outline, gritty, weathered, slightly sinister, not cute, not cartoon.",
+ "w": 48,
+ "h": 64,
+ "palette": "hibernator",
+ "no_background": true,
+ "seed": 413,
+ "images": 16,
+ "seconds": 81
+}

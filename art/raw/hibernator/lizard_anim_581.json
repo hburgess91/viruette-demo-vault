@@ -1,0 +1,13 @@
+{
+ "id": "hibernator/lizard_anim_581",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "idle loop: the lizard man hitchhiker stands in place and wags his outstretched thumb up and down, his tail tip sways, slow breathing, feet stay planted, seamless loop",
+ "first_frame": "art/raw/hibernator/_ref/lizard.png",
+ "no_background": true,
+ "seed": 581,
+ "extra": {
+  "frame_count": 4
+ },
+ "images": 5,
+ "seconds": 13
+}

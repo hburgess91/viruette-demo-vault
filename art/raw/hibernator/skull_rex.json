@@ -1,0 +1,11 @@
+{
+ "id": "hibernator/skull_rex",
+ "prompt": "A giant tyrannosaurus rex skull, half buried, side view facing right, huge teeth, empty eye socket, bleached cracked bone with rust stains, the lower jaw sunk into a small mound of sand at the base. Straight-on front view at eye level, like a roadside object seen from a passing car (not top-down, not isometric). The whole object fits inside the frame with a small margin, standing upright with its base on the bottom edge of the image. Lit by a low sun from the upper left, dark dithered shadow side on the right. Plain transparent background, no ground, no sand patch, no cast shadow. Retro PC-98 and Amiga era 16-bit pixel art, crisp hard-edged pixels, dense ordered dithering between rust, ochre and bone tones, limited palette, no anti-aliasing, no black outline, gritty, weathered, slightly sinister, not cute, not cartoon.",
+ "w": 160,
+ "h": 128,
+ "palette": "hibernator",
+ "no_background": true,
+ "seed": 321,
+ "images": 4,
+ "seconds": 129
+}

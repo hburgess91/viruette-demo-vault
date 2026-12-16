@@ -1,0 +1,11 @@
+{
+ "id": "hibernator/lizard_453",
+ "prompt": "A tall lean lizard-man drifter hitchhiking at the roadside, realistic adult proportions with a small head, long legs and a long tail, scaly monitor-lizard head seen in profile, wearing a ragged dusty pink poncho, one arm stretched out sideways with the thumb up, full body from head to feet, a small distant figure read mostly as a dark silhouette with a thin sunlit rim on the left, rotoscoped look like Another World or Flashback. Straight-on front view at eye level, like a roadside object seen from a passing car (not top-down, not isometric). The whole object fits inside the frame with a small margin, standing upright with its base on the bottom edge of the image. Lit by a low sun from the upper left, dark dithered shadow side on the right. Plain transparent background, no ground, no sand patch, no cast shadow. Retro PC-98 and Amiga era 16-bit pixel art, crisp hard-edged pixels, dense ordered dithering between rust, ochre and bone tones, limited palette, no anti-aliasing, no black outline, gritty, weathered, slightly sinister, not cute, not cartoon.",
+ "w": 48,
+ "h": 80,
+ "palette": "hibernator",
+ "no_background": true,
+ "seed": 453,
+ "images": 16,
+ "seconds": 87
+}

@@ -1,0 +1,13 @@
+{
+ "id": "hibernator/vulture_anim_571",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "idle loop: the two-headed vulture sits on the post, one head slowly turns and the other bobs down and up, it ruffles its wing feathers slightly, the wooden post stays still, seamless loop",
+ "first_frame": "art/raw/hibernator/_ref/vulture.png",
+ "no_background": true,
+ "seed": 571,
+ "extra": {
+  "frame_count": 4
+ },
+ "images": 5,
+ "seconds": 25
+}

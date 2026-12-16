@@ -1,0 +1,13 @@
+{
+ "id": "hibernator/lizard2_anim_591",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "subtle idle loop: the lizard man hitchhiker stands at the roadside and keeps his arm stretched out with the thumb sticking up the whole time, he slowly breathes, shifts his weight a little, his head turns slightly and his tail tip sways, feet stay planted, seamless loop",
+ "first_frame": "art/raw/hibernator/_ref/lizard2.png",
+ "no_background": true,
+ "seed": 591,
+ "extra": {
+  "frame_count": 4
+ },
+ "images": 5,
+ "seconds": 19
+}

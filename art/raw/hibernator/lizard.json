@@ -1,0 +1,11 @@
+{
+ "id": "hibernator/lizard",
+ "prompt": "A lizard-man hitchhiker standing upright, humanoid reptile with a long tail and a scaly lizard head, wearing a dusty pink poncho, one arm stretched out sideways with thumb out hitchhiking, full body head to feet, small distant figure, no close-up face. Straight-on front view at eye level, like a roadside object seen from a passing car (not top-down, not isometric). The whole object fits inside the frame with a small margin, standing upright with its base on the bottom edge of the image. Lit by a low sun from the upper left, dark dithered shadow side on the right. Plain transparent background, no ground, no sand patch, no cast shadow. Retro PC-98 and Amiga era 16-bit pixel art, crisp hard-edged pixels, dense ordered dithering between rust, ochre and bone tones, limited palette, no anti-aliasing, no black outline, gritty, weathered, slightly sinister, not cute, not cartoon.",
+ "w": 48,
+ "h": 80,
+ "palette": "hibernator",
+ "no_background": true,
+ "seed": 451,
+ "images": 16,
+ "seconds": 111
+}

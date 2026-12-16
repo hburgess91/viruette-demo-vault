@@ -1,0 +1,17 @@
+{
+ "id": "hibernator/titan_sleep_541",
+ "prompt": "The same colossal tyrannosaurus fossil skeleton as in the reference image (same bones, same bone colours, same size and scale), exact side view facing right, now lying down curled up asleep on the ground: the ribcage and hips rest low on the ground, the legs are folded under the body, the long bony tail lies on the ground curling forward, the huge skull rests on the ground at the right with the jaw closed, the eye socket is dark and empty (no glow). The lower third of the skeleton is sunk into a low drift of ochre sand along the base. Straight-on front view at eye level, like a roadside object seen from a passing car (not top-down, not isometric). The whole object fits inside the frame with a small margin, standing upright with its base on the bottom edge of the image. Lit by a low sun from the upper left, dark dithered shadow side on the right. Plain transparent background, no ground, no sand patch, no cast shadow. Retro PC-98 and Amiga era 16-bit pixel art, crisp hard-edged pixels, dense ordered dithering between rust, ochre and bone tones, limited palette, no anti-aliasing, no black outline, gritty, weathered, slightly sinister, not cute, not cartoon.",
+ "w": 256,
+ "h": 256,
+ "palette": "hibernator",
+ "no_background": true,
+ "seed": 541,
+ "refs": [
+  {
+   "path": "art/raw/hibernator/_ref/titan_stand.png",
+   "use": "the same skeleton creature, standing; keep the identical design, bone colours, proportions and scale"
+  }
+ ],
+ "images": 1,
+ "seconds": 80
+}

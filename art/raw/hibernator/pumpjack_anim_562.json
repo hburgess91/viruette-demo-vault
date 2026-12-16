@@ -1,0 +1,13 @@
+{
+ "id": "hibernator/pumpjack_anim_562",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "the oil pumpjack is working: the long walking beam rocks slowly like a seesaw around its pivot, the horse head on the left goes down and up, the crank and counterweight on the right rotate, the A-frame tower and base stay perfectly still, seamless loop",
+ "first_frame": "art/raw/hibernator/_ref/pumpjack.png",
+ "no_background": true,
+ "seed": 562,
+ "extra": {
+  "frame_count": 8
+ },
+ "images": 9,
+ "seconds": 38
+}

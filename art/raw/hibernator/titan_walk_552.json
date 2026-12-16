@@ -1,0 +1,13 @@
+{
+ "id": "hibernator/titan_walk_552",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "the giant dinosaur skeleton walks in place with heavy swaggering steps, the two legs stride alternately, the tail sways, the skull bobs and the jaw opens slightly, it stays on the same spot, side view, seamless looping walk cycle",
+ "first_frame": "art/raw/hibernator/_ref/titan_stand.png",
+ "no_background": true,
+ "seed": 552,
+ "extra": {
+  "frame_count": 8
+ },
+ "images": 9,
+ "seconds": 38
+}

@@ -1,0 +1,11 @@
+{
+ "id": "hibernator/strip_mesa_a",
+ "prompt": "Wide panoramic horizon strip of far desert mesas, buttes and table mountains in a row, seen from the side at ground level, rust red and dusty pink rock with dark dithered shadow sides on the right, flat desert floor band filling the entire bottom edge from left to right. Empty transparent sky above the mesa silhouettes, no clouds, no sun. Retro PC-98 and Amiga era 16-bit pixel art, crisp hard-edged pixels, dense ordered dithering between rust, ochre and bone tones, limited palette, no anti-aliasing, no black outline, gritty, weathered, slightly sinister, not cute, not cartoon.",
+ "w": 384,
+ "h": 120,
+ "palette": "hibernator",
+ "no_background": true,
+ "seed": 301,
+ "images": 1,
+ "seconds": 148
+}

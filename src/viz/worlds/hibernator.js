@@ -21,8 +21,9 @@ void main(){
   sand = mix(sand, sand * 0.82, band * 0.6);
   vec3 col = sand;
   float ax = abs(wx), rw = 0.62;
-  if (ax < rw + 0.07) col = mix(u_cEdge, u_cSand2, band);                                // rumble strip
-  if (ax < rw) { col = mix(u_cRoad, u_cRoad2, band); if (ax < 0.035 && fract(wz * 0.5) < 0.5) col = u_cLine; }
+  float rumble = step(0.5, fract(wz * 1.5));
+  if (ax < rw + 0.07) col = mix(u_cEdge, u_cSand2, rumble);                              // rumble strip
+  if (ax < rw) { col = mix(u_cRoad, u_cRoad2, band * 0.45); if (ax < 0.035 && fract(wz * 0.5) < 0.5) col = u_cLine; }
   float fog = smoothstep(2.0, 46.0, z);
   col = mix(col, u_cFog, fog * 0.92);
   o = vec4(col, 1.0);

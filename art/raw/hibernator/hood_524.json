@@ -1,0 +1,11 @@
+{
+ "id": "hibernator/hood_524",
+ "prompt": "View from the driver's seat of a 1970s muscle car looking forward over its own hood. Only the hood is shown: a huge wide trapezoid of sheet metal that spans the full width of the image at the bottom edge and narrows slightly toward its front edge, which is a nearly straight horizontal line across the upper part of the image. A raised power-bulge hood scoop runs down the centre, two black racing stripes. Along the very bottom edge, a thin dark strip of dashboard top. Perfectly symmetric, flat perspective. Faded petroleum blue paint, rust patches, ochre sun highlights on the creases. Everything above the hood's front edge is empty transparent background. Retro PC-98 and Amiga era 16-bit pixel art, crisp hard-edged pixels, dense ordered dithering between rust, ochre and bone tones, limited palette, no anti-aliasing, no black outline, gritty, weathered, slightly sinister, not cute, not cartoon.",
+ "w": 216,
+ "h": 96,
+ "palette": "hibernator",
+ "no_background": true,
+ "seed": 524,
+ "images": 1,
+ "seconds": 136
+}

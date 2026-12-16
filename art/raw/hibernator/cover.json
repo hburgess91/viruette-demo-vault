@@ -1,0 +1,11 @@
+{
+ "id": "hibernator/cover",
+ "prompt": "Square album cover: a huge low sun filling the sky, the black silhouette of a giant tyrannosaurus skull skeleton against the sun disc, a straight desert highway running from the bottom centre into the sun at the horizon, rust and ochre desert, dusty pink sky, petroleum blue shadows. No text, no logo. Retro PC-98 and Amiga era 16-bit pixel art, crisp hard-edged pixels, dense ordered dithering between rust, ochre and bone tones, limited palette, no anti-aliasing, no black outline, gritty, weathered, slightly sinister, not cute, not cartoon.",
+ "w": 160,
+ "h": 160,
+ "palette": "hibernator",
+ "no_background": false,
+ "seed": 531,
+ "images": 4,
+ "seconds": 74
+}

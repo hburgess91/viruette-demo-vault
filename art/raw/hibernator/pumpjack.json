@@ -1,0 +1,11 @@
+{
+ "id": "hibernator/pumpjack",
+ "prompt": "An old oil pumpjack (nodding donkey oil well pump), side view, horse-head beam on an A-frame, counterweight crank, heat-worn rusty steel with petroleum blue painted parts, no people. Straight-on front view at eye level, like a roadside object seen from a passing car (not top-down, not isometric). The whole object fits inside the frame with a small margin, standing upright with its base on the bottom edge of the image. Lit by a low sun from the upper left, dark dithered shadow side on the right. Plain transparent background, no ground, no sand patch, no cast shadow. Retro PC-98 and Amiga era 16-bit pixel art, crisp hard-edged pixels, dense ordered dithering between rust, ochre and bone tones, limited palette, no anti-aliasing, no black outline, gritty, weathered, slightly sinister, not cute, not cartoon.",
+ "w": 128,
+ "h": 128,
+ "palette": "hibernator",
+ "no_background": true,
+ "seed": 351,
+ "images": 4,
+ "seconds": 62
+}

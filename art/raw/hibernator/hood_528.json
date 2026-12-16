@@ -1,0 +1,11 @@
+{
+ "id": "hibernator/hood_528",
+ "prompt": "First-person driver's view through the windscreen looking forward over the very long, wide, flat hood of a 1970s muscle car. The hood fills the whole lower two thirds of the image from the left edge to the right edge and stretches away to a straight front edge near the top; raised centre hood scoop with a dark intake, two fender ridges running forward along the left and right sides, the dark top edge of the dashboard with cowl vents along the very bottom, perfectly symmetric. Faded petroleum blue paint with rust patches and ochre sun highlights along the creases. Everything above the hood's front edge is empty transparent background. Retro PC-98 and Amiga era 16-bit pixel art, crisp hard-edged pixels, dense ordered dithering between rust, ochre and bone tones, limited palette, no anti-aliasing, no black outline, gritty, weathered, slightly sinister, not cute, not cartoon.",
+ "w": 216,
+ "h": 96,
+ "palette": "hibernator",
+ "no_background": true,
+ "seed": 528,
+ "images": 1,
+ "seconds": 118
+}

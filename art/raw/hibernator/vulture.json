@@ -1,0 +1,11 @@
+{
+ "id": "hibernator/vulture",
+ "prompt": "A grim two-headed vulture with two bald pink heads on two long necks, perched hunched on top of a single weathered wooden fence post that reaches down to the bottom edge, dark char and rust feathers, side-front view. Straight-on front view at eye level, like a roadside object seen from a passing car (not top-down, not isometric). The whole object fits inside the frame with a small margin, standing upright with its base on the bottom edge of the image. Lit by a low sun from the upper left, dark dithered shadow side on the right. Plain transparent background, no ground, no sand patch, no cast shadow. Retro PC-98 and Amiga era 16-bit pixel art, crisp hard-edged pixels, dense ordered dithering between rust, ochre and bone tones, limited palette, no anti-aliasing, no black outline, gritty, weathered, slightly sinister, not cute, not cartoon.",
+ "w": 64,
+ "h": 64,
+ "palette": "hibernator",
+ "no_background": true,
+ "seed": 441,
+ "images": 16,
+ "seconds": 81
+}

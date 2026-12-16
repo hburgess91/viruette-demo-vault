@@ -1,0 +1,11 @@
+{
+ "id": "hibernator/titan_stand_501",
+ "prompt": "A colossal tyrannosaurus-like theropod dinosaur skeleton, complete fossil skeleton, exact side view facing right, standing on its two hind legs in a horizontal walking posture: massive skull with huge teeth on the right, ribcage, small arms, long bony tail stretching to the left, both feet flat at the same ground level. Bleached bone with rust stains and dark char gaps between the bones, empty eye socket glowing acid green. Straight-on front view at eye level, like a roadside object seen from a passing car (not top-down, not isometric). The whole object fits inside the frame with a small margin, standing upright with its base on the bottom edge of the image. Lit by a low sun from the upper left, dark dithered shadow side on the right. Plain transparent background, no ground, no sand patch, no cast shadow. Retro PC-98 and Amiga era 16-bit pixel art, crisp hard-edged pixels, dense ordered dithering between rust, ochre and bone tones, limited palette, no anti-aliasing, no black outline, gritty, weathered, slightly sinister, not cute, not cartoon.",
+ "w": 256,
+ "h": 256,
+ "palette": "hibernator",
+ "no_background": true,
+ "seed": 501,
+ "images": 1,
+ "seconds": 68
+}

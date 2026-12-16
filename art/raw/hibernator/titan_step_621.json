@@ -1,0 +1,13 @@
+{
+ "id": "hibernator/titan_step_621",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "the giant dinosaur skeleton takes one single huge heavy stride on the spot: the bright near leg lifts high off the ground, swings all the way forward past the other leg and stomps down far in front; at the end the bright near leg is planted in front and the dark far leg is stretched out behind, the body bobs, the tail sways, the body stays in the same place",
+ "first_frame": "art/raw/hibernator/_ref/titan_stand.png",
+ "no_background": true,
+ "seed": 621,
+ "extra": {
+  "frame_count": 8
+ },
+ "images": 9,
+ "seconds": 50
+}
