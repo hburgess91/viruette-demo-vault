@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim8_dancer_c_8",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Robot disco: he swaps his arms like a machine, the front fist drops to his hip while the back fist snaps up beside his head; a beat later the front fist punches straight out forward at shoulder height. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Faceless near-black silhouette, same character.",
+ "first_frame": "art/raw/wretched/raw_dancer_c2.4.png",
+ "no_background": true,
+ "seed": 405,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 9,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.019617726895544266
+ }
+}

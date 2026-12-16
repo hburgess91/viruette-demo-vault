@@ -52,7 +52,13 @@ strong as the passphrase, because the encrypted files themselves are publicly do
   which is why scrubbing lands on the right picture immediately.
 - The renderer (`src/viz/`) is a small WebGL2 engine: a 216-pixel-wide scene, a grading pass
   (warp, transitions, palette quantise + dither, palette cycling) and a CRT pass. Each world is
-  one module in `src/viz/worlds/` and only loads when its song plays.
+  one module in `src/viz/worlds/`.
+- The song's arc is worked out from the analysis (`Features.arc()` in `src/viz/features.js`):
+  which sections are choruses, the two-bar run-up into each one, the moment it lands, and the
+  last chorus. Every world changes gear on those: Wretched F moves from the street and the
+  machine hall into the bar, the night drive doubles its speed under fireworks, the desert sky
+  catches fire, the deep water lights up around the swimmer, the corridor fills with figures
+  and goes toxic green.
 - Every play uses a new seed: extras, camera choices and a few rare events change between
   listens while the structure stays tied to the song.
 

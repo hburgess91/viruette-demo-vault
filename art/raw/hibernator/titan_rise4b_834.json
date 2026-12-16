@@ -1,0 +1,22 @@
+{
+ "id": "hibernator/titan_rise4b_834",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "the giant dinosaur skeleton keeps rising in one slow continuous heave: it pushes up on its bent hind legs and raises its head a little while its long tail lifts off the ground and shortens, hanging down behind it, the jaw stays closed, heavy and slow, side view facing right, staying on the same spot",
+ "first_frame": "art/raw/hibernator/_ref/titan_rise_mid.png",
+ "no_background": true,
+ "seed": 834,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": {
+   "@img": "art/raw/hibernator/_ref/titan_crouch_c.png"
+  }
+ },
+ "images": 9,
+ "seconds": 38,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 8,
+  "cost_if_paid": 0.015126814093854692
+ }
+}

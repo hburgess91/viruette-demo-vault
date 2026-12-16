@@ -1,0 +1,15 @@
+{
+ "id": "wretched/raw_patron_drink_b_2",
+ "prompt": "A slim woman with a short sharp chin-length bob haircut, in a straight narrow knee-length belted trench coat and heels, standing still, seen in profile facing right, holding a beer bottle by the neck in one hand at chest height, the other arm hanging at her side. Cold War Berlin nightclub, 1977, bored and cool. Full body, side view, standing still on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+ "w": 64,
+ "h": 64,
+ "palette": "wretched",
+ "no_background": true,
+ "seed": 712,
+ "style": "art/raw/wretched/raw_dancer_a.1.png",
+ "images": 16,
+ "usage": {
+  "type": "generations",
+  "generations": 10.0
+ }
+}

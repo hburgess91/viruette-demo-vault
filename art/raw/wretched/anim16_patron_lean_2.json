@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim16_patron_lean_2",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Leaning back against a wall, he slowly turns his head away to look over at the far side of the room, holds the look, then slowly turns his head back. The bottle hangs still from his hand. Only the head and hair move. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, no eyes, no face details, same character.",
+ "first_frame": "art/raw/wretched/key_patron_lean_rest.png",
+ "no_background": true,
+ "seed": 862,
+ "extra": {
+  "frame_count": 16,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 17,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.020407441046502856
+ }
+}

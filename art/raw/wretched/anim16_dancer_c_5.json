@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim16_dancer_c_5",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Stiff robotic mannequin disco dance in place. He swaps his arms like a machine: the raised front arm snaps straight down to his side while the back arm snaps up and out, bent at a right angle with the fist high above the shoulder; he holds that mirrored pose, the head turning sharply the other way; then the arms swap back to the starting pose. Long coat barely moves. Feet stay planted on exactly the same spot. Side view, near-black silhouette.",
+ "first_frame": "art/raw/wretched/raw_dancer_c2.4.png",
+ "no_background": true,
+ "seed": 346,
+ "extra": {
+  "frame_count": 16,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 17,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.02114301538467407
+ }
+}

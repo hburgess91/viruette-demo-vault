@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim16_dancer_d_2",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Slow hypnotic robotic dance in place: she slowly lowers both outstretched arms down to her sides, pauses, then sweeps both arms up above her head into a wide V, pauses, then lowers them back to horizontal. The long bell sleeves hang down and sway. Long coat and feet stay still. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+ "first_frame": "art/raw/wretched/first_dancer_d.png",
+ "no_background": true,
+ "seed": 372,
+ "extra": {
+  "frame_count": 16,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 17,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.02005766140090095
+ }
+}

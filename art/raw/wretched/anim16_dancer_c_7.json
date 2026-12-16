@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim16_dancer_c_7",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Robot disco dance in place: he punches his front fist straight out forward at shoulder height and holds, then pulls the elbow sharply back while the other fist punches up above his head and holds, then snaps back to the starting pose. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+ "first_frame": "art/raw/wretched/raw_dancer_c2.4.png",
+ "no_background": true,
+ "seed": 364,
+ "extra": {
+  "frame_count": 16,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 17,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.019506737298435634
+ }
+}

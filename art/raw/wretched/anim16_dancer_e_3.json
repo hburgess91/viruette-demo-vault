@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim16_dancer_e_3",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Sharp robotic disco dance in place: both arms snap from her hips out to the sides and up, bent at right angles like a cactus, hold; the forearms flip down to hang from the elbows, hold; then the hands snap back onto her hips. Head snaps side to side. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+ "first_frame": "art/raw/wretched/first_dancer_e.png",
+ "no_background": true,
+ "seed": 383,
+ "extra": {
+  "frame_count": 16,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 17,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.021343582299020555
+ }
+}

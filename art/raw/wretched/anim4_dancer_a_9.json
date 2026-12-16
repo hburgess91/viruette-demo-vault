@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim4_dancer_a_9",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "A tiny stiff robotic settle: hand on hip, the front fist drops slightly in front of the chest. Feet planted, faceless near-black silhouette, same character.",
+ "first_frame": "art/raw/wretched/key_a_h4.png",
+ "no_background": true,
+ "seed": 411,
+ "extra": {
+  "frame_count": 4,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 5,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.013200359417332544
+ }
+}

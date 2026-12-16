@@ -1,0 +1,22 @@
+{
+ "id": "hibernator/titan_rise3b_821",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "the giant dinosaur skeleton keeps rising: it pushes up on its bent hind legs, raises its head, and lifts and uncurls its long tail off the ground until the tail stretches out behind it, ending in a low crouch with the jaw closed, heavy and slow, side view facing right, staying on the same spot",
+ "first_frame": "art/raw/hibernator/_ref/titan_rise_mid.png",
+ "no_background": true,
+ "seed": 821,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": {
+   "@img": "art/raw/hibernator/_ref/titan_crouch_b.png"
+  }
+ },
+ "images": 9,
+ "seconds": 44,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 8,
+  "cost_if_paid": 0.015116423149903614
+ }
+}

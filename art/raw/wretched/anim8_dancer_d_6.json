@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim8_dancer_d_6",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Slow hypnotic robotic dance: from the raised V she sweeps both arms slowly down in a wide arc until they hang at her sides, then lifts them back out to horizontal. The long bell sleeves hang down and sway. Long coat and feet stay perfectly still. Faceless near-black silhouette, same character.",
+ "first_frame": "art/raw/wretched/key_d_V.png",
+ "no_background": true,
+ "seed": 401,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 9,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.014737331297662522
+ }
+}

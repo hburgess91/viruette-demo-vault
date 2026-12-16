@@ -50,7 +50,7 @@ class Swam {
     const camY = Math.round(this.depthAt(t, H)), camX = Math.round((BG_W - W) / 2 + Math.sin(f.bar * 0.13 + this.panPh) * (BG_W - W) / 2 * 0.9);
     const depth = camY / (COLUMN - H);                           // 0 at the surface, 1 on the bottom
     const rising = t > this.tUp && t < this.tSurface, surfaced = t >= this.tSurface;
-    const bloom = smooth(0.82, 0.95, lvl) * smooth(0, 2.5, f.sectionAge);   // choruses: the water lights up
+    const bloom = f.chorus;                                        // choruses: the water lights up
     const X = (x) => x - camX, Y = (y) => y - camY;
 
     // ---- water column ----
@@ -87,10 +87,10 @@ class Swam {
       if (y < -80 || y > H + 80) continue;
       const x = X(j.x + Math.sin(t * 0.21 + j.ph) * 18), n = sp.count(j.kind);
       glow(g, this.glowT, x, y - 26, 24 + slow * 16 + bloom * 14, j.kind === 'jelly_a' ? K.foam : K.mauve, 0.18 + slow * 0.22 + bloom * 0.25 + f.kick * 0.1);
-      sp.morph(j.kind, f.beat / 2 + (j.odd ? 0.5 : 0), x, y, {});
+      sp.morph(j.kind, (f.beat + f.chorusBeats) / 2 + (j.odd ? 0.5 : 0), x, y, {});          // twice as fast in the choruses: one pulse a beat
     }
     // bloom: bioluminescent motes swarm in the loud passages
-    if (bloom > 0.05) particles(Math.round(50 * bloom), 21, t, 3.5, (i, age, r1, r2, r3) => { const x = r1 * W + Math.sin(t * 0.7 + i) * 12, y = r2 * H + Math.cos(t * 0.5 + i * 2) * 10; glow(g, this.glowT, x, y, 3 + r3 * 4, r3 < 0.5 ? K.mint : K.lilac, tri(age) * bloom * (0.3 + f.treble * 0.5)); });
+    if (bloom > 0.05) particles(Math.round(90 * bloom), 21, t, 3.5, (i, age, r1, r2, r3) => { const x = r1 * W + Math.sin(t * 0.7 + i) * 12, y = r2 * H + Math.cos(t * 0.5 + i * 2) * 10; glow(g, this.glowT, x, y, 3 + r3 * 4, r3 < 0.5 ? K.mint : K.lilac, tri(age) * bloom * (0.3 + f.treble * 0.5)); });
 
     // ---- the swimmer: stroke reversed, drifting backwards, pushed by each kick ----
     {
@@ -100,14 +100,33 @@ class Swam {
       // bubbles sink from the swimmer instead of rising
       particles(11, 31, t, 2.6, (i, age, r1, r2) => { const bx = Math.round(x + 30 + (r1 - 0.5) * 14 + Math.sin(age * 9 + i) * 3), by = Math.round(y - 6 + age * 90); if (sp.has('bubble_a')) sp.draw(['bubble_a', 'bubble_b', 'bubble_a', 'bubble_c'][i % 4], bx, by, { ay: 0.5, a: (1 - age) * 0.85 }); else g.rect(bx, by, 1 + (i % 2), 1 + (i % 2), K.pale, (1 - age) * 0.7); });
     }
-    // fish: a loose school swimming tail-first
-    for (let i = 0; i < 18; i++) { const ph = hash(c.seed, i) * TAU, px = ((t * (9 + hash(i, 4) * 8) + hash(i, 2) * 400) % (W + 60)) - 30, py = H * (0.2 + hash(i, 3) * 0.6) + Math.sin(t * 0.8 + ph) * 12; sp.loop('fish', t * 2.6 + i * 0.37, px, py, { ay: 0.5, flipX: true, tint: depth > 0.6 ? K.teal : K.wash }); }
+    // choruses: every bar a ring of light leaves the swimmer and widens through the water (every half bar in the last one)
+    const swX = W * 0.56 - Math.sin(f.bar * 0.22) * 34 - f.kick * 5, swY = H * 0.52 + Math.sin(f.bar * 0.5) * 22;
+    if (bloom > 0.02) {
+      const per = f.finale > 0.5 ? 0.5 : 1;
+      for (let back = 0; back < 2; back++) {
+        const k = (((f.bar / per) % 1) + 1) % 1 * 0.5 + back * 0.5, rad = 14 + k * 190, n = 34;
+        for (let i = 0; i < n; i++) {
+          const a = (i / n) * TAU + back * 0.09 + Math.sin(t * 0.3 + i) * 0.03;
+          glow(g, this.glowT, swX + Math.cos(a) * rad, swY + Math.sin(a) * rad * 0.8, 2.5 + (1 - k) * 3, i % 3 ? K.mint : K.lilac, bloom * (1 - k) ** 1.5 * 0.7);
+        }
+      }
+    }
+    // the moment a chorus lands, a sheet of light travels up through the whole frame
+    if (f.drop > 0.02 && f.dropAge < 2.2) {
+      const k = f.dropAge / 2.2, y = H * (1.1 - k * 1.3);
+      g.sprite(this.glowT, 0, 0, this.glowT.w, this.glowT.h, -W * 0.4, y - 60, W * 1.8, 120, { tint: K.lumen, a: 0.5 * (1 - k) * Math.min(1, f.drop * 3 + 0.4), add: 1 });
+    }
+    // fish: a loose school swimming tail-first; in the choruses they wheel around the swimmer
+    for (let i = 0; i < 18; i++) { const ph = hash(c.seed, i) * TAU, px = ((t * (9 + hash(i, 4) * 8) + hash(i, 2) * 400) % (W + 60)) - 30, py = H * (0.2 + hash(i, 3) * 0.6) + Math.sin(t * 0.8 + ph) * 12;
+      const va = ph - (f.beat + f.chorusBeats) * 0.2, vr = 46 + hash(i, 5) * 54, vx = swX + Math.cos(va) * vr, vy = swY + Math.sin(va) * vr * 0.7, kk = bloom * bloom * (3 - 2 * bloom);
+      sp.loop('fish', t * 2.6 + i * 0.37, px + (vx - px) * kk, py + (vy - py) * kk, { ay: 0.5, flipX: kk > 0.5 ? Math.sin(va) < 0 : true, tint: depth > 0.6 && kk < 0.5 ? K.teal : K.wash }); }
 
     // ---- marine snow rises; two depths of it ----
     particles(60 + Math.round(f.treble * 50), 41, t, 7, (i, age, r1, r2, r3) => { const near = i % 3 === 0; const x = (r1 * W + Math.sin(age * 5 + i) * 6 - camX * (near ? 0.5 : 0.2) + 400) % W, y = H * (1.1 - age * 1.25) + (r2 - 0.5) * H; g.rect(Math.round(x), Math.round(((y % H) + H) % H), near ? 2 : 1, near ? 2 : 1, near ? K.mist : K.wash, (0.25 + r3 * 0.4) * (near ? 0.7 : 0.5)); });
     // ---- light from above: strong in the shallows, gone in the abyss, returning on the way up ----
-    const light = clamp(1 - depth * 1.5) * (0.6 + slow * 0.6);
-    if (light > 0.01) for (let i = 0; i < 5; i++) { const bx = W * (i + 0.5) / 5 + Math.sin(t * 0.13 + i * 1.7) * 40, a = Math.sin(t * 0.09 + i * 2.1) * 0.22 + 0.12; beam(g, this.coneT, bx, -30 - camY * 0.25, a, H * 1.25, 90 + midSlow * 60, i % 2 ? K.mist : K.foam, light * (0.1 + 0.08 * tri(t * 0.11 + i * 0.37) + f.mid * 0.06)); }
+    const light = Math.max(clamp(1 - depth * 1.5) * (0.6 + slow * 0.6), bloom * 0.75);      // in the choruses the light finds its way down, however deep
+    if (light > 0.01) for (let i = 0; i < 5; i++) { const bx = W * (i + 0.5) / 5 + Math.sin(t * 0.13 + i * 1.7) * 40, a = Math.sin(t * 0.09 + i * 2.1) * 0.22 + 0.12; beam(g, this.coneT, bx, -30 - camY * 0.25, a, H * 1.25, 90 + midSlow * 60, bloom > 0.5 && i % 2 ? K.lilac : i % 2 ? K.mist : K.foam, light * (0.1 + 0.08 * tri(t * 0.11 + i * 0.37) + f.mid * 0.06 + bloom * f.pulse * 0.05)); }
 
     // ---- grade ----
     const P = c.pal;
@@ -115,8 +134,8 @@ class Swam {
     const wash = surfaced ? smooth(this.tSurface, this.tSurface + 6, t) * (1 - smooth(f.dur - 14, f.dur - 2, t)) : rising ? smooth(0.55, 1, 1 - depth) * 0.25 : 0;
     post.palOut = P.map((col, i) => { let o = mixRgb(col, [col[0] * 0.72 + 0.03, col[1] * 0.66, col[2] * 0.86 + 0.03], depth * 0.7 * (1 - bloom * 0.6)); if (bloom > 0) o = mixRgb(o, [o[0] * 0.9, Math.min(1, o[1] * 1.12 + 0.02), o[2] * 1.02], bloom); return wash > 0 ? mixRgb(o, K.pale, wash * (0.35 + 0.65 * (i / P.length))) : o; });
     post.wobble = [1.2 + midSlow * 2.4 + f.bass * 0.8, 70, (rising ? -1 : 1) * t * 1.1, 0.6 + slow * 0.8];
-    post.dither = 0.1; post.hum = 0.5; post.fringe = 0.3 + depth * 0.4;
-    post.zoom = 1 + f.kick * 0.006;
+    post.dither = 0.1; post.hum = 0.5; post.fringe = 0.3 + depth * 0.4 + bloom * 0.3;
+    post.zoom = 1 + f.kick * 0.006 + bloom * (0.03 + 0.02 * Math.sin(f.bar * Math.PI / 2));     // the camera drifts in close for the choruses
     post.fade = Math.max(smooth(f.dur - 6, f.dur - 0.4, t), t < 2 ? 1 - t / 2 : 0);
   }
 

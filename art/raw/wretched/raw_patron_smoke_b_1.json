@@ -1,0 +1,15 @@
+{
+ "id": "wretched/raw_patron_smoke_b_1",
+ "prompt": "A man in a wide-brimmed fedora hat and a mid-length coat with a big turned-up collar, standing still with his weight on one leg, the other knee slightly bent, seen in profile facing right, one bent arm holding a cigarette up beside his face, the other hand in his coat pocket. Cold War Berlin nightclub, 1977, bored and sinister. Full body, side view, standing still on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+ "w": 64,
+ "h": 64,
+ "palette": "wretched",
+ "no_background": true,
+ "seed": 731,
+ "style": "art/raw/wretched/raw_dancer_a.1.png",
+ "images": 16,
+ "usage": {
+  "type": "generations",
+  "generations": 10.0
+ }
+}

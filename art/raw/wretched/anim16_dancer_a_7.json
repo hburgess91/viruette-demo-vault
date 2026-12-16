@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim16_dancer_a_7",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Robot disco dance in place: his front arm shoots out straight, pointing diagonally up at the sky, other fist on his hip, and he holds the pose; then the pointing arm swings down to point diagonally at the floor and holds; then both arms snap back up into the starting pose. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+ "first_frame": "art/raw/wretched/raw_dancer_a.1.png",
+ "no_background": true,
+ "seed": 362,
+ "extra": {
+  "frame_count": 16,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 17,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.019461094286706712
+ }
+}

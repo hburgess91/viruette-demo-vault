@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim16_patron_talk_b_2",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "He stands on the spot and listens to someone in front of him: a slow small nod of the head, then he shifts his weight slightly onto his other leg, hips swaying a little, and shifts back. His feet never leave the floor, no steps, no walking. He does not drink: the glass stays still at his chest. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, no eyes, no face details, same character.",
+ "first_frame": "art/raw/wretched/key_patron_talk_b_rest.png",
+ "no_background": true,
+ "seed": 852,
+ "extra": {
+  "frame_count": 16,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 17,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.019939982732137044
+ }
+}

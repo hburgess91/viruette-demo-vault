@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim8_dancer_e_6",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Sharp robotic disco pops: both hands snap onto her hips, elbows pointing out, the other shoulder pops up, hips shift sharply; then one hand snaps up beside her head with the elbow at a right angle as she turns side-on. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Faceless near-black silhouette, same character.",
+ "first_frame": "art/raw/wretched/key_e_P.png",
+ "no_background": true,
+ "seed": 404,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 9,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.01486831820011139
+ }
+}

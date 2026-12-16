@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim16_dancer_d_3",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Slow robotic semaphore dance in place: her right arm sweeps slowly up to point straight at the sky while the left arm stays horizontal, holds; the right arm sweeps back down to horizontal as the left arm sweeps up to the sky, holds; then back to both arms horizontal. Bell sleeves hang and sway. Long coat and feet stay still. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+ "first_frame": "art/raw/wretched/first_dancer_d.png",
+ "no_background": true,
+ "seed": 373,
+ "extra": {
+  "frame_count": 16,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 17,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.024968697812822127
+ }
+}

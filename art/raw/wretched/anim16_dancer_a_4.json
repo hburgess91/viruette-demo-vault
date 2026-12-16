@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim16_dancer_a_4",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Stiff robotic mannequin disco dance in place. On the beat his front arm snaps out straight, pointing diagonally up to the sky like a disco pose, while the other arm snaps to his hip; he holds; then the pointing arm chops down to horizontal, then both arms snap back to the starting pose. Head turns sharply. Feet stay planted on exactly the same spot. Side view, near-black silhouette.",
+ "first_frame": "art/raw/wretched/raw_dancer_a.1.png",
+ "no_background": true,
+ "seed": 342,
+ "extra": {
+  "frame_count": 16,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 17,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.020162770801120333
+ }
+}

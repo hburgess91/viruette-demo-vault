@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim16_dancer_e_2",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Sharp robotic disco dance in place like a mechanical doll: one hand snaps from her hip up beside her head, elbow out at a right angle, holds; snaps back to the hip as the other hand snaps up beside her head, holds; then back to both hands on hips. Hips shift sharply from side to side with each snap. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+ "first_frame": "art/raw/wretched/first_dancer_e.png",
+ "no_background": true,
+ "seed": 382,
+ "extra": {
+  "frame_count": 16,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 17,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.03296677083439297
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "id": "wretched/raw_dancer_d",
+ "prompt": "A very tall gaunt woman with long straight hair down to the waist, in a floor-length narrow maxi coat with wide bell sleeves, standing upright with both arms stretched straight out sideways at shoulder height like a scarecrow, feet together. Full body, side view, standing on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+ "w": 64,
+ "h": 64,
+ "palette": "wretched",
+ "no_background": true,
+ "seed": 161,
+ "style": "art/raw/wretched/raw_dancer_a.1.png",
+ "images": 16,
+ "seconds": 86
+}

@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim8_dancer_a_8",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Both arms snap straight down to his sides and he freezes rigid for a moment; then the front arm shoots up to point diagonally at the sky while the back hand snaps onto his hip. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Faceless near-black silhouette, same character, the head does not turn.",
+ "first_frame": "art/raw/wretched/raw_dancer_a.1.png",
+ "no_background": true,
+ "seed": 391,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 9,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.015204626613193089
+ }
+}

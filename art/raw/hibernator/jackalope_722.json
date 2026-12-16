@@ -1,0 +1,15 @@
+{
+ "id": "hibernator/jackalope_722",
+ "prompt": "A jackalope: a small lean wild jackrabbit carrying a pair of big branching stag antlers on its head, taller than its long ears, exact side view facing right, running at full gallop with the body stretched out low and horizontal, hind legs kicked out behind and front legs reaching forward. Dusty ochre and rust fur, pale belly, dark char antlers, dark eye, short tail. Roadside cryptid, slightly sinister. The animal is small in the frame: empty margin above the antler tips and below the feet. Lit by a low sun from the upper left, dark dithered shadow side. Plain transparent background, no ground, no shadow. 1990s 16-bit pixel art, hard edges, ordered dithering, no anti-aliasing, no outline halo.",
+ "w": 64,
+ "h": 48,
+ "palette": "hibernator",
+ "no_background": true,
+ "seed": 722,
+ "images": 16,
+ "seconds": 84,
+ "usage": {
+  "type": "generations",
+  "generations": 10.0
+ }
+}

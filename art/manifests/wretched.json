@@ -324,6 +324,1121 @@
    },
    "note": "animate-with-text-v3 rejects target_palette; frames are snapped to the wretched palette in post",
    "picked": "rejected; smoke_00..03 are procedural dithered puffs"
+  },
+  {
+   "id": "wretched/anim16_dancer_a_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Dancing stiff angular robotic disco in place, a looping 16-frame dance: the arms snap between sharp right-angle mannequin poses on the beat and hold, the head turns sharply, small mechanical hip shifts. The feet stay planted on exactly the same spot the whole time. Side view, near-black silhouette, the animation ends in the starting pose.",
+   "first_frame": "art/raw/wretched/raw_dancer_a.1.png",
+   "no_background": true,
+   "seed": 301,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADBUlEQVR4nO1aP2sUQRR/81hWCGE9JARZSFgSC8FSSJtKsbGytcwHCGmutLIIFgELP4JYqF9Am6sEOwtJcRHyR46gEpIjHMcSMjLLnhybu70dZt7M21t/sLB3t/Nm35v3fvPuvRG3wgVoMhAaDvQ18e/Tt/Jha1muLLYkAMgoDLP7/LMzBOABR3sb8sn97ex+OQjhBAD6aZpdURiqr5URhIt3ET444NnSXfmpf5YpXAInBkBoONDXxKPVX1lsgU+g19kB4CIdeJ1feMoDqjD9XHOAACYIXE7WjuN/K7/b65kaSNowpnAZAvtba/Lxu7MbcT9hOxSaISRqEQILD5Ymkl6e/HgJD+HCA9TK/+pew9MvN91+SjKkEwJVn3dvgM5mIl9/H4LK+mahYIj6h8DR3obc+TaopLzmNilLwoeHB+xvrcnn7y+hOzivPEYjFCYZh48HdDYTbeVLkP1VLnwuQrDJAzp5zFtSfhxkNYLApvIq5gmUL4PxlilscYCq7pgqP6M+QGIABEsFDqV8UYF+mgp1PYruaMlTzG7K7l5IMBp7aaX4+G+3NTxNPVvheSsZIwIBip7w4c+pULU/HeQpsyi5gK0BIkP3dVkkQWg4EBjBFfFZN8C9cLaYjy8S4Ai0IWS315tJSm9e/aTMB3jvAgoH6TVwBNoUNmpv2cjfdfIGFgboFxKfHE4bnex2gfVk1Wi8i04xUgr/cXjMpv7vqi8gbJHnyeX5/CRC7TjO2uG6yP8Vytob4MBgC6TeDRAajgAYw0VGiNBwIPUEqkFiMl5xACURIhBj5+UxfB0OjWRQEiFCA47BeDNAO46l6eqPEiKqMEBgsvouawDODPB5cAXcgVSCVavMVpuMkkOQSrBqktoE1U6AJFIB4PCKZwnMmQG6FrvElAQpiA9Jyao1/4pKWi+wCEfnBHWPxlo/CeItD1hPVqcpT9Ls5OgBctrcmmPq6QFTwKZYisTym90X4L76Cv8rQkAHZ0TWFA+Q82AAaaiI6fhae0Dt+gLC01gtoKuJuOIv7/QNzvdfPbgAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "rejected (arms only drop and return)",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_a_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Dancing stiff angular robotic disco in place, a looping 16-frame dance: the arms snap between sharp right-angle mannequin poses on the beat and hold, the head turns sharply, small mechanical hip shifts. The feet stay planted on exactly the same spot the whole time. Side view, near-black silhouette, the animation ends in the starting pose.",
+   "first_frame": "art/raw/wretched/raw_dancer_a.1.png",
+   "no_background": true,
+   "seed": 302,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADBUlEQVR4nO1aP2sUQRR/81hWCGE9JARZSFgSC8FSSJtKsbGytcwHCGmutLIIFgELP4JYqF9Am6sEOwtJcRHyR46gEpIjHMcSMjLLnhybu70dZt7M21t/sLB3t/Nm35v3fvPuvRG3wgVoMhAaDvQ18e/Tt/Jha1muLLYkAMgoDLP7/LMzBOABR3sb8sn97ex+OQjhBAD6aZpdURiqr5URhIt3ET444NnSXfmpf5YpXAInBkBoONDXxKPVX1lsgU+g19kB4CIdeJ1feMoDqjD9XHOAACYIXE7WjuN/K7/b65kaSNowpnAZAvtba/Lxu7MbcT9hOxSaISRqEQILD5Ymkl6e/HgJD+HCA9TK/+pew9MvN91+SjKkEwJVn3dvgM5mIl9/H4LK+mahYIj6h8DR3obc+TaopLzmNilLwoeHB+xvrcnn7y+hOzivPEYjFCYZh48HdDYTbeVLkP1VLnwuQrDJAzp5zFtSfhxkNYLApvIq5gmUL4PxlilscYCq7pgqP6M+QGIABEsFDqV8UYF+mgp1PYruaMlTzG7K7l5IMBp7aaX4+G+3NTxNPVvheSsZIwIBip7w4c+pULU/HeQpsyi5gK0BIkP3dVkkQWg4EBjBFfFZN8C9cLaYjy8S4Ai0IWS315tJSm9e/aTMB3jvAgoH6TVwBNoUNmpv2cjfdfIGFgboFxKfHE4bnex2gfVk1Wi8i04xUgr/cXjMpv7vqi8gbJHnyeX5/CRC7TjO2uG6yP8Vytob4MBgC6TeDRAajgAYw0VGiNBwIPUEqkFiMl5xACURIhBj5+UxfB0OjWRQEiFCA47BeDNAO46l6eqPEiKqMEBgsvouawDODPB5cAXcgVSCVavMVpuMkkOQSrBqktoE1U6AJFIB4PCKZwnMmQG6FrvElAQpiA9Jyao1/4pKWi+wCEfnBHWPxlo/CeItD1hPVqcpT9Ls5OgBctrcmmPq6QFTwKZYisTym90X4L76Cv8rQkAHZ0TWFA+Q82AAaaiI6fhae0Dt+gLC01gtoKuJuOIv7/QNzvdfPbgAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "rejected (arms only drop and return)",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_b_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Dancing stiff angular robotic disco in place, a looping 16-frame dance: the arms snap between sharp right-angle mannequin poses on the beat and hold, the head turns sharply, small mechanical hip shifts. The feet stay planted on exactly the same spot the whole time. Side view, near-black silhouette, the animation ends in the starting pose.",
+   "first_frame": "art/raw/wretched/raw_dancer_b2.png",
+   "no_background": true,
+   "seed": 311,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAACtUlEQVR4nOVbzWrcMBCeGYwLy+KaHvYQCIRCLoWeFnLtKW/SJ8glj5Fj36Av0VMeYCE99dBTyG0JZWvCHkyJgpZ16qSyLHel8Uj+wGSzDBp/86ORRlp8k89gyiCYOIhb4e3VmQKAridtA9xenamPlzc2EXYjIOccUOS5quraRRQhtQhYlgtX8lYcz0ulHy8vBQAZMOHndmP8vsjz3d+3+QzuHswybSM+/zMv1d3DBpOqAsfzkl1nBiNDe94V6z+Hp5A4AzRYZHkvwX3Ie60UBIxo8r2NJu81+dYcwFYOiUtRVdd4OuvO8RZ55CyDyL0X0GsBbYjVZv3PuzgO0Y4OjM4ALSgJBsiACU0NN3j+UIPIngN+fH6vdNjrhZCFvAksGyYMnAKavJ4AQ40vdyW4LBehyXsB+R7w8uhoF/I63AOT9zJHZOCZ/Jf7exPx5mVdczi+dcCyXOwmOgt5kQYgXwM5kNdG+q/lchQGOH25zO1czvYR1EtmYARxKltt1nhevGP3sriGSCWoNNIYSpOOgMKBXNIRUFnIXX86Ud+qXyAJ5Nv7tgi4+L518b5KuQqANJDPEqc7vPoxHVy86OkLQhaiu+vz4CI6A6wtrW2J22MKNXAM3vceAX2kB3hfJdMTlA6CiYNg4qCR9duOwdQUDDA6iEtRz9H3aCUTGc8GTSHd1zDF5FKgGNYMUSlHADrIdMlNJgKCg8KreD4u232ezGaoja/VFqSCOLz/u/7bCutrmyVngA+zR1fRUTpGGLoK6PbY6yuw+8YIOhoAYy+Dqku3o5xJNo4UWO5viUgGwcSBIVOg5wcS6adAZSAvLSUo1MC2gxCDEVSKKaBMX75aEg+5PIVJTIKVsL0Ahr4p2qXXk3y0ZVANzPtgP6wk4MFQD8Z3TzBWZIHHx4FeHSp/MIhDiWQ8AYkp8+Ao8FENAAAAAElFTkSuQmCC",
+     "format": "png"
+    }
+   },
+   "note": "rejected (weaker than _2)",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_b_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Dancing stiff angular robotic disco in place, a looping 16-frame dance: the arms snap between sharp right-angle mannequin poses on the beat and hold, the head turns sharply, small mechanical hip shifts. The feet stay planted on exactly the same spot the whole time. Side view, near-black silhouette, the animation ends in the starting pose.",
+   "first_frame": "art/raw/wretched/raw_dancer_b2.png",
+   "no_background": true,
+   "seed": 312,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAACtUlEQVR4nOVbzWrcMBCeGYwLy+KaHvYQCIRCLoWeFnLtKW/SJ8glj5Fj36Av0VMeYCE99dBTyG0JZWvCHkyJgpZ16qSyLHel8Uj+wGSzDBp/86ORRlp8k89gyiCYOIhb4e3VmQKAridtA9xenamPlzc2EXYjIOccUOS5quraRRQhtQhYlgtX8lYcz0ulHy8vBQAZMOHndmP8vsjz3d+3+QzuHswybSM+/zMv1d3DBpOqAsfzkl1nBiNDe94V6z+Hp5A4AzRYZHkvwX3Ie60UBIxo8r2NJu81+dYcwFYOiUtRVdd4OuvO8RZ55CyDyL0X0GsBbYjVZv3PuzgO0Y4OjM4ALSgJBsiACU0NN3j+UIPIngN+fH6vdNjrhZCFvAksGyYMnAKavJ4AQ40vdyW4LBehyXsB+R7w8uhoF/I63AOT9zJHZOCZ/Jf7exPx5mVdczi+dcCyXOwmOgt5kQYgXwM5kNdG+q/lchQGOH25zO1czvYR1EtmYARxKltt1nhevGP3sriGSCWoNNIYSpOOgMKBXNIRUFnIXX86Ud+qXyAJ5Nv7tgi4+L518b5KuQqANJDPEqc7vPoxHVy86OkLQhaiu+vz4CI6A6wtrW2J22MKNXAM3vceAX2kB3hfJdMTlA6CiYNg4qCR9duOwdQUDDA6iEtRz9H3aCUTGc8GTSHd1zDF5FKgGNYMUSlHADrIdMlNJgKCg8KreD4u232ezGaoja/VFqSCOLz/u/7bCutrmyVngA+zR1fRUTpGGLoK6PbY6yuw+8YIOhoAYy+Dqku3o5xJNo4UWO5viUgGwcSBIVOg5wcS6adAZSAvLSUo1MC2gxCDEVSKKaBMX75aEg+5PIVJTIKVsL0Ahr4p2qXXk3y0ZVANzPtgP6wk4MFQD8Z3TzBWZIHHx4FeHSp/MIhDiWQ8AYkp8+Ao8FENAAAAAElFTkSuQmCC",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> dancer_b_00..15 = images 0..15 (image 16 = first frame again)",
+   "note": "",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_c_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Dancing stiff angular robotic disco in place, a looping 16-frame dance: the arms snap between sharp right-angle mannequin poses on the beat and hold, the head turns sharply, small mechanical hip shifts. The feet stay planted on exactly the same spot the whole time. Side view, near-black silhouette, the animation ends in the starting pose.",
+   "first_frame": "art/raw/wretched/raw_dancer_c2.4.png",
+   "no_background": true,
+   "seed": 321,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADH0lEQVR4nOVbP4vUQBR/8wgRjmMJsizLwYHI+QkWtNTG0mpbSz+BzTX3DSzs7LXwA9hqYyUIV1xlsRaKh8gWsgZZjrDcyGSTvRjyZ2bz5l/yg8BuLvsyv9+8eXnvZY7dCg9gyEAYONDmzWfRhB8fRhwA+CgM08/Z934LcPHuERfkxedJEKbn4iSBH39X8CdZgxDD1FiYjRgwH0/5+/h3SroBzMRYEAYOtHXjfPaPDyOVn/Gawy8Bvm2ud5/FmpeBrrjALOUBMmSYwm/2jhcB2IEYsOqMqgjifRBkMheNwu0j1CsBvjy72znZEY9RCvLGBRDkl4vrtsDXOvsnId2wAzCAjw/vpDP+4M3l7pyYwXIilM0qj5OkUYSvyc1TxGkBTo+OUuJPPv1U+l35kZcJpSUzDEAj+bfxutHdq7yg7rp7BxFfbtqvdSIPOJUgn6MowD6Brat3BECI1yfT1HXPfsmRdwEB5awL4gK+kCcTQET5p+fbWr7JzVVcXCY2ZOgUHBE64vvL+/z5RbXLCxLiEMRlyFeQZhIHWBXg1YtLKEfnnHg+yMej2+AqkNJYmbiOzI0aSGGk5P5GWllUQBg4EAYONHETyuKFGggDB5q4iXgH0PtUOG4oSrL6Pq0TiglRXbans/wlF+DDelMkwtsGrpDi+rEEzlfL8qndC4tiY2M+nkrZMy1QoNN4ubXVVg/Y8A7UaHvvNZz3BsETD2AyF32+upIyRtXu9i4PiKvdn/degPimgtx9NylCAA7BtPsb8wCxHaauY1SMI/l3k16AYB+yTwveVwFahdC5NBAsoSbfZzXvC/PGKvdOgPl4+7JEAUZbamhiP9BivVKt9pr+xvsaA/q5T3BRmn1F/BcTdBRLCBpRtRVmn2aHzioRdRk2venZKQFmWeZXzv66tLryd4zOCzCLJrxq3Zvs81kthhbrVd2adY48uQeITK1mL0Bn8rrSYaQ0pou8L0uAu9r6NrFLjNfZd9w2oOsD1A3UZFc3eeaKABw8B4Kf4K4IwCx6Rud/mKLyAJsidL4PEg3Ci4ivOxFihLZM2E3haxAkwz/4O0yvIugsFwAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "note": "rejected",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_c_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Dancing stiff angular robotic disco in place, a looping 16-frame dance: the arms snap between sharp right-angle mannequin poses on the beat and hold, the head turns sharply, small mechanical hip shifts. The feet stay planted on exactly the same spot the whole time. Side view, near-black silhouette, the animation ends in the starting pose.",
+   "first_frame": "art/raw/wretched/raw_dancer_c2.4.png",
+   "no_background": true,
+   "seed": 322,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADH0lEQVR4nOVbP4vUQBR/8wgRjmMJsizLwYHI+QkWtNTG0mpbSz+BzTX3DSzs7LXwA9hqYyUIV1xlsRaKh8gWsgZZjrDcyGSTvRjyZ2bz5l/yg8BuLvsyv9+8eXnvZY7dCg9gyEAYONDmzWfRhB8fRhwA+CgM08/Z934LcPHuERfkxedJEKbn4iSBH39X8CdZgxDD1FiYjRgwH0/5+/h3SroBzMRYEAYOtHXjfPaPDyOVn/Gawy8Bvm2ud5/FmpeBrrjALOUBMmSYwm/2jhcB2IEYsOqMqgjifRBkMheNwu0j1CsBvjy72znZEY9RCvLGBRDkl4vrtsDXOvsnId2wAzCAjw/vpDP+4M3l7pyYwXIilM0qj5OkUYSvyc1TxGkBTo+OUuJPPv1U+l35kZcJpSUzDEAj+bfxutHdq7yg7rp7BxFfbtqvdSIPOJUgn6MowD6Brat3BECI1yfT1HXPfsmRdwEB5awL4gK+kCcTQET5p+fbWr7JzVVcXCY2ZOgUHBE64vvL+/z5RbXLCxLiEMRlyFeQZhIHWBXg1YtLKEfnnHg+yMej2+AqkNJYmbiOzI0aSGGk5P5GWllUQBg4EAYONHETyuKFGggDB5q4iXgH0PtUOG4oSrL6Pq0TiglRXbans/wlF+DDelMkwtsGrpDi+rEEzlfL8qndC4tiY2M+nkrZMy1QoNN4ubXVVg/Y8A7UaHvvNZz3BsETD2AyF32+upIyRtXu9i4PiKvdn/degPimgtx9NylCAA7BtPsb8wCxHaauY1SMI/l3k16AYB+yTwveVwFahdC5NBAsoSbfZzXvC/PGKvdOgPl4+7JEAUZbamhiP9BivVKt9pr+xvsaA/q5T3BRmn1F/BcTdBRLCBpRtRVmn2aHzioRdRk2venZKQFmWeZXzv66tLryd4zOCzCLJrxq3Zvs81kthhbrVd2adY48uQeITK1mL0Bn8rrSYaQ0pou8L0uAu9r6NrFLjNfZd9w2oOsD1A3UZFc3eeaKABw8B4Kf4K4IwCx6Rud/mKLyAJsidL4PEg3Ci4ivOxFihLZM2E3haxAkwz/4O0yvIugsFwAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "note": "rejected",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_walker_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Walking to the right in place, a steady looping walk cycle of two full steps with long even strides, legs scissoring, the long coat swaying, hands in pockets. Exact side view in profile, silhouette, the figure stays centred and does not travel, the animation ends in the starting pose.",
+   "first_frame": "art/raw/wretched/raw_walker2.1.png",
+   "no_background": true,
+   "seed": 331,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAACWUlEQVR4nOVbO27CQBCdGSFHojAUKEKuUiQnyFE4DE3ukTrnSE4QiROEgjJCKAIKhCzERE5AcQyYn3dmdv0ag9drM2++u2PwJmpCnUFQczQ0H97rdDk7vs6//p2fpykGT0A/Sfh5MsmE3RmLo4ilSCBQwjBd7xU+w6HzLoBaQXCj5bJLMEgX6CcJvy1WcNf4M77Rag2D6bh4KUsQgYppcCvgIYQdA6yANNOfBZDWg+MoKhsOuw54Xy53SJBMfeoWMEsX51pEOAS83J/k/xwkAf0k4afPX/MvouACYjEApeqAbe1fhhwJGJwFDNP1OZeH6QLHTF8jEBLUHCTl/8VND83cL07AsMT/i2Yv7QYESrCgffUYoFX9iRLQP+D/VlIhafi/FfMXc4GW4eYLafr+CZbAQawFHtu3/LGYXuoKGMSGSCtq7t0H2JcNCsSwSxIIBDCYjvEaV8h6CN7HgFm6ONQGOzrXZdYgEMJDs/0jbFGYM4Rjrwm4y3WCtkJvj5oVIRlOgeF2huKcxk/oD/jfG+x1umevBzYW4twKCGoOgpqDwCg2sSGMtUB8YSUnEQcIBDZEwDDIWEMkPAJGq7XpOECu8/++fQBLIKva956Angfad0pAVdp3HQeoztp3WQhxlWt8lwURubhp9mMtNT+0SmHOfzlmEVovTqMrF7hgDpbMRZ/6Alwydqkg7EsM4JIxsTe/tAjgioRHHwlgAYHYt94gggcgo8J797o8Cv3Hp/IUSVAdyvK4WVCF9+LC52uJOKbZSrpGDagOeTdwBbSeBdD4/fxpjIAQvgGANNo4Ex0y1gAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "note": "rejected (uneven step timing, feet slide); walker_00..15 is procedural, see proc_src/walker.py",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_walker_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Walking to the right in place, a steady looping walk cycle of two full steps with long even strides, legs scissoring, the long coat swaying, hands in pockets. Exact side view in profile, silhouette, the figure stays centred and does not travel, the animation ends in the starting pose.",
+   "first_frame": "art/raw/wretched/raw_walker2.1.png",
+   "no_background": true,
+   "seed": 332,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAACWUlEQVR4nOVbO27CQBCdGSFHojAUKEKuUiQnyFE4DE3ukTrnSE4QiROEgjJCKAIKhCzERE5AcQyYn3dmdv0ag9drM2++u2PwJmpCnUFQczQ0H97rdDk7vs6//p2fpykGT0A/Sfh5MsmE3RmLo4ilSCBQwjBd7xU+w6HzLoBaQXCj5bJLMEgX6CcJvy1WcNf4M77Rag2D6bh4KUsQgYppcCvgIYQdA6yANNOfBZDWg+MoKhsOuw54Xy53SJBMfeoWMEsX51pEOAS83J/k/xwkAf0k4afPX/MvouACYjEApeqAbe1fhhwJGJwFDNP1OZeH6QLHTF8jEBLUHCTl/8VND83cL07AsMT/i2Yv7QYESrCgffUYoFX9iRLQP+D/VlIhafi/FfMXc4GW4eYLafr+CZbAQawFHtu3/LGYXuoKGMSGSCtq7t0H2JcNCsSwSxIIBDCYjvEaV8h6CN7HgFm6ONQGOzrXZdYgEMJDs/0jbFGYM4Rjrwm4y3WCtkJvj5oVIRlOgeF2huKcxk/oD/jfG+x1umevBzYW4twKCGoOgpqDwCg2sSGMtUB8YSUnEQcIBDZEwDDIWEMkPAJGq7XpOECu8/++fQBLIKva956Angfad0pAVdp3HQeoztp3WQhxlWt8lwURubhp9mMtNT+0SmHOfzlmEVovTqMrF7hgDpbMRZ/6Alwydqkg7EsM4JIxsTe/tAjgioRHHwlgAYHYt94gggcgo8J797o8Cv3Hp/IUSVAdyvK4WVCF9+LC52uJOKbZSrpGDagOeTdwBbSeBdD4/fxpjIAQvgGANNo4Ex0y1gAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "note": "rejected (3 uneven steps in 16 frames); walker_00..15 is procedural",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/raw_dancer_d",
+   "prompt": "A very tall gaunt woman with long straight hair down to the waist, in a floor-length narrow maxi coat with wide bell sleeves, standing upright with both arms stretched straight out sideways at shoulder height like a scarecrow, feet together. Full body, side view, standing on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 161,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "picked": "picked candidate .9 -> art/raw/wretched/first_dancer_d.png (palette-snapped) = first frame of dancer_d"
+  },
+  {
+   "id": "wretched/raw_dancer_e",
+   "prompt": "A short wiry young man with a big round afro haircut, sleeveless vest, very short jacket and tight drainpipe trousers with pointed shoes, both elbows raised out sideways at shoulder height with forearms hanging straight down like a puppet, knees slightly apart. Full body, side view, standing on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 162,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "note": "rejected (afro figure too close to dancer_b, off proportions)"
+  },
+  {
+   "id": "wretched/anim16_dancer_a_3",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Stiff robotic mannequin disco dance in place. He swaps his arms like a machine: the raised front arm snaps straight down to his side while the back arm snaps up and out, bent at a right angle with the fist high above the shoulder; he holds that mirrored pose, the head turning sharply the other way; then the arms swap back to the starting pose. Long coat barely moves. Feet stay planted on exactly the same spot. Side view, near-black silhouette.",
+   "first_frame": "art/raw/wretched/raw_dancer_a.1.png",
+   "no_background": true,
+   "seed": 341,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADBUlEQVR4nO1aP2sUQRR/81hWCGE9JARZSFgSC8FSSJtKsbGytcwHCGmutLIIFgELP4JYqF9Am6sEOwtJcRHyR46gEpIjHMcSMjLLnhybu70dZt7M21t/sLB3t/Nm35v3fvPuvRG3wgVoMhAaDvQ18e/Tt/Jha1muLLYkAMgoDLP7/LMzBOABR3sb8sn97ex+OQjhBAD6aZpdURiqr5URhIt3ET444NnSXfmpf5YpXAInBkBoONDXxKPVX1lsgU+g19kB4CIdeJ1feMoDqjD9XHOAACYIXE7WjuN/K7/b65kaSNowpnAZAvtba/Lxu7MbcT9hOxSaISRqEQILD5Ymkl6e/HgJD+HCA9TK/+pew9MvN91+SjKkEwJVn3dvgM5mIl9/H4LK+mahYIj6h8DR3obc+TaopLzmNilLwoeHB+xvrcnn7y+hOzivPEYjFCYZh48HdDYTbeVLkP1VLnwuQrDJAzp5zFtSfhxkNYLApvIq5gmUL4PxlilscYCq7pgqP6M+QGIABEsFDqV8UYF+mgp1PYruaMlTzG7K7l5IMBp7aaX4+G+3NTxNPVvheSsZIwIBip7w4c+pULU/HeQpsyi5gK0BIkP3dVkkQWg4EBjBFfFZN8C9cLaYjy8S4Ai0IWS315tJSm9e/aTMB3jvAgoH6TVwBNoUNmpv2cjfdfIGFgboFxKfHE4bnex2gfVk1Wi8i04xUgr/cXjMpv7vqi8gbJHnyeX5/CRC7TjO2uG6yP8Vytob4MBgC6TeDRAajgAYw0VGiNBwIPUEqkFiMl5xACURIhBj5+UxfB0OjWRQEiFCA47BeDNAO46l6eqPEiKqMEBgsvouawDODPB5cAXcgVSCVavMVpuMkkOQSrBqktoE1U6AJFIB4PCKZwnMmQG6FrvElAQpiA9Jyao1/4pKWi+wCEfnBHWPxlo/CeItD1hPVqcpT9Ls5OgBctrcmmPq6QFTwKZYisTym90X4L76Cv8rQkAHZ0TWFA+Q82AAaaiI6fhae0Dt+gLC01gtoKuJuOIv7/QNzvdfPbgAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "rejected",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_a_4",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Stiff robotic mannequin disco dance in place. On the beat his front arm snaps out straight, pointing diagonally up to the sky like a disco pose, while the other arm snaps to his hip; he holds; then the pointing arm chops down to horizontal, then both arms snap back to the starting pose. Head turns sharply. Feet stay planted on exactly the same spot. Side view, near-black silhouette.",
+   "first_frame": "art/raw/wretched/raw_dancer_a.1.png",
+   "no_background": true,
+   "seed": 342,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADBUlEQVR4nO1aP2sUQRR/81hWCGE9JARZSFgSC8FSSJtKsbGytcwHCGmutLIIFgELP4JYqF9Am6sEOwtJcRHyR46gEpIjHMcSMjLLnhybu70dZt7M21t/sLB3t/Nm35v3fvPuvRG3wgVoMhAaDvQ18e/Tt/Jha1muLLYkAMgoDLP7/LMzBOABR3sb8sn97ex+OQjhBAD6aZpdURiqr5URhIt3ET444NnSXfmpf5YpXAInBkBoONDXxKPVX1lsgU+g19kB4CIdeJ1feMoDqjD9XHOAACYIXE7WjuN/K7/b65kaSNowpnAZAvtba/Lxu7MbcT9hOxSaISRqEQILD5Ymkl6e/HgJD+HCA9TK/+pew9MvN91+SjKkEwJVn3dvgM5mIl9/H4LK+mahYIj6h8DR3obc+TaopLzmNilLwoeHB+xvrcnn7y+hOzivPEYjFCYZh48HdDYTbeVLkP1VLnwuQrDJAzp5zFtSfhxkNYLApvIq5gmUL4PxlilscYCq7pgqP6M+QGIABEsFDqV8UYF+mgp1PYruaMlTzG7K7l5IMBp7aaX4+G+3NTxNPVvheSsZIwIBip7w4c+pULU/HeQpsyi5gK0BIkP3dVkkQWg4EBjBFfFZN8C9cLaYjy8S4Ai0IWS315tJSm9e/aTMB3jvAgoH6TVwBNoUNmpv2cjfdfIGFgboFxKfHE4bnex2gfVk1Wi8i04xUgr/cXjMpv7vqi8gbJHnyeX5/CRC7TjO2uG6yP8Vytob4MBgC6TeDRAajgAYw0VGiNBwIPUEqkFiMl5xACURIhBj5+UxfB0OjWRQEiFCA47BeDNAO46l6eqPEiKqMEBgsvouawDODPB5cAXcgVSCVavMVpuMkkOQSrBqktoE1U6AJFIB4PCKZwnMmQG6FrvElAQpiA9Jyao1/4pKWi+wCEfnBHWPxlo/CeItD1hPVqcpT9Ls5OgBctrcmmPq6QFTwKZYisTym90X4L76Cv8rQkAHZ0TWFA+Q82AAaaiI6fhae0Dt+gLC01gtoKuJuOIv7/QNzvdfPbgAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> dancer_a_09..15 = images 9..15 (pointing arm chops down and returns); image 6 = key pose key_a_B.png",
+   "note": "",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_a_5",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Stiff robotic mannequin disco dance in place. He swaps his arms like a machine: the raised front arm snaps straight down to his side while the back arm snaps up and out, bent at a right angle with the fist high above the shoulder; he holds that mirrored pose, the head turning sharply the other way; then the arms swap back to the starting pose. Long coat barely moves. Feet stay planted on exactly the same spot. Side view, near-black silhouette.",
+   "first_frame": "art/raw/wretched/raw_dancer_a.1.png",
+   "no_background": true,
+   "seed": 343,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADBUlEQVR4nO1aP2sUQRR/81hWCGE9JARZSFgSC8FSSJtKsbGytcwHCGmutLIIFgELP4JYqF9Am6sEOwtJcRHyR46gEpIjHMcSMjLLnhybu70dZt7M21t/sLB3t/Nm35v3fvPuvRG3wgVoMhAaDvQ18e/Tt/Jha1muLLYkAMgoDLP7/LMzBOABR3sb8sn97ex+OQjhBAD6aZpdURiqr5URhIt3ET444NnSXfmpf5YpXAInBkBoONDXxKPVX1lsgU+g19kB4CIdeJ1feMoDqjD9XHOAACYIXE7WjuN/K7/b65kaSNowpnAZAvtba/Lxu7MbcT9hOxSaISRqEQILD5Ymkl6e/HgJD+HCA9TK/+pew9MvN91+SjKkEwJVn3dvgM5mIl9/H4LK+mahYIj6h8DR3obc+TaopLzmNilLwoeHB+xvrcnn7y+hOzivPEYjFCYZh48HdDYTbeVLkP1VLnwuQrDJAzp5zFtSfhxkNYLApvIq5gmUL4PxlilscYCq7pgqP6M+QGIABEsFDqV8UYF+mgp1PYruaMlTzG7K7l5IMBp7aaX4+G+3NTxNPVvheSsZIwIBip7w4c+pULU/HeQpsyi5gK0BIkP3dVkkQWg4EBjBFfFZN8C9cLaYjy8S4Ai0IWS315tJSm9e/aTMB3jvAgoH6TVwBNoUNmpv2cjfdfIGFgboFxKfHE4bnex2gfVk1Wi8i04xUgr/cXjMpv7vqi8gbJHnyeX5/CRC7TjO2uG6yP8Vytob4MBgC6TeDRAajgAYw0VGiNBwIPUEqkFiMl5xACURIhBj5+UxfB0OjWRQEiFCA47BeDNAO46l6eqPEiKqMEBgsvouawDODPB5cAXcgVSCVavMVpuMkkOQSrBqktoE1U6AJFIB4PCKZwnMmQG6FrvElAQpiA9Jyao1/4pKWi+wCEfnBHWPxlo/CeItD1hPVqcpT9Ls5OgBctrcmmPq6QFTwKZYisTym90X4L76Cv8rQkAHZ0TWFA+Q82AAaaiI6fhae0Dt+gLC01gtoKuJuOIv7/QNzvdfPbgAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "rejected",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_c_3",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Stiff robotic mannequin disco dance in place. He swaps his arms like a machine: the raised front arm snaps straight down to his side while the back arm snaps up and out, bent at a right angle with the fist high above the shoulder; he holds that mirrored pose, the head turning sharply the other way; then the arms swap back to the starting pose. Long coat barely moves. Feet stay planted on exactly the same spot. Side view, near-black silhouette.",
+   "first_frame": "art/raw/wretched/raw_dancer_c2.4.png",
+   "no_background": true,
+   "seed": 344,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADH0lEQVR4nOVbP4vUQBR/8wgRjmMJsizLwYHI+QkWtNTG0mpbSz+BzTX3DSzs7LXwA9hqYyUIV1xlsRaKh8gWsgZZjrDcyGSTvRjyZ2bz5l/yg8BuLvsyv9+8eXnvZY7dCg9gyEAYONDmzWfRhB8fRhwA+CgM08/Z934LcPHuERfkxedJEKbn4iSBH39X8CdZgxDD1FiYjRgwH0/5+/h3SroBzMRYEAYOtHXjfPaPDyOVn/Gawy8Bvm2ud5/FmpeBrrjALOUBMmSYwm/2jhcB2IEYsOqMqgjifRBkMheNwu0j1CsBvjy72znZEY9RCvLGBRDkl4vrtsDXOvsnId2wAzCAjw/vpDP+4M3l7pyYwXIilM0qj5OkUYSvyc1TxGkBTo+OUuJPPv1U+l35kZcJpSUzDEAj+bfxutHdq7yg7rp7BxFfbtqvdSIPOJUgn6MowD6Brat3BECI1yfT1HXPfsmRdwEB5awL4gK+kCcTQET5p+fbWr7JzVVcXCY2ZOgUHBE64vvL+/z5RbXLCxLiEMRlyFeQZhIHWBXg1YtLKEfnnHg+yMej2+AqkNJYmbiOzI0aSGGk5P5GWllUQBg4EAYONHETyuKFGggDB5q4iXgH0PtUOG4oSrL6Pq0TiglRXbans/wlF+DDelMkwtsGrpDi+rEEzlfL8qndC4tiY2M+nkrZMy1QoNN4ubXVVg/Y8A7UaHvvNZz3BsETD2AyF32+upIyRtXu9i4PiKvdn/degPimgtx9NylCAA7BtPsb8wCxHaauY1SMI/l3k16AYB+yTwveVwFahdC5NBAsoSbfZzXvC/PGKvdOgPl4+7JEAUZbamhiP9BivVKt9pr+xvsaA/q5T3BRmn1F/BcTdBRLCBpRtRVmn2aHzioRdRk2venZKQFmWeZXzv66tLryd4zOCzCLJrxq3Zvs81kthhbrVd2adY48uQeITK1mL0Bn8rrSYaQ0pou8L0uAu9r6NrFLjNfZd9w2oOsD1A3UZFc3eeaKABw8B4Kf4K4IwCx6Rud/mKLyAJsidL4PEg3Ci4ivOxFihLZM2E3haxAkwz/4O0yvIugsFwAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "note": "rejected (glitch pixels on the head)",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_c_4",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Stiff robotic mannequin disco dance in place. On the beat his front arm snaps out straight, pointing diagonally up to the sky like a disco pose, while the other arm snaps to his hip; he holds; then the pointing arm chops down to horizontal, then both arms snap back to the starting pose. Head turns sharply. Feet stay planted on exactly the same spot. Side view, near-black silhouette.",
+   "first_frame": "art/raw/wretched/raw_dancer_c2.4.png",
+   "no_background": true,
+   "seed": 345,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADH0lEQVR4nOVbP4vUQBR/8wgRjmMJsizLwYHI+QkWtNTG0mpbSz+BzTX3DSzs7LXwA9hqYyUIV1xlsRaKh8gWsgZZjrDcyGSTvRjyZ2bz5l/yg8BuLvsyv9+8eXnvZY7dCg9gyEAYONDmzWfRhB8fRhwA+CgM08/Z934LcPHuERfkxedJEKbn4iSBH39X8CdZgxDD1FiYjRgwH0/5+/h3SroBzMRYEAYOtHXjfPaPDyOVn/Gawy8Bvm2ud5/FmpeBrrjALOUBMmSYwm/2jhcB2IEYsOqMqgjifRBkMheNwu0j1CsBvjy72znZEY9RCvLGBRDkl4vrtsDXOvsnId2wAzCAjw/vpDP+4M3l7pyYwXIilM0qj5OkUYSvyc1TxGkBTo+OUuJPPv1U+l35kZcJpSUzDEAj+bfxutHdq7yg7rp7BxFfbtqvdSIPOJUgn6MowD6Brat3BECI1yfT1HXPfsmRdwEB5awL4gK+kCcTQET5p+fbWr7JzVVcXCY2ZOgUHBE64vvL+/z5RbXLCxLiEMRlyFeQZhIHWBXg1YtLKEfnnHg+yMej2+AqkNJYmbiOzI0aSGGk5P5GWllUQBg4EAYONHETyuKFGggDB5q4iXgH0PtUOG4oSrL6Pq0TiglRXbans/wlF+DDelMkwtsGrpDi+rEEzlfL8qndC4tiY2M+nkrZMy1QoNN4ubXVVg/Y8A7UaHvvNZz3BsETD2AyF32+upIyRtXu9i4PiKvdn/degPimgtx9NylCAA7BtPsb8wCxHaauY1SMI/l3k16AYB+yTwveVwFahdC5NBAsoSbfZzXvC/PGKvdOgPl4+7JEAUZbamhiP9BivVKt9pr+xvsaA/q5T3BRmn1F/BcTdBRLCBpRtRVmn2aHzioRdRk2venZKQFmWeZXzv66tLryd4zOCzCLJrxq3Zvs81kthhbrVd2adY48uQeITK1mL0Bn8rrSYaQ0pou8L0uAu9r6NrFLjNfZd9w2oOsD1A3UZFc3eeaKABw8B4Kf4K4IwCx6Rud/mKLyAJsidL4PEg3Ci4ivOxFihLZM2E3haxAkwz/4O0yvIugsFwAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "note": "rejected",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_c_5",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Stiff robotic mannequin disco dance in place. He swaps his arms like a machine: the raised front arm snaps straight down to his side while the back arm snaps up and out, bent at a right angle with the fist high above the shoulder; he holds that mirrored pose, the head turning sharply the other way; then the arms swap back to the starting pose. Long coat barely moves. Feet stay planted on exactly the same spot. Side view, near-black silhouette.",
+   "first_frame": "art/raw/wretched/raw_dancer_c2.4.png",
+   "no_background": true,
+   "seed": 346,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADH0lEQVR4nOVbP4vUQBR/8wgRjmMJsizLwYHI+QkWtNTG0mpbSz+BzTX3DSzs7LXwA9hqYyUIV1xlsRaKh8gWsgZZjrDcyGSTvRjyZ2bz5l/yg8BuLvsyv9+8eXnvZY7dCg9gyEAYONDmzWfRhB8fRhwA+CgM08/Z934LcPHuERfkxedJEKbn4iSBH39X8CdZgxDD1FiYjRgwH0/5+/h3SroBzMRYEAYOtHXjfPaPDyOVn/Gawy8Bvm2ud5/FmpeBrrjALOUBMmSYwm/2jhcB2IEYsOqMqgjifRBkMheNwu0j1CsBvjy72znZEY9RCvLGBRDkl4vrtsDXOvsnId2wAzCAjw/vpDP+4M3l7pyYwXIilM0qj5OkUYSvyc1TxGkBTo+OUuJPPv1U+l35kZcJpSUzDEAj+bfxutHdq7yg7rp7BxFfbtqvdSIPOJUgn6MowD6Brat3BECI1yfT1HXPfsmRdwEB5awL4gK+kCcTQET5p+fbWr7JzVVcXCY2ZOgUHBE64vvL+/z5RbXLCxLiEMRlyFeQZhIHWBXg1YtLKEfnnHg+yMej2+AqkNJYmbiOzI0aSGGk5P5GWllUQBg4EAYONHETyuKFGggDB5q4iXgH0PtUOG4oSrL6Pq0TiglRXbans/wlF+DDelMkwtsGrpDi+rEEzlfL8qndC4tiY2M+nkrZMy1QoNN4ubXVVg/Y8A7UaHvvNZz3BsETD2AyF32+upIyRtXu9i4PiKvdn/degPimgtx9NylCAA7BtPsb8wCxHaauY1SMI/l3k16AYB+yTwveVwFahdC5NBAsoSbfZzXvC/PGKvdOgPl4+7JEAUZbamhiP9BivVKt9pr+xvsaA/q5T3BRmn1F/BcTdBRLCBpRtRVmn2aHzioRdRk2venZKQFmWeZXzv66tLryd4zOCzCLJrxq3Zvs81kthhbrVd2adY48uQeITK1mL0Bn8rrSYaQ0pou8L0uAu9r6NrFLjNfZd9w2oOsD1A3UZFc3eeaKABw8B4Kf4K4IwCx6Rud/mKLyAJsidL4PEg3Ci4ivOxFihLZM2E3haxAkwz/4O0yvIugsFwAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "note": "rejected",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/raw_dancer_e2",
+   "prompt": "A young woman with a sharp geometric chin-length bob haircut with a straight fringe, wearing a short flared A-line mini dress and tall knee-high boots, both hands on her hips with the elbows pointing sharply out to the sides like a mannequin, legs straight and slightly apart. Full body, side view, standing on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 163,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "picked": "picked candidate .3 -> art/raw/wretched/first_dancer_e.png (palette-snapped, stray greys removed) = base pose of dancer_e"
+  },
+  {
+   "id": "wretched/anim8_dancer_a_6",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "He drops both arms straight down to his sides and stands rigid like a soldier, the head snaps to look back over his shoulder; then the front arm shoots up to point diagonally at the sky while the other hand snaps onto his hip. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/raw_dancer_a.1.png",
+   "no_background": true,
+   "seed": 361,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADNElEQVR4nO1av4saQRR+hmMMi6jIeQQhIMcmHCZ/QSobQwhcle64InWq4B9glyJtwH9BUlyRPqkTSXdFqgty5IJIDkSXZTiHI5NqZNVdnd2d93bO+IEg++vNfPPeN2/eDMAOO5DDG3+Szw7q0q3UZJ45slooS7dSk26lJqnbco/a4KjblC+O3gIAwMEeAwAATwi48icwFRzyzCElIUdpDADgpHYoP3tj8ISIfGYmOFm7yD3ANmRCgBr9h4VyFuYXkKkHTAXP0jwAZKABOiK31RpA2TkdkDWmU3fnI/9+OIx8Lg1BUd617pt7SY3FxeuX9+H5xzFMBYciY/Pr66ZDHawLKR0yyQhwnuzDVPxeuV5kbE6CToNNJ0okIdBvNeTxt1W3Dxv9MBKSdFo3lNAJUJnfJqQNBYW4GoI2C4y6TdlvNbQ6bwIzwXNJBBRVA9rn+IlO2mkVJQQGb57K0zMfLvhE+x3dEDCdR6B5QJzO6wArgUIh4PTMT/0NqozRuAj2Ww25PPo67h1MjoL/sWGUgH6rIU0IX4k5QFUeM0pA+5yvxP61P8m92n8Q+1tUS2VjBJzUDuUFnyy4e9LkhrJOYFwDlmO5WijL3nBg1RI4CGME9IaD3COnHHqvWijLqHtBUIqfglEP+PrnMtcqVkLvLYeHLTAeAr3hYIGEYKd1R5iSKJTFUJAE1WkbRx8AcTUYJEF13hNCm4gSc7CatgDU1aBSf+rtrjggqQrPBJ8nQ3GUniIbJC2LZzHNbQJZUTQurvwJiR2rNkeXBVJlkpg2SQjo1N3EtUHs2YCEgJ/iL4WZRLBWAwBokierNCALWE9AiTmoQohOwKjbTN14TCFEJ6D97hd8v7nBNpMYJCGQpsSlEiKsMEAloFN3pc2jD0DgAbqjn1W9AJWAL/zWyHemgqMJIRoBYTtENgKNgA8/7I59BTQCLm/tzf+DQNuwiDtt6Yggxo4x6o5NsBa4qRq0lQQoxD0eG/Y81nkB9Dyg8fgo8vRm8IfdjiigG05yfHWrPCAMNh2YRiXA5g0Rhf/+uLz1FSFsoBFAKWRpcGc8AEtPSAnIM0em6Uja98NwZzxghx1w8A8vZWNJrjE4lgAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "note": "rejected (a face appears when the head turns)",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_a_7",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Robot disco dance in place: his front arm shoots out straight, pointing diagonally up at the sky, other fist on his hip, and he holds the pose; then the pointing arm swings down to point diagonally at the floor and holds; then both arms snap back up into the starting pose. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/raw_dancer_a.1.png",
+   "no_background": true,
+   "seed": 362,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADBUlEQVR4nO1aP2sUQRR/81hWCGE9JARZSFgSC8FSSJtKsbGytcwHCGmutLIIFgELP4JYqF9Am6sEOwtJcRHyR46gEpIjHMcSMjLLnhybu70dZt7M21t/sLB3t/Nm35v3fvPuvRG3wgVoMhAaDvQ18e/Tt/Jha1muLLYkAMgoDLP7/LMzBOABR3sb8sn97ex+OQjhBAD6aZpdURiqr5URhIt3ET444NnSXfmpf5YpXAInBkBoONDXxKPVX1lsgU+g19kB4CIdeJ1feMoDqjD9XHOAACYIXE7WjuN/K7/b65kaSNowpnAZAvtba/Lxu7MbcT9hOxSaISRqEQILD5Ymkl6e/HgJD+HCA9TK/+pew9MvN91+SjKkEwJVn3dvgM5mIl9/H4LK+mahYIj6h8DR3obc+TaopLzmNilLwoeHB+xvrcnn7y+hOzivPEYjFCYZh48HdDYTbeVLkP1VLnwuQrDJAzp5zFtSfhxkNYLApvIq5gmUL4PxlilscYCq7pgqP6M+QGIABEsFDqV8UYF+mgp1PYruaMlTzG7K7l5IMBp7aaX4+G+3NTxNPVvheSsZIwIBip7w4c+pULU/HeQpsyi5gK0BIkP3dVkkQWg4EBjBFfFZN8C9cLaYjy8S4Ai0IWS315tJSm9e/aTMB3jvAgoH6TVwBNoUNmpv2cjfdfIGFgboFxKfHE4bnex2gfVk1Wi8i04xUgr/cXjMpv7vqi8gbJHnyeX5/CRC7TjO2uG6yP8Vytob4MBgC6TeDRAajgAYw0VGiNBwIPUEqkFiMl5xACURIhBj5+UxfB0OjWRQEiFCA47BeDNAO46l6eqPEiKqMEBgsvouawDODPB5cAXcgVSCVavMVpuMkkOQSrBqktoE1U6AJFIB4PCKZwnMmQG6FrvElAQpiA9Jyao1/4pKWi+wCEfnBHWPxlo/CeItD1hPVqcpT9Ls5OgBctrcmmPq6QFTwKZYisTym90X4L76Cv8rQkAHZ0TWFA+Q82AAaaiI6fhae0Dt+gLC01gtoKuJuOIv7/QNzvdfPbgAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "rejected (weaker than a_4)",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_c_6",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Robot disco dance in place: he swaps his arms like a machine. The raised front fist snaps down to his hip while the back arm snaps up, elbow out, fist raised beside his head; he holds that mirrored pose; then the arms swap back to the starting pose. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/raw_dancer_c2.4.png",
+   "no_background": true,
+   "seed": 363,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADH0lEQVR4nOVbP4vUQBR/8wgRjmMJsizLwYHI+QkWtNTG0mpbSz+BzTX3DSzs7LXwA9hqYyUIV1xlsRaKh8gWsgZZjrDcyGSTvRjyZ2bz5l/yg8BuLvsyv9+8eXnvZY7dCg9gyEAYONDmzWfRhB8fRhwA+CgM08/Z934LcPHuERfkxedJEKbn4iSBH39X8CdZgxDD1FiYjRgwH0/5+/h3SroBzMRYEAYOtHXjfPaPDyOVn/Gawy8Bvm2ud5/FmpeBrrjALOUBMmSYwm/2jhcB2IEYsOqMqgjifRBkMheNwu0j1CsBvjy72znZEY9RCvLGBRDkl4vrtsDXOvsnId2wAzCAjw/vpDP+4M3l7pyYwXIilM0qj5OkUYSvyc1TxGkBTo+OUuJPPv1U+l35kZcJpSUzDEAj+bfxutHdq7yg7rp7BxFfbtqvdSIPOJUgn6MowD6Brat3BECI1yfT1HXPfsmRdwEB5awL4gK+kCcTQET5p+fbWr7JzVVcXCY2ZOgUHBE64vvL+/z5RbXLCxLiEMRlyFeQZhIHWBXg1YtLKEfnnHg+yMej2+AqkNJYmbiOzI0aSGGk5P5GWllUQBg4EAYONHETyuKFGggDB5q4iXgH0PtUOG4oSrL6Pq0TiglRXbans/wlF+DDelMkwtsGrpDi+rEEzlfL8qndC4tiY2M+nkrZMy1QoNN4ubXVVg/Y8A7UaHvvNZz3BsETD2AyF32+upIyRtXu9i4PiKvdn/degPimgtx9NylCAA7BtPsb8wCxHaauY1SMI/l3k16AYB+yTwveVwFahdC5NBAsoSbfZzXvC/PGKvdOgPl4+7JEAUZbamhiP9BivVKt9pr+xvsaA/q5T3BRmn1F/BcTdBRLCBpRtRVmn2aHzioRdRk2venZKQFmWeZXzv66tLryd4zOCzCLJrxq3Zvs81kthhbrVd2adY48uQeITK1mL0Bn8rrSYaQ0pou8L0uAu9r6NrFLjNfZd9w2oOsD1A3UZFc3eeaKABw8B4Kf4K4IwCx6Rud/mKLyAJsidL4PEg3Ci4ivOxFihLZM2E3haxAkwz/4O0yvIugsFwAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "note": "rejected (kept as spare)",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_c_7",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Robot disco dance in place: he punches his front fist straight out forward at shoulder height and holds, then pulls the elbow sharply back while the other fist punches up above his head and holds, then snaps back to the starting pose. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/raw_dancer_c2.4.png",
+   "no_background": true,
+   "seed": 364,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADH0lEQVR4nOVbP4vUQBR/8wgRjmMJsizLwYHI+QkWtNTG0mpbSz+BzTX3DSzs7LXwA9hqYyUIV1xlsRaKh8gWsgZZjrDcyGSTvRjyZ2bz5l/yg8BuLvsyv9+8eXnvZY7dCg9gyEAYONDmzWfRhB8fRhwA+CgM08/Z934LcPHuERfkxedJEKbn4iSBH39X8CdZgxDD1FiYjRgwH0/5+/h3SroBzMRYEAYOtHXjfPaPDyOVn/Gawy8Bvm2ud5/FmpeBrrjALOUBMmSYwm/2jhcB2IEYsOqMqgjifRBkMheNwu0j1CsBvjy72znZEY9RCvLGBRDkl4vrtsDXOvsnId2wAzCAjw/vpDP+4M3l7pyYwXIilM0qj5OkUYSvyc1TxGkBTo+OUuJPPv1U+l35kZcJpSUzDEAj+bfxutHdq7yg7rp7BxFfbtqvdSIPOJUgn6MowD6Brat3BECI1yfT1HXPfsmRdwEB5awL4gK+kCcTQET5p+fbWr7JzVVcXCY2ZOgUHBE64vvL+/z5RbXLCxLiEMRlyFeQZhIHWBXg1YtLKEfnnHg+yMej2+AqkNJYmbiOzI0aSGGk5P5GWllUQBg4EAYONHETyuKFGggDB5q4iXgH0PtUOG4oSrL6Pq0TiglRXbans/wlF+DDelMkwtsGrpDi+rEEzlfL8qndC4tiY2M+nkrZMy1QoNN4ubXVVg/Y8A7UaHvvNZz3BsETD2AyF32+upIyRtXu9i4PiKvdn/degPimgtx9NylCAA7BtPsb8wCxHaauY1SMI/l3k16AYB+yTwveVwFahdC5NBAsoSbfZzXvC/PGKvdOgPl4+7JEAUZbamhiP9BivVKt9pr+xvsaA/q5T3BRmn1F/BcTdBRLCBpRtRVmn2aHzioRdRk2venZKQFmWeZXzv66tLryd4zOCzCLJrxq3Zvs81kthhbrVd2adY48uQeITK1mL0Bn8rrSYaQ0pou8L0uAu9r6NrFLjNfZd9w2oOsD1A3UZFc3eeaKABw8B4Kf4K4IwCx6Rud/mKLyAJsidL4PEg3Ci4ivOxFihLZM2E3haxAkwz/4O0yvIugsFwAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> dancer_c_09..15 = images 9..15 (punch held, pulled back to start pose); image 6 = key pose key_c_P.png",
+   "note": "",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_d_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Slow hypnotic robotic dance in place: her outstretched arms tilt like a seesaw. One arm rises diagonally up while the other lowers diagonally down, she holds the diagonal; then the arms tilt slowly the other way through horizontal to the opposite diagonal, hold; then back to both arms horizontal. The long bell sleeves hang down and sway. Head, long coat and feet stay still. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/first_dancer_d.png",
+   "no_background": true,
+   "seed": 371,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADdElEQVR4nO2av2/TQBTHXyJ0QVblVqhlKAxRZBYrOwsDS9j4B1DETkZmyB+BRNkZqgwMiIGFha2hUgekshCUCaEqrSpjRVF6qjgGdMVxbN/Zd+85SfOdWsfnu/e59979BFjreqtSZuXDTlMAANx/+3Pm+ek4IGvXDaqK4hp2mqL9bgyjS371LOT//t7Z2BJUEKoUlSTp8PMERpccfvPJ3G8SBIVK8YB+yxePD37NPKM0OqrSPCCqsowHWBAAZYocwMnrh+LVtyl1takqxQMOp9kALviEbBgkBTDsNMWDl98TM39ZIgUwGvyhrE5LZACGnaZ4/nUy1/tJI0CNOYKqXSQA+i1fPOqdw2ASaJepMUd4t3bRQaAmm27dEwAA++F8z0cV9QKXsUSvwEqMaDPBbt0Tb87OtN5NMzqqaFjYhGEVQM9viPqdmwAA0D4KCn9HBcQmDCMA/ZY/E6PtowDgZJq5wHEZM6lyTmkJUxdMLgBPdhvCY//zplzQbDIHAMDKyi7k3AokCUYFQtt9aswRLmOwyZxcExm5rk9aAcYV9ZKQ85nG2xgak2AoPWBnY0vIxun2ZrzxAAC371UBDtQ9LH+Ll5f/m4CoMUfEv5s5D6gxR8SNVkFIMt6mdL8dfS+rTCqAKGmTnsdQEQhp5VIBuIyBy9hVIVWlKuMbe8eVL0/vgssYPNveVrdeobwQ0t4vNBVOCgvKJayUjTpTAZyOg4o0VFWRbkMae8cV1W5v3mHzgk8qJiAyPUAVQyHnuffwe35D7IfJw2h0dJCjj650k15chVeDZbl9loq0pzAAE+NVEymTXeK87cq9FjAxvN/yhckiCUOkW2IfB8knQWWKFMAPfo33BIso70hQRKSboqrzgLzrDhsiA/Difb7YpzovJAPgsWruBOgyhh4GZAAWMQECEAHo+Q1l/JclEgAfgmKzv5VKgibCzANLAQBT6AC6dU98Cs+xqymstQdQVCIPTooIOxGiAujWPaE6GdYV1lH50oQA1jIaFYCt3scUGoBu3RO6xq/sRUmT5EelpckBWEIDYDP+MUMEDcCiJz8p1IMNealCpfjpUvwOQNKFCVsiOdlRXWqIG5b0PtYpFDkAXUOwrsXFtR4Fym5A2SIFsGinyQAEAKKxXPSGF+bt8aUJASwI5ABM7/nZBrHQHrCIOWOtVdNfPWXqXqbgsw0AAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "rejected (one arm only)",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_d_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Slow hypnotic robotic dance in place: she slowly lowers both outstretched arms down to her sides, pauses, then sweeps both arms up above her head into a wide V, pauses, then lowers them back to horizontal. The long bell sleeves hang down and sway. Long coat and feet stay still. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/first_dancer_d.png",
+   "no_background": true,
+   "seed": 372,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADdElEQVR4nO2av2/TQBTHXyJ0QVblVqhlKAxRZBYrOwsDS9j4B1DETkZmyB+BRNkZqgwMiIGFha2hUgekshCUCaEqrSpjRVF6qjgGdMVxbN/Zd+85SfOdWsfnu/e59979BFjreqtSZuXDTlMAANx/+3Pm+ek4IGvXDaqK4hp2mqL9bgyjS371LOT//t7Z2BJUEKoUlSTp8PMERpccfvPJ3G8SBIVK8YB+yxePD37NPKM0OqrSPCCqsowHWBAAZYocwMnrh+LVtyl1takqxQMOp9kALviEbBgkBTDsNMWDl98TM39ZIgUwGvyhrE5LZACGnaZ4/nUy1/tJI0CNOYKqXSQA+i1fPOqdw2ASaJepMUd4t3bRQaAmm27dEwAA++F8z0cV9QKXsUSvwEqMaDPBbt0Tb87OtN5NMzqqaFjYhGEVQM9viPqdmwAA0D4KCn9HBcQmDCMA/ZY/E6PtowDgZJq5wHEZM6lyTmkJUxdMLgBPdhvCY//zplzQbDIHAMDKyi7k3AokCUYFQtt9aswRLmOwyZxcExm5rk9aAcYV9ZKQ85nG2xgak2AoPWBnY0vIxun2ZrzxAAC371UBDtQ9LH+Ll5f/m4CoMUfEv5s5D6gxR8SNVkFIMt6mdL8dfS+rTCqAKGmTnsdQEQhp5VIBuIyBy9hVIVWlKuMbe8eVL0/vgssYPNveVrdeobwQ0t4vNBVOCgvKJayUjTpTAZyOg4o0VFWRbkMae8cV1W5v3mHzgk8qJiAyPUAVQyHnuffwe35D7IfJw2h0dJCjj650k15chVeDZbl9loq0pzAAE+NVEymTXeK87cq9FjAxvN/yhckiCUOkW2IfB8knQWWKFMAPfo33BIso70hQRKSboqrzgLzrDhsiA/Difb7YpzovJAPgsWruBOgyhh4GZAAWMQECEAHo+Q1l/JclEgAfgmKzv5VKgibCzANLAQBT6AC6dU98Cs+xqymstQdQVCIPTooIOxGiAujWPaE6GdYV1lH50oQA1jIaFYCt3scUGoBu3RO6xq/sRUmT5EelpckBWEIDYDP+MUMEDcCiJz8p1IMNealCpfjpUvwOQNKFCVsiOdlRXWqIG5b0PtYpFDkAXUOwrsXFtR4Fym5A2SIFsGinyQAEAKKxXPSGF+bt8aUJASwI5ABM7/nZBrHQHrCIOWOtVdNfPWXqXqbgsw0AAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "image 10 = key pose key_d_V.png (arms raised in a V); rest unused",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_d_3",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Slow robotic semaphore dance in place: her right arm sweeps slowly up to point straight at the sky while the left arm stays horizontal, holds; the right arm sweeps back down to horizontal as the left arm sweeps up to the sky, holds; then back to both arms horizontal. Bell sleeves hang and sway. Long coat and feet stay still. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/first_dancer_d.png",
+   "no_background": true,
+   "seed": 373,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADdElEQVR4nO2av2/TQBTHXyJ0QVblVqhlKAxRZBYrOwsDS9j4B1DETkZmyB+BRNkZqgwMiIGFha2hUgekshCUCaEqrSpjRVF6qjgGdMVxbN/Zd+85SfOdWsfnu/e59979BFjreqtSZuXDTlMAANx/+3Pm+ek4IGvXDaqK4hp2mqL9bgyjS371LOT//t7Z2BJUEKoUlSTp8PMERpccfvPJ3G8SBIVK8YB+yxePD37NPKM0OqrSPCCqsowHWBAAZYocwMnrh+LVtyl1takqxQMOp9kALviEbBgkBTDsNMWDl98TM39ZIgUwGvyhrE5LZACGnaZ4/nUy1/tJI0CNOYKqXSQA+i1fPOqdw2ASaJepMUd4t3bRQaAmm27dEwAA++F8z0cV9QKXsUSvwEqMaDPBbt0Tb87OtN5NMzqqaFjYhGEVQM9viPqdmwAA0D4KCn9HBcQmDCMA/ZY/E6PtowDgZJq5wHEZM6lyTmkJUxdMLgBPdhvCY//zplzQbDIHAMDKyi7k3AokCUYFQtt9aswRLmOwyZxcExm5rk9aAcYV9ZKQ85nG2xgak2AoPWBnY0vIxun2ZrzxAAC371UBDtQ9LH+Ll5f/m4CoMUfEv5s5D6gxR8SNVkFIMt6mdL8dfS+rTCqAKGmTnsdQEQhp5VIBuIyBy9hVIVWlKuMbe8eVL0/vgssYPNveVrdeobwQ0t4vNBVOCgvKJayUjTpTAZyOg4o0VFWRbkMae8cV1W5v3mHzgk8qJiAyPUAVQyHnuffwe35D7IfJw2h0dJCjj650k15chVeDZbl9loq0pzAAE+NVEymTXeK87cq9FjAxvN/yhckiCUOkW2IfB8knQWWKFMAPfo33BIso70hQRKSboqrzgLzrDhsiA/Difb7YpzovJAPgsWruBOgyhh4GZAAWMQECEAHo+Q1l/JclEgAfgmKzv5VKgibCzANLAQBT6AC6dU98Cs+xqymstQdQVCIPTooIOxGiAujWPaE6GdYV1lH50oQA1jIaFYCt3scUGoBu3RO6xq/sRUmT5EelpckBWEIDYDP+MUMEDcCiJz8p1IMNealCpfjpUvwOQNKFCVsiOdlRXWqIG5b0PtYpFDkAXUOwrsXFtR4Fym5A2SIFsGinyQAEAKKxXPSGF+bt8aUJASwI5ABM7/nZBrHQHrCIOWOtVdNfPWXqXqbgsw0AAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "rejected",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_d_4",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Slow hypnotic robotic dance in place: her outstretched arms tilt like a seesaw. One arm rises diagonally up while the other lowers diagonally down, she holds the diagonal; then the arms tilt slowly the other way through horizontal to the opposite diagonal, hold; then back to both arms horizontal. The long bell sleeves hang down and sway. Head, long coat and feet stay still. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/first_dancer_d.png",
+   "no_background": true,
+   "seed": 374,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADdElEQVR4nO2av2/TQBTHXyJ0QVblVqhlKAxRZBYrOwsDS9j4B1DETkZmyB+BRNkZqgwMiIGFha2hUgekshCUCaEqrSpjRVF6qjgGdMVxbN/Zd+85SfOdWsfnu/e59979BFjreqtSZuXDTlMAANx/+3Pm+ek4IGvXDaqK4hp2mqL9bgyjS371LOT//t7Z2BJUEKoUlSTp8PMERpccfvPJ3G8SBIVK8YB+yxePD37NPKM0OqrSPCCqsowHWBAAZYocwMnrh+LVtyl1takqxQMOp9kALviEbBgkBTDsNMWDl98TM39ZIgUwGvyhrE5LZACGnaZ4/nUy1/tJI0CNOYKqXSQA+i1fPOqdw2ASaJepMUd4t3bRQaAmm27dEwAA++F8z0cV9QKXsUSvwEqMaDPBbt0Tb87OtN5NMzqqaFjYhGEVQM9viPqdmwAA0D4KCn9HBcQmDCMA/ZY/E6PtowDgZJq5wHEZM6lyTmkJUxdMLgBPdhvCY//zplzQbDIHAMDKyi7k3AokCUYFQtt9aswRLmOwyZxcExm5rk9aAcYV9ZKQ85nG2xgak2AoPWBnY0vIxun2ZrzxAAC371UBDtQ9LH+Ll5f/m4CoMUfEv5s5D6gxR8SNVkFIMt6mdL8dfS+rTCqAKGmTnsdQEQhp5VIBuIyBy9hVIVWlKuMbe8eVL0/vgssYPNveVrdeobwQ0t4vNBVOCgvKJayUjTpTAZyOg4o0VFWRbkMae8cV1W5v3mHzgk8qJiAyPUAVQyHnuffwe35D7IfJw2h0dJCjj650k15chVeDZbl9loq0pzAAE+NVEymTXeK87cq9FjAxvN/yhckiCUOkW2IfB8knQWWKFMAPfo33BIso70hQRKSboqrzgLzrDhsiA/Difb7YpzovJAPgsWruBOgyhh4GZAAWMQECEAHo+Q1l/JclEgAfgmKzv5VKgibCzANLAQBT6AC6dU98Cs+xqymstQdQVCIPTooIOxGiAujWPaE6GdYV1lH50oQA1jIaFYCt3scUGoBu3RO6xq/sRUmT5EelpckBWEIDYDP+MUMEDcCiJz8p1IMNealCpfjpUvwOQNKFCVsiOdlRXWqIG5b0PtYpFDkAXUOwrsXFtR4Fym5A2SIFsGinyQAEAKKxXPSGF+bt8aUJASwI5ABM7/nZBrHQHrCIOWOtVdNfPWXqXqbgsw0AAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "rejected",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_e_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Sharp robotic disco pops in place: with her hands on her hips she pops one shoulder up, then the other, on the beat; her elbows jerk forward and back; her head snaps to the left, then to the right; her hips shift sharply side to side. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/first_dancer_e.png",
+   "no_background": true,
+   "seed": 381,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADIElEQVR4nO1aTWrbQBR+KmJihLCFibVQMQjhlQ/QhVdZ9BS+Qbc9QBc9QiFXKNn0BLlBIIuuY4rBYIwTjGKMSITxdBHkyIp+o3lvxo4+8MZ/8+ab9/tpABo0kIbF5QUfdB1+xgx+xgzeMy0+6Dpctl0kWFxe8J5p7TcfJ6FnWqdNQtbmky8KWzSKReIYOx6/Xq9gHYaF330OA3T7PmEvkIaszfdNC/qmRWoLKQHR6achvvG+aZGcPoAkD1AJpARknX4aqCoBKQH3G1/rMAPajJX6LoFJ9CEwWc21tM3NNj4AANh6MTkiIS0H9E0L2owdJL/Jaq4ttyFMVnOy8ky20Mh2uau/8v3nYQEAL0Q8hgGsw5As88dBsuDV0OO/HnZwF/iFDRA1CeiLjR2PT7c7uPWXpX9DSQJqDnjP5qmBxvTY8fjN09M+u1fFUXeCdTcPAEA1DQonIHL7xzA4eP85DLQyDRA1hBLwwx1wAIBbf3mQ7SN3vt/4GvW0VwRd5J/9Xgdv3kuL5TZjypRD1CqQtonZxocOM3J/RxkqQgn40mqBrb+2t2mJTEa3lwexITD/pw26Drd1BrCPdYtT9vZVITwEooEmjuRsX6c8igZKDkieeIcZlQSOMoKpKKC6Zs+0eF7CK/KEo1eF81SdZKMkC2TJKf7IK5r/i0DhAaTZuWdavGp8Y5PQyOJUC41st/LpU0B5D8B+PkCWA+rM95h5gMQDRrbL6ww4mOIICQFl1GBZQCdA1eQXAZWAke3yu8AX8l9YYYBKgMquH4GkCtQ9PcwqQFYGs+4GxatD9FlSOMUUVIQqQkXoMONAD5xt/IOJsWh8xoDUTjDp2t/Ozz/O/QBV9AClZoGf04n21dBJvYCEgLHjvakCWWrR0NjhGxQDSRKcbl8uRwBA4UMRAIBIVVZJPX43roZepcvQaXeIMe1DDwH3cyu11mfhQ5VBFSCFgDy5PK3rw1SF0An4/recBJ4HzIGqCQHZBsgGOQFlRtuTuScIAErfEQRoQgCXAJFd3NFpgiPbFW4wBgloyabuBam8zYpMksrnANVulTU4NfwHUsB7aMTuIPoAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "rejected (too subtle)",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_e_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Sharp robotic disco dance in place like a mechanical doll: one hand snaps from her hip up beside her head, elbow out at a right angle, holds; snaps back to the hip as the other hand snaps up beside her head, holds; then back to both hands on hips. Hips shift sharply from side to side with each snap. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/first_dancer_e.png",
+   "no_background": true,
+   "seed": 382,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADIElEQVR4nO1aTWrbQBR+KmJihLCFibVQMQjhlQ/QhVdZ9BS+Qbc9QBc9QiFXKNn0BLlBIIuuY4rBYIwTjGKMSITxdBHkyIp+o3lvxo4+8MZ/8+ab9/tpABo0kIbF5QUfdB1+xgx+xgzeMy0+6Dpctl0kWFxe8J5p7TcfJ6FnWqdNQtbmky8KWzSKReIYOx6/Xq9gHYaF330OA3T7PmEvkIaszfdNC/qmRWoLKQHR6achvvG+aZGcPoAkD1AJpARknX4aqCoBKQH3G1/rMAPajJX6LoFJ9CEwWc21tM3NNj4AANh6MTkiIS0H9E0L2owdJL/Jaq4ttyFMVnOy8ky20Mh2uau/8v3nYQEAL0Q8hgGsw5As88dBsuDV0OO/HnZwF/iFDRA1CeiLjR2PT7c7uPWXpX9DSQJqDnjP5qmBxvTY8fjN09M+u1fFUXeCdTcPAEA1DQonIHL7xzA4eP85DLQyDRA1hBLwwx1wAIBbf3mQ7SN3vt/4GvW0VwRd5J/9Xgdv3kuL5TZjypRD1CqQtonZxocOM3J/RxkqQgn40mqBrb+2t2mJTEa3lwexITD/pw26Drd1BrCPdYtT9vZVITwEooEmjuRsX6c8igZKDkieeIcZlQSOMoKpKKC6Zs+0eF7CK/KEo1eF81SdZKMkC2TJKf7IK5r/i0DhAaTZuWdavGp8Y5PQyOJUC41st/LpU0B5D8B+PkCWA+rM95h5gMQDRrbL6ww4mOIICQFl1GBZQCdA1eQXAZWAke3yu8AX8l9YYYBKgMquH4GkCtQ9PcwqQFYGs+4GxatD9FlSOMUUVIQqQkXoMONAD5xt/IOJsWh8xoDUTjDp2t/Ozz/O/QBV9AClZoGf04n21dBJvYCEgLHjvakCWWrR0NjhGxQDSRKcbl8uRwBA4UMRAIBIVVZJPX43roZepcvQaXeIMe1DDwH3cyu11mfhQ5VBFSCFgDy5PK3rw1SF0An4/recBJ4HzIGqCQHZBsgGOQFlRtuTuScIAErfEQRoQgCXAJFd3NFpgiPbFW4wBgloyabuBam8zYpMksrnANVulTU4NfwHUsB7aMTuIPoAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "rejected",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_e_3",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Sharp robotic disco dance in place: both arms snap from her hips out to the sides and up, bent at right angles like a cactus, hold; the forearms flip down to hang from the elbows, hold; then the hands snap back onto her hips. Head snaps side to side. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/first_dancer_e.png",
+   "no_background": true,
+   "seed": 383,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADIElEQVR4nO1aTWrbQBR+KmJihLCFibVQMQjhlQ/QhVdZ9BS+Qbc9QBc9QiFXKNn0BLlBIIuuY4rBYIwTjGKMSITxdBHkyIp+o3lvxo4+8MZ/8+ab9/tpABo0kIbF5QUfdB1+xgx+xgzeMy0+6Dpctl0kWFxe8J5p7TcfJ6FnWqdNQtbmky8KWzSKReIYOx6/Xq9gHYaF330OA3T7PmEvkIaszfdNC/qmRWoLKQHR6achvvG+aZGcPoAkD1AJpARknX4aqCoBKQH3G1/rMAPajJX6LoFJ9CEwWc21tM3NNj4AANh6MTkiIS0H9E0L2owdJL/Jaq4ttyFMVnOy8ky20Mh2uau/8v3nYQEAL0Q8hgGsw5As88dBsuDV0OO/HnZwF/iFDRA1CeiLjR2PT7c7uPWXpX9DSQJqDnjP5qmBxvTY8fjN09M+u1fFUXeCdTcPAEA1DQonIHL7xzA4eP85DLQyDRA1hBLwwx1wAIBbf3mQ7SN3vt/4GvW0VwRd5J/9Xgdv3kuL5TZjypRD1CqQtonZxocOM3J/RxkqQgn40mqBrb+2t2mJTEa3lwexITD/pw26Drd1BrCPdYtT9vZVITwEooEmjuRsX6c8igZKDkieeIcZlQSOMoKpKKC6Zs+0eF7CK/KEo1eF81SdZKMkC2TJKf7IK5r/i0DhAaTZuWdavGp8Y5PQyOJUC41st/LpU0B5D8B+PkCWA+rM95h5gMQDRrbL6ww4mOIICQFl1GBZQCdA1eQXAZWAke3yu8AX8l9YYYBKgMquH4GkCtQ9PcwqQFYGs+4GxatD9FlSOMUUVIQqQkXoMONAD5xt/IOJsWh8xoDUTjDp2t/Ozz/O/QBV9AClZoGf04n21dBJvYCEgLHjvakCWWrR0NjhGxQDSRKcbl8uRwBA4UMRAIBIVVZJPX43roZepcvQaXeIMe1DDwH3cyu11mfhQ5VBFSCFgDy5PK3rw1SF0An4/recBJ4HzIGqCQHZBsgGOQFlRtuTuScIAErfEQRoQgCXAJFd3NFpgiPbFW4wBgloyabuBam8zYpMksrnANVulTU4NfwHUsB7aMTuIPoAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "image 7 = key pose key_e_P.png (arms out, puppet)",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim16_dancer_e_4",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Sharp robotic disco dance in place like a mechanical doll: one hand snaps from her hip up beside her head, elbow out at a right angle, holds; snaps back to the hip as the other hand snaps up beside her head, holds; then back to both hands on hips. Hips shift sharply from side to side with each snap. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/first_dancer_e.png",
+   "no_background": true,
+   "seed": 384,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADIElEQVR4nO1aTWrbQBR+KmJihLCFibVQMQjhlQ/QhVdZ9BS+Qbc9QBc9QiFXKNn0BLlBIIuuY4rBYIwTjGKMSITxdBHkyIp+o3lvxo4+8MZ/8+ab9/tpABo0kIbF5QUfdB1+xgx+xgzeMy0+6Dpctl0kWFxe8J5p7TcfJ6FnWqdNQtbmky8KWzSKReIYOx6/Xq9gHYaF330OA3T7PmEvkIaszfdNC/qmRWoLKQHR6achvvG+aZGcPoAkD1AJpARknX4aqCoBKQH3G1/rMAPajJX6LoFJ9CEwWc21tM3NNj4AANh6MTkiIS0H9E0L2owdJL/Jaq4ttyFMVnOy8ky20Mh2uau/8v3nYQEAL0Q8hgGsw5As88dBsuDV0OO/HnZwF/iFDRA1CeiLjR2PT7c7uPWXpX9DSQJqDnjP5qmBxvTY8fjN09M+u1fFUXeCdTcPAEA1DQonIHL7xzA4eP85DLQyDRA1hBLwwx1wAIBbf3mQ7SN3vt/4GvW0VwRd5J/9Xgdv3kuL5TZjypRD1CqQtonZxocOM3J/RxkqQgn40mqBrb+2t2mJTEa3lwexITD/pw26Drd1BrCPdYtT9vZVITwEooEmjuRsX6c8igZKDkieeIcZlQSOMoKpKKC6Zs+0eF7CK/KEo1eF81SdZKMkC2TJKf7IK5r/i0DhAaTZuWdavGp8Y5PQyOJUC41st/LpU0B5D8B+PkCWA+rM95h5gMQDRrbL6ww4mOIICQFl1GBZQCdA1eQXAZWAke3yu8AX8l9YYYBKgMquH4GkCtQ9PcwqQFYGs+4GxatD9FlSOMUUVIQqQkXoMONAD5xt/IOJsWh8xoDUTjDp2t/Ozz/O/QBV9AClZoGf04n21dBJvYCEgLHjvakCWWrR0NjhGxQDSRKcbl8uRwBA4UMRAIBIVVZJPX43roZepcvQaXeIMe1DDwH3cyu11mfhQ5VBFSCFgDy5PK3rw1SF0An4/recBJ4HzIGqCQHZBsgGOQFlRtuTuScIAErfEQRoQgCXAJFd3NFpgiPbFW4wBgloyabuBam8zYpMksrnANVulTU4NfwHUsB7aMTuIPoAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "image 6 = key pose key_e_R.png (hand snapped up beside head)",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim8_dancer_a_8",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Both arms snap straight down to his sides and he freezes rigid for a moment; then the front arm shoots up to point diagonally at the sky while the back hand snaps onto his hip. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Faceless near-black silhouette, same character, the head does not turn.",
+   "first_frame": "art/raw/wretched/raw_dancer_a.1.png",
+   "no_background": true,
+   "seed": 391,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADNElEQVR4nO1av4saQRR+hmMMi6jIeQQhIMcmHCZ/QSobQwhcle64InWq4B9glyJtwH9BUlyRPqkTSXdFqgty5IJIDkSXZTiHI5NqZNVdnd2d93bO+IEg++vNfPPeN2/eDMAOO5DDG3+Szw7q0q3UZJ45slooS7dSk26lJqnbco/a4KjblC+O3gIAwMEeAwAATwi48icwFRzyzCElIUdpDADgpHYoP3tj8ISIfGYmOFm7yD3ANmRCgBr9h4VyFuYXkKkHTAXP0jwAZKABOiK31RpA2TkdkDWmU3fnI/9+OIx8Lg1BUd617pt7SY3FxeuX9+H5xzFMBYciY/Pr66ZDHawLKR0yyQhwnuzDVPxeuV5kbE6CToNNJ0okIdBvNeTxt1W3Dxv9MBKSdFo3lNAJUJnfJqQNBYW4GoI2C4y6TdlvNbQ6bwIzwXNJBBRVA9rn+IlO2mkVJQQGb57K0zMfLvhE+x3dEDCdR6B5QJzO6wArgUIh4PTMT/0NqozRuAj2Ww25PPo67h1MjoL/sWGUgH6rIU0IX4k5QFUeM0pA+5yvxP61P8m92n8Q+1tUS2VjBJzUDuUFnyy4e9LkhrJOYFwDlmO5WijL3nBg1RI4CGME9IaD3COnHHqvWijLqHtBUIqfglEP+PrnMtcqVkLvLYeHLTAeAr3hYIGEYKd1R5iSKJTFUJAE1WkbRx8AcTUYJEF13hNCm4gSc7CatgDU1aBSf+rtrjggqQrPBJ8nQ3GUniIbJC2LZzHNbQJZUTQurvwJiR2rNkeXBVJlkpg2SQjo1N3EtUHs2YCEgJ/iL4WZRLBWAwBokierNCALWE9AiTmoQohOwKjbTN14TCFEJ6D97hd8v7nBNpMYJCGQpsSlEiKsMEAloFN3pc2jD0DgAbqjn1W9AJWAL/zWyHemgqMJIRoBYTtENgKNgA8/7I59BTQCLm/tzf+DQNuwiDtt6Yggxo4x6o5NsBa4qRq0lQQoxD0eG/Y81nkB9Dyg8fgo8vRm8IfdjiigG05yfHWrPCAMNh2YRiXA5g0Rhf/+uLz1FSFsoBFAKWRpcGc8AEtPSAnIM0em6Uja98NwZzxghx1w8A8vZWNJrjE4lgAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> dancer_a_00..04 = images 0..4, dancer_a_06,07,08 = images 5,6,8",
+   "note": "",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim8_dancer_d_5",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Slow hypnotic robotic dance: she slowly lowers both outstretched arms down to her sides, then sweeps both arms up above her head into a wide V. The long bell sleeves hang down and sway. Long coat and feet stay perfectly still. Faceless near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/first_dancer_d.png",
+   "no_background": true,
+   "seed": 392,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADNUlEQVR4nO2bsW7bMBCGz0FBF4JhG0HioS0KwXAXw3uBTF3Sx+heP0Pgh0jRdO8QeCy69gXSzsmUwFNRBG1gOEIh2BzKDgVdRrEkHsU72Y7+zYZE3n28O1IUBVCpfE2GA7XfaKv9Rltx9/2Iu0OtyXCgAABefvy+/C+SEuoiUAsZ17jssO7It2GjsKdOoxhuZQwA/5w3VaQvjK07to0uZFyri+BOiCZ/2+rssK8+3NwsnfcpbZOtbbkpkNaQq/OT4UCZYQ9wf/RtpW3Qo+1iUyaAVQ2a//lICVfndf91EahVdnpJgbxGDjqhGve7KOo/L/9gLneWbTTk1oCFjGtpIC7jGRxdz62Nun7/Sh1f5F9vM3ppI6/vJymC5u+mEAAAcCtj2G+0rSPh29weGFYYx7XQOWxS1xAAAFoigKvpj9T2JsOBej2e3qv8q2pAlhN5oY0FYB0BSZnOA/yPBEwbaQXwoBN6nXmyhKKVNCAJQevd810Inz6Gzou7fH1Nf3nCRIETgDTHk2qJwGqxY4JoClEYDAaAdQq4hJ/tSs8WKIXQNQBrrMtoFgWCGSzrp8GkURjH9LW+RtrnQ5k1gF+/Z86d6vV/JCUKAsdjsfM06FsaDNXMkKa1AaClQXBtiqwdAG5VADg66Z6c176+ebZc5Lzd2+Po1koPPgLYdoW7J+dmUWPf/k5TKRFwGqUvkbd+GszaODEXSVwvSR58DSgFQN5TImcasAI4O+wrzCYqh1gBHF/MSd4GFVFVA8o2IEscMwEbgMlwoPLeCSSLH0cxZANw9AmX+1wzARuAnthBF8CmEORpwAbgSvK8FMWKBcC4383N/7LEAuDzzG31t1VFsIgo68BGAKAUOYBR2FNfoil1N86qIoCjk5YInO+lLoSkAJKHIYuot/uEpBBuTApQPUaTAvA1+pQiAzAKe8rWee6dYFOkEVCk+HFpY2oAlcgA+Mx/yhQhA7DuxU+L9BBCXQTK5khM8vjNqvOIkZQkhyZYTmFgj7cWOf6OFTsAW0d8f5eQpmoWKNuAssUKgPNzOFuRAzBz2fW4O8Uxea2NSQEqCOwAijiS9Z2Qq9Y6AtaxZlTaNv0F96yALMUJ6P8AAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> dancer_d_00..07 = images 0..7 (T pose rising to V)",
+   "note": "",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim8_dancer_d_6",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Slow hypnotic robotic dance: from the raised V she sweeps both arms slowly down in a wide arc until they hang at her sides, then lifts them back out to horizontal. The long bell sleeves hang down and sway. Long coat and feet stay perfectly still. Faceless near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/key_d_V.png",
+   "no_background": true,
+   "seed": 401,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADdElEQVR4nO2av2/TQBTHXyJ0QVblVqhlKAxRZBYrOwsDS9j4B1DETkZmyB+BRNkZqgwMiIGFha2hUgekshCUCaEqrSpjRVF6qjgGdMVxbN/Zd+85SfOdWsfnu/e59979BFjreqtSZuXDTlMAANx/+3Pm+ek4IGvXDaqK4hp2mqL9bgyjS371LOT//t7Z2BJUEKoUlSTp8PMERpccfvPJ3G8SBIVK8YB+yxePD37NPKM0OqrSPCCqsowHWBAAZYocwMnrh+LVtyl1takqxQMOp9kALviEbBgkBTDsNMWDl98TM39ZIgUwGvyhrE5LZACGnaZ4/nUy1/tJI0CNOYKqXSQA+i1fPOqdw2ASaJepMUd4t3bRQaAmm27dEwAA++F8z0cV9QKXsUSvwEqMaDPBbt0Tb87OtN5NMzqqaFjYhGEVQM9viPqdmwAA0D4KCn9HBcQmDCMA/ZY/E6PtowDgZJq5wHEZM6lyTmkJUxdMLgBPdhvCY//zplzQbDIHAMDKyi7k3AokCUYFQtt9aswRLmOwyZxcExm5rk9aAcYV9ZKQ85nG2xgak2AoPWBnY0vIxun2ZrzxAAC371UBDtQ9LH+Ll5f/m4CoMUfEv5s5D6gxR8SNVkFIMt6mdL8dfS+rTCqAKGmTnsdQEQhp5VIBuIyBy9hVIVWlKuMbe8eVL0/vgssYPNveVrdeobwQ0t4vNBVOCgvKJayUjTpTAZyOg4o0VFWRbkMae8cV1W5v3mHzgk8qJiAyPUAVQyHnuffwe35D7IfJw2h0dJCjj650k15chVeDZbl9loq0pzAAE+NVEymTXeK87cq9FjAxvN/yhckiCUOkW2IfB8knQWWKFMAPfo33BIso70hQRKSboqrzgLzrDhsiA/Difb7YpzovJAPgsWruBOgyhh4GZAAWMQECEAHo+Q1l/JclEgAfgmKzv5VKgibCzANLAQBT6AC6dU98Cs+xqymstQdQVCIPTooIOxGiAujWPaE6GdYV1lH50oQA1jIaFYCt3scUGoBu3RO6xq/sRUmT5EelpckBWEIDYDP+MUMEDcCiJz8p1IMNealCpfjpUvwOQNKFCVsiOdlRXWqIG5b0PtYpFDkAXUOwrsXFtR4Fym5A2SIFsGinyQAEAKKxXPSGF+bt8aUJASwI5ABM7/nZBrHQHrCIOWOtVdNfPWXqXqbgsw0AAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> dancer_d_08..15 = images 0..7 (V sweeping down and back to T)",
+   "note": "",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim8_dancer_d_7",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Slow hypnotic robotic dance: from the raised V she sweeps both arms slowly down in a wide arc until they hang at her sides, then lifts them back out to horizontal. The long bell sleeves hang down and sway. Long coat and feet stay perfectly still. Faceless near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/key_d_V.png",
+   "no_background": true,
+   "seed": 402,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADdElEQVR4nO2av2/TQBTHXyJ0QVblVqhlKAxRZBYrOwsDS9j4B1DETkZmyB+BRNkZqgwMiIGFha2hUgekshCUCaEqrSpjRVF6qjgGdMVxbN/Zd+85SfOdWsfnu/e59979BFjreqtSZuXDTlMAANx/+3Pm+ek4IGvXDaqK4hp2mqL9bgyjS371LOT//t7Z2BJUEKoUlSTp8PMERpccfvPJ3G8SBIVK8YB+yxePD37NPKM0OqrSPCCqsowHWBAAZYocwMnrh+LVtyl1takqxQMOp9kALviEbBgkBTDsNMWDl98TM39ZIgUwGvyhrE5LZACGnaZ4/nUy1/tJI0CNOYKqXSQA+i1fPOqdw2ASaJepMUd4t3bRQaAmm27dEwAA++F8z0cV9QKXsUSvwEqMaDPBbt0Tb87OtN5NMzqqaFjYhGEVQM9viPqdmwAA0D4KCn9HBcQmDCMA/ZY/E6PtowDgZJq5wHEZM6lyTmkJUxdMLgBPdhvCY//zplzQbDIHAMDKyi7k3AokCUYFQtt9aswRLmOwyZxcExm5rk9aAcYV9ZKQ85nG2xgak2AoPWBnY0vIxun2ZrzxAAC371UBDtQ9LH+Ll5f/m4CoMUfEv5s5D6gxR8SNVkFIMt6mdL8dfS+rTCqAKGmTnsdQEQhp5VIBuIyBy9hVIVWlKuMbe8eVL0/vgssYPNveVrdeobwQ0t4vNBVOCgvKJayUjTpTAZyOg4o0VFWRbkMae8cV1W5v3mHzgk8qJiAyPUAVQyHnuffwe35D7IfJw2h0dJCjj650k15chVeDZbl9loq0pzAAE+NVEymTXeK87cq9FjAxvN/yhckiCUOkW2IfB8knQWWKFMAPfo33BIso70hQRKSboqrzgLzrDhsiA/Difb7YpzovJAPgsWruBOgyhh4GZAAWMQECEAHo+Q1l/JclEgAfgmKzv5VKgibCzANLAQBT6AC6dU98Cs+xqymstQdQVCIPTooIOxGiAujWPaE6GdYV1lH50oQA1jIaFYCt3scUGoBu3RO6xq/sRUmT5EelpckBWEIDYDP+MUMEDcCiJz8p1IMNealCpfjpUvwOQNKFCVsiOdlRXWqIG5b0PtYpFDkAXUOwrsXFtR4Fym5A2SIFsGinyQAEAKKxXPSGF+bt8aUJASwI5ABM7/nZBrHQHrCIOWOtVdNfPWXqXqbgsw0AAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "spare (same as d_6, other seed)",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim8_dancer_e_5",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Sharp robotic disco pops: the raised hand snaps down onto her hip, both hands on hips, one shoulder pops up; then both elbows fly up and the arms drop out to hang at her sides like a puppet, head snapping to face front. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Faceless near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/key_e_R.png",
+   "no_background": true,
+   "seed": 403,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADeUlEQVR4nO1bwWrbQBB9CkExRiQixKaoGIzwKdBrD6EHH/oHvemSc6+99NQc8gmFkD8ovfQL2i8oFNpr64MhEExsgmKESITx9lDWyLZsabU7I6fxg+BElnZ23s6MZmY3wBZbbPGUYVUleHDRFQDw6sPv2bXe7XVl82HF4KIrOoee2LPrSz9Vz40UgeeLwUVXNBw3U/kqSNjhFAYAL97/xDhJ1t7DSQIbAYHni6/j28L3c5HAbgF5q88NtqjbcFyRVr7luACAqyjM/BsAHpKYfH671AIkDux65upLxasCmwv0bq8tFWU5Vh+oKBGSAS6LkKsoZFMeYHSBwPMFAPQnU9xMkjlfl5DX9uy6+G8s4KzdEd/iCQDgR3gz913LcXEVhbPPRXCQQCog8HzxZTQo/fy+bWMYhaRzJBtcV/k0KC3B+MCB54v+ZLpk7rqgIsHooIHni+/390v+LCevm95SkGBswM6hJwCsVB5YzgbLwDQJRhKhIsoDwDAKrX3bLjxulrKmiyRtAgLPFy9rtblrD0ls6a6UfJ6aBCMWkPb7PMWHUZibEi9aSXrMluMarR+0CJBBjwOSBEm0dDtdlCZAprZpcObwgBkSShPQsXcgV/8uiZWUz0p701j1ppAy7pK4qKhclCLgrN2ZY14lXT1pto3mArpWoEyAVP7T+N8qqPTyT5ptUTRDbDjuSsWGUWilrUCHhFIWcDkaGTXDLOQlTNLq5DzKkqBMwOVohHGSlKrSTNcHwLI1qEKZgLdHR7PfVc1fVVZewiPl66TXygSc93tK6Sw1Go4rWo5bel+xVEuMukmhgmEUWkOEpZ9n6QqrRP9FrHsbmAD7zpAqqHeSWAj4E4ccYkqBnICTZlu7CULpBhvvAgCtG5ASoBP8uMDyOjPRwaEqtVlcoOzkZfeHss/Atjf45ugZFrtHixuhDccVB3ada0oAKgyCWU2UdJ3BhY16C5z3e1Zzl7fOqISAuyReWU+8rrN5JQAmAhYbqOv8/Lg+BacVsNDdn0xn6bBKkKPuOgEMBHw+9sVpr/g2+cfR6hMkFCB3gfbz2txOT15am6X8k68FKFEJAes6StxH5skJePcr1q7mHm01+BiwJYBbYJHKjnOXmZyATW+IbF2AcnCTZ3mo/oOEjADdcwBZoCCBLNhkTVYluK1T1mSQ3PgYwH3uaIunhr91AMcMS7YQ0gAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> dancer_e_00..07 = images 0..7",
+   "note": "",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim8_dancer_e_6",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Sharp robotic disco pops: both hands snap onto her hips, elbows pointing out, the other shoulder pops up, hips shift sharply; then one hand snaps up beside her head with the elbow at a right angle as she turns side-on. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Faceless near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/key_e_P.png",
+   "no_background": true,
+   "seed": 404,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADd0lEQVR4nO2az2rbQBDGP5WwKcY4xjSmqASM8Ek99pZTLnmC3vwQPfRc8hCBvELxudfeSwj00ENP9SEQGoITjGyMsJeQ7aHdVFIkS5FnRkrwDwTBUqSdb2dmZ/8AGzZs2FARVycHpt9xzbZqmG3VMLvNtul3XFN1u0S4Ojkwu832vfFREXab7ectQpbxyUuiLY7ER6IMXM98nU0w0zr32aUO2dv3gvsDaWQZv9dsY6/ZTr3X77gs+UFUANv7aUQNT4rQ77hmqkMAAHV+qMQDipB0/x3VwFSH2FEN0u+ICpDV+2kke5rDeEBYgOt54OyoBlpKFXrW/j2aXDrWeBsKVIiHwGhy6USNs1zMAwBAdytfHEoqyQH73Z5pKYWWUrGEdzEPML7VGE0uxYbnLYmPDH3PAMDxzR3Gtxrfg/H9PRsSM63RUkrUeEBAgKHvmeObu5jRUazrA3/rA1sBtpRCWqhQwxoCA3e18auwYnCXxCwKH/X6BgA+z8JYD1NBWSKTCzBwPXN+e4dfYVCo3i8DpQCkIXDU62can1XjVw2pB/Q7rklzedtjWffTsP9jK8KooJQeQDYKDFzPnC0Wsd8oGso9EpC9PNm7acYXzegS6wAWkhxweugbYPV8HihmWJF5AiUkApz//u/6Ux2uNLRuyZBEgC8BxVuqYW0Bhn48+eUlLY7CaB1I64C8icx+t5ebBLmKpyzWEmDoe+bT1SL/wX+UmRNwI7YeUKT3LVJ7AsAaAjyH3gdKCnB66MeMp4j9JFLbY6UrrugmRZ4AZV16qUNnWzUMZ2VYOgSs0UV6/127W+obEl6wVhIsun5XNv7tkMiZFFknHZQN5wqD2m6NScEqgOS0tizsHkAhQi1HgbI8djq812yD89yQiABLHTrvX72+N75OawKVJcFVItiVpegzXF4gJsCHty8f/NZSCksdOtHrSS6JUXI9D5ysLfInf0aoKN/G55kiUFNLAQA5EUQEGLieOf75cO1AYvs7D5EDEskdIyD/rE/akToOwdg9YOh75mIexAye6jDXmLPFAjOtYxcH7B7Qe/MSGCFmhPRQt4raJkEpKhGgDsnPwi7Axx+0BxupqW0IUJ8IzYJdgOR6YN0WSVgFSK4JPsZ4qT3C2oaAFBsBuF5cZjssD479AbaElNbYx+SAVcbW9qAkB3UbNTY8N/4AgXS5MEy2VdYAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> dancer_e_08..15 = images 0..7",
+   "note": "",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim8_dancer_c_8",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Robot disco: he swaps his arms like a machine, the front fist drops to his hip while the back fist snaps up beside his head; a beat later the front fist punches straight out forward at shoulder height. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Faceless near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/raw_dancer_c2.4.png",
+   "no_background": true,
+   "seed": 405,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADXklEQVR4nO1aTWrbQBR+LuEZhFGNcUwRFExQdzmBV71Dd7lBcoHusu8BSm+QS3TfRa+QEAwBU9wQHGFEMgRPF2XckTySRtKbN3LqDwzxZOR573u/82yAAw444ID/GD3fAswmU7l8EXC3XkGICG8xAACAm4cFi2xvOA4x4dfXj3I2mUoAgMkRAgBAIv4S8ShSOB4MJYcc3jzgLDqR35MHSIQo3PMsUufyefOArsArAcr67wdDbzJ4I2D+stn+/ShSX2L4ywF9DCqT3KvOARzK2aCzSZCLIC8E3F6cyngUsdT5KhxxHHJ7cZpRdnm9KU18nOHh7KDLabxV+tv9/Xb9fDzOvM83QiEi/F6v9osAXdmr5J9lbcqbIiBE3Fnn8IRWByjFr5K0cS3XPSBPgoJLj2icBCmUt0Xdi5FNj6HQqgrYKp8IUXrpsUEdpersb1UFdOVtFEyE2HHzENHq2RARAFFW5YZ4FMm79ary8xRaEaBndFMS02GK7yLFixKjWvswnBit+2M579VRHoCgClxOY6mXNQVbAnQPUHtsnjUh/5xNFSFphM7H48z7L4tFredNCurCJwCyaF9bOK+zfQxkkeCmnKDWTdarmwjZPKAMn6MIqkLEtkK4aIy83QZ1y4eI2xc3OnEdbtsjtIHzELgRm9L/K+V9kdAJD1DwEQLOq0BZH2+yuuoLuGYCLIeo8qVbuMrlXyUBtuCcCLHkgE/jd17i2wYsM0GFKhJUWPQxkFxewEpAFTI5AoCFhE4QYLr9hYgsJLDkgJ9PT9Z781fiugm0Lrw3QqahaN4j+hhIV0Q4J2A2mcqiuWFRL2Aam4WITrzBmwco5Z9F2lNxrg9Pi8Zh1CR4DQE9wZmIMIUENQleCCjr9TOjsJIQoSLBKQFn0UkjIXVvKAIVCU4JmL9s4DpdZdbq3PvzYeECzghQvwE0oW5zYyKBihCnHpC3PgWoPcEJAfEokiblqQYdReP0JiC/C8SjqLDxoYBeGinIJPUApbzp22BK61OCzAOOB8Odb2V1YaluddSDFRIP6GMg9RY2L2RXfhNoQmvBypoRSsVN53QuB+hwbXWqz2+VA4qs79rylGjsARzKc8D7RKgJKEneSwI6PQ9wHbP6OZ29DnORQHFWYwL2LdkdcIAZfwAAX+0Mzgf9SwAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> dancer_c_00..08 = images 0..8 (wind-up then punch)",
+   "note": "",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/anim4_dancer_a_9",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "A tiny stiff robotic settle: hand on hip, the front fist drops slightly in front of the chest. Feet planted, faceless near-black silhouette, same character.",
+   "first_frame": "art/raw/wretched/key_a_h4.png",
+   "no_background": true,
+   "seed": 411,
+   "extra": {
+    "frame_count": 4,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADN0lEQVR4nO2aMWvbQBTHn0o5F2EcYZJSBAET1MXt1q2TF3UodEm3kCFzR3+AQIYOXQv+BsV06Ddo59YUOmTolGJMCsYkEBRjRCxCr9MZWZF0snTv3bn1DwxOdNbd/e/du3fvDmDDBi1Meh3+/GGLe02X15jNd+oO95ou95oup2yHRVmZYNLr8P2T0eLvH8HF4nuDMZhGEcyjkKRtWgQ4cPf45+kVTKMoswyVAPcoKjEZbQKI0d+tO7qaAAAGWMB1FGqtX4sPqDFb6un/aR9A1bkikDXkuOUtjfq78TizLKVA96kqOnr5AF58vFrM+QZjAAC5SyEFZFPAfrINH545d/7fYGwhBgD99CCpbOC3+atv6SafZgEyEeJOtKpg6AKIqC+PpAirCFCkfB5oU2DS6/CB35Z2HgCWpgBAsWVSFag+oHtaPsjJEkHl6AMgCTB885Tvn4zgLAwqvYfCEtAsoGrnBTVmcyEEhiAoAhx+mil/J5Y1KBdg4Ld5cvR1Bzt5KBVg4Ld5WccXXwl2606hbbKKoEmpAN3T8M7cv5wF1uvtR4V+HxeBapusTIADd4+fhcGSuZc1fdH5eRRa4qOkkSko3wzFR7HBGABjhYIhGVgiKLOA/nhoPbadzOd5zwQ6nKVSH/D1YmT5jWbqs+T0SCMZElOgfBnsj4dLIsQ7XbSDlJaAEgjFRTAl8ZEFWigcF0F0fhURtpiN0q4kqCmx/nhoAdBub1eFJCU2j8LCwVAcioNS0rS4Di8vgywrvCq/ZwFJPWQZ2J26IzXnpJMUFnM5C9DaSTIFkociJkEiwK/oj7RM1hKJvRwa6wMAaIIn7cfjujFegC1mF3KgZUEXYNLrGOsAAQgE6L49h+83N5XegekISaaALL+nc6eIKsBxy+NVR19EhFh+AN0CdF+CkoEqwJfwFvP1SkATIO2EqCzXUYjmCNEEeP+z2tynAk2A0a08/gfQnys0/ngcG9R8gMgF5mWCVrEAjNMhkoRIVlI0q0Np5Y0/GssiK4Ax5bosugC6nZyM//6yNKoAJh+ICMgtwKTRB1iDjBA2aAJQLmVVWBsLWJt7gnnEb33q+H0aa2MBGzbg8Bfju09K1vSkkwAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> dancer_a_05 = image 2 (in-between)",
+   "note": "",
+   "post": "frames snapped to the wretched palette, shifted up 1 px (feet on row 60), specks removed, rows 57-60 locked to frame 0 (planted feet): scratch build_dancers.py / art/raw/wretched/proc_src"
+  },
+  {
+   "id": "wretched/raw_patron_drink_a_1",
+   "prompt": "A tall broad-shouldered man with short cropped hair in a long heavy overcoat down to the calves, standing still at a bar, seen in profile facing right, holding a small whisky glass in one hand in front of his chest, the other hand in his coat pocket. Cold War Berlin nightclub, 1977, bored and cool. Full body, side view, standing still on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 701,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "picked": "picked candidate 0 = rest pose (key_patron_drink_a_rest.png); candidate 10 = sip pose (key_patron_drink_a_peak.png, used only as a last-frame guide)",
+   "note": "",
+   "post": "snapped to the wretched palette, largest component kept, shortened from 60 px by deleting redundant rows (scratch shrink.py: PLAN), feet on row 60 -> art/raw/wretched/key_patron_drink_a_rest|peak.png"
+  },
+  {
+   "id": "wretched/raw_patron_drink_a_2",
+   "prompt": "A tall broad-shouldered man with short cropped hair in a long heavy overcoat down to the calves, standing still at a bar, seen in profile facing right, holding a small whisky glass in one hand in front of his chest, the other hand in his coat pocket. Cold War Berlin nightclub, 1977, bored and cool. Full body, side view, standing still on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 702,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "note": "not used (second seed, glass drawn as a grey block)"
+  },
+  {
+   "id": "wretched/raw_patron_drink_b_1",
+   "prompt": "A slim woman with a short sharp chin-length bob haircut, in a straight narrow knee-length belted trench coat and heels, standing still, seen in profile facing right, holding a beer bottle by the neck in one hand at chest height, the other arm hanging at her side. Cold War Berlin nightclub, 1977, bored and cool. Full body, side view, standing still on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 711,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "picked": "picked candidate 1 = rest pose (key_patron_drink_b_rest.png)",
+   "note": "",
+   "post": "snapped to the wretched palette, largest component kept, shortened from 60 px by deleting redundant rows (scratch shrink.py: PLAN), feet on row 60 -> art/raw/wretched/key_patron_drink_b_rest.png"
+  },
+  {
+   "id": "wretched/raw_patron_drink_b_2",
+   "prompt": "A slim woman with a short sharp chin-length bob haircut, in a straight narrow knee-length belted trench coat and heels, standing still, seen in profile facing right, holding a beer bottle by the neck in one hand at chest height, the other arm hanging at her side. Cold War Berlin nightclub, 1977, bored and cool. Full body, side view, standing still on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 712,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "note": "not used (second seed)"
+  },
+  {
+   "id": "wretched/raw_patron_smoke_a_1",
+   "prompt": "A very thin tall man with slicked-back hair in a narrow fitted suit jacket and narrow trousers, standing still, seen three-quarter view facing right, one hand in his trouser pocket, the other arm hanging straight down by his hip holding a cigarette. Cold War Berlin nightclub, 1977, bored and cool. Full body, side view, standing still on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 721,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "picked": "picked candidate 2 = rest pose (key_patron_smoke_a_rest.png); candidate 5 = drag pose (key_patron_smoke_a_peak.png, last-frame guide for a rejected clip)",
+   "note": "",
+   "post": "snapped to the wretched palette, largest component kept, shortened from 60 px by deleting redundant rows (scratch shrink.py: PLAN), feet on row 60 -> art/raw/wretched/key_patron_smoke_a_rest|peak.png"
+  },
+  {
+   "id": "wretched/raw_patron_smoke_a_2",
+   "prompt": "A very thin tall man with slicked-back hair in a narrow fitted suit jacket and narrow trousers, standing still, seen three-quarter view facing right, one hand in his trouser pocket, the other arm hanging straight down by his hip holding a cigarette. Cold War Berlin nightclub, 1977, bored and cool. Full body, side view, standing still on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 722,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "note": "not used (second seed, smoke curl drawn on the cigarette)"
+  },
+  {
+   "id": "wretched/raw_patron_smoke_b_1",
+   "prompt": "A man in a wide-brimmed fedora hat and a mid-length coat with a big turned-up collar, standing still with his weight on one leg, the other knee slightly bent, seen in profile facing right, one bent arm holding a cigarette up beside his face, the other hand in his coat pocket. Cold War Berlin nightclub, 1977, bored and sinister. Full body, side view, standing still on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 731,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "note": "not used (poses too varied, smoke/flame drawn in)"
+  },
+  {
+   "id": "wretched/raw_patron_smoke_b_2",
+   "prompt": "A man in a wide-brimmed fedora hat and a mid-length coat with a big turned-up collar, standing still with his weight on one leg, the other knee slightly bent, seen in profile facing right, one bent arm holding a cigarette up beside his face, the other hand in his coat pocket. Cold War Berlin nightclub, 1977, bored and sinister. Full body, side view, standing still on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 732,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "picked": "picked candidate 4 = rest pose (key_patron_smoke_b_rest.png); candidate 5 = drag pose (key_patron_smoke_b_peak.png, last-frame guide for a rejected clip)",
+   "note": "",
+   "post": "snapped to the wretched palette, largest component kept, shortened from 60 px by deleting redundant rows (scratch shrink.py: PLAN), feet on row 60 -> art/raw/wretched/key_patron_smoke_b_rest|peak.png"
+  },
+  {
+   "id": "wretched/raw_patron_talk_a_1",
+   "prompt": "A woman with a high ponytail in a short waist-length fur jacket and wide flared trousers, standing still, seen exactly in profile facing right, talking: one hand raised in front of her chest with an open palm gesturing, the other hand holding a drink glass low at her waist. Cold War Berlin nightclub, 1977, cool. Full body, side view, standing still on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 741,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "picked": "picked candidate 0 = rest pose (key_patron_talk_a_rest.png); candidate 6 = pointing pose (key_patron_talk_a_peak.png, last-frame guide for a rejected clip)",
+   "note": "",
+   "post": "snapped to the wretched palette, largest component kept, shortened from 60 px by deleting redundant rows (scratch shrink.py: PLAN), feet on row 60 -> art/raw/wretched/key_patron_talk_a_rest|peak.png"
+  },
+  {
+   "id": "wretched/raw_patron_talk_b_1",
+   "prompt": "A stocky bald man in a tight turtleneck sweater and straight trousers, standing still and listening, seen exactly in profile facing right, one arm folded across his stomach, the other hand holding a glass at his chest. Cold War Berlin nightclub, 1977, bored and cool. Full body, side view, standing still on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 751,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "picked": "picked candidate 1 = rest pose (key_patron_talk_b_rest.png)",
+   "note": "",
+   "post": "snapped to the wretched palette, largest component kept, shortened from 60 px by deleting redundant rows (scratch shrink.py: PLAN), feet on row 60 -> art/raw/wretched/key_patron_talk_b_rest.png"
+  },
+  {
+   "id": "wretched/raw_patron_lean_1",
+   "prompt": "A lanky young man with shaggy shoulder-length hair in a short leather jacket and tight jeans, leaning his back against an invisible wall behind him, one knee bent with that foot flat against the wall behind him, the other leg straight, a beer bottle hanging from one hand at his side, head facing right, seen in profile facing right. No wall drawn. Cold War Berlin nightclub, 1977, bored and cool. Full body, side view, standing still on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+   "w": 64,
+   "h": 64,
+   "palette": "wretched",
+   "no_background": true,
+   "seed": 761,
+   "style": "art/raw/wretched/raw_dancer_a.1.png",
+   "picked": "picked candidate 13 = rest pose (key_patron_lean_rest.png)",
+   "note": "",
+   "post": "snapped to the wretched palette, largest component kept, shortened from 60 px by deleting redundant rows (scratch shrink.py: PLAN), feet on row 60 -> art/raw/wretched/key_patron_lean_rest.png"
+  },
+  {
+   "id": "wretched/anim8_patron_drink_a_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "He slowly raises the whisky glass from chest height up to his mouth and takes a sip. Only the arm holding the glass moves. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+   "first_frame": "art/raw/wretched/key_patron_drink_a_rest.png",
+   "no_background": true,
+   "seed": 801,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADOUlEQVR4nO2bz2sTQRTHvythCiGkQUyRgBCWIhJ7Uk/ioScPnry65ORJepL+Ad68i9CDnjzV4Kn0JNS/IOi9WCliQUojYRvCkiyh42nDZLu72c3Oe5PqfiAQNrszO995782bHwEKCgoK/mMsk5WvX29IADgZuqgKgVVRxrnvoTd02d7rGldFKqc7m/LhWlOq1wa+j5OhCwBYEWUZ9RwFRizAadjyYNDHwPdj7xn7Hsu7GbGAZcKYAEHv36rUTL0CAEMC/JxcTL+f+56JV5hiJAakCXJcMcDYMDhPhLHvWYP+3vSe+k2HRBRWF3Aatgw+SfcFDf3dfT9znWJ4ZLWA460N+bjTv+T34eEwEKBeqclnzlO8LH3Fm8kDvPvwaeZ3HbBaQPnujcigVxVi+l1tXG/oWh9392YarxsWCzje2pBnRxdof3Pn9j4wK0KU2eu0AFIBOi1b7rtAdzSaO9ypQoQbGBahKoS2+QKZCxx+fiL3XeBgcNnn5xFucFiQpBQ6K6QxQE14ssI1ISITYPfFdxx5bq4yVkRZxgmhSyAyAb54E21lUVoDiQCdli3PJtn8VB0KOSER4O2fi1yTHE4x2BIhnZEb0JcLaBfAadgyb/ALGPueFXy0FBhBiargvFSFQE9xIyoRWFyAc5U3KywC1Cu1VMOYiZFAuwCPttu6iyRFuwDt5/dif0s7EugeMZIg880osw8almTq6j0csYN1QcRUtpcEmQC9oWvFmXIaE18VZd2vFImRfYG0lhBsnlJCmgiNfc8aABJYTvMHmNYE1elsmgCoQr1BwuIC92trqAqR2QqqQqROohal2B3mqKRZWqwajoSIXIDTnc3cJkzpBuQCbL/+he5otPDz1PkAiwvkPQNAKQKpAE7Dlnn2BgBMD05RuQG5BaRdHeacAaqQ7wyZPgIzDzIBXjXXM+8NxEEpIpkAP/zl732AUIC8wS8M1UhANhvUtTcA0AZI0plW2lkgkK6RFDND9ulwHJzHYlTI84DW7TuRjVe3vbgORUZBXnFc7yc1+p+ygChM9ngYUgE4//iwKOwWsEy9DxAKwOnHebgya4JU7sQqQNKxN47no7gyFlBQUEDCX+V5bVWskPcGAAAAAElFTkSuQmCC",
+     "format": "png"
+    }
+   },
+   "note": "not used (rest->sip only; the 16-frame clip _2 has the same rise plus the head tilt)"
+  },
+  {
+   "id": "wretched/anim16_patron_drink_a_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "He slowly raises the whisky glass from chest height up to his mouth, takes a sip, then slowly lowers the glass back to chest height. Only the arm holding the glass moves. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+   "first_frame": "art/raw/wretched/key_patron_drink_a_rest.png",
+   "no_background": true,
+   "seed": 802,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADHUlEQVR4nO2bz2sTQRTHvwlhKktJgmgPAWEpUUT7F/TUkwePHnvqyUMPnj2UgHfxVv8CUS9C7tGLiEj/hYQQzCW0smyXsKRDyHioG8ZkN26y896kcT8QCGF3fnznzZs3byZATk5Ozn9MwWbl9ds1BQD9oY+yEKgIB5cyxMXQZ2tXkasincHpgdrfcZX+WyAl+kMfALAlHBX3HgVWLOCwtqtagYdAysRnrmTI0jYrFrBOWBMgGv1721VbTQBgSYDeeDL9filDG02YYsUHpHFyG+0DuDqXBtaGNNy66shr8//0a5D4HKdArBZw9PQWzkYjtAIPZSGmH5uwCuA8vhPr9HQRuKcHS2Xd4z0FAE8+enMCxAVDnCKQVtQ93lMnzRBno9E/lztdiI0R4LC2q9J0Hpi3hI1ZBlcNdLg2RGQCNNy6agUeVfHGIBPgczimKtooJAK8fd1Q5+PkrW4ctuIBEgG+vXmX6f0kMQKvqQKvqV48PzLmH0gE6I0nqdb7ZdCd4of3TWNOsmSiEJ39HVe1Q99IWbOdPHnZNFKujnEB3FIRbdOF/qHT/QkguzXpGBcgjouhXzBhsl++/jDRnL8w7gP0bE/E3e1qqs4vsxKYihSNC/D9vFeoCMd0sQCuOx19TJVJMgWSwt9AylSjHM1xjv0AyTIYd7ITddykAzMBWSgc19Fl5jhXZEgmwJUMC0mjncYKqPzILKTb4axzODo8pYQ8HxD5g0DK6cjbToTqsCRF7zvVVM/pU6M/9KenxZSwRIJuqYj2CqNeFgIQQlHeF8hPh203YBEcMQO5AIPTg0yevCKc1HuJVSD3Ac9e9bBseowTlilg+w7AIkgFaLj1zKbbH/qk04BUgI6cIG16zNYmiVSAuOTIukF6MmTK+VH6EDIBOnI+NZ4Fqt0hmQA3wfwBQgFMnQ0AtA6SLBCaTYVn3QJT+QGWSwjL3guMe54qQUoeCT568DC283qK2+a9QfKKk0Z/Uac3ygLiWKeboqQCcP7xYVXYLWCdRh8gFIBzHmdhrVNiOlTTiVWALeGoLB3J+n4cN8YCcnJySPgNRqJgaWvHm64AAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> patron_drink_a: frames 00-05 = image 0 (rest), 06-08 = images 2,4,6 (rising), 09-11 = images 8,9,10 (sip), 12-15 = images 7,5,3,1 (lowering, mirrored in time)",
+   "note": "",
+   "post": "frames snapped to the wretched palette, aligned to the rest key frame, composited onto it inside the motion zones only (everything else incl. feet = rest frame), greys/brights removed, props redrawn (ember = one px of #e8dc7a, glass/bottle highlight = 1-2 px of #f2eeb0), centred: art/raw/wretched/proc_src/patrons/p_drink_a.py + finalize.py"
+  },
+  {
+   "id": "wretched/anim8_patron_drink_b_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "She slowly raises the beer bottle to her lips, tilts her head back and drinks from the bottle. Only the arm holding the bottle and her head move. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+   "first_frame": "art/raw/wretched/key_patron_drink_b_rest.png",
+   "no_background": true,
+   "seed": 811,
+   "extra": {
+    "frame_count": 8
+   },
+   "note": "not used (same motion as _2)"
+  },
+  {
+   "id": "wretched/anim16_patron_drink_b_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "She slowly raises the beer bottle to her lips, tilts her head back and drinks from the bottle, then slowly lowers the bottle back to chest height. Only the arm holding the bottle and her head move. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+   "first_frame": "art/raw/wretched/key_patron_drink_b_rest.png",
+   "no_background": true,
+   "seed": 812,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADDElEQVR4nO2az2rbQBDGRyWswRghTB2KoGCEeym99dTc01tPvZkeeuqh0D5ByRP03EcIObSnHvMAhbyCQwgtmECKUYQR9hK8PW2Q16v/2m9Frd/JlmyvZvab2dnxEnV0dHR0dHR07CmOjUHPngfi0++F9t7tMoQ+0yPkYERE376eiC83q9T7o4EngI+DVcDVxxfi9dmC7nic+1mUEqAKePd9mWp8xLn2tWlgDpj6gZjFYeZnIs6hxhMBHTBh6UOpRq95DAtNeBJU0c14j/VhiRCaBKd+IM6j3eVvbxRwOr9yjt0hcshcrBRCk6Ev/izDrWvIWU8CzwFTPxB3PCaXMXIZe7jeY32BjH0JzOtTPxBEROfRgiLOt4yvkgOmfiAuViu6XMxr2XBQ58tFORlPxGkUPxRBLmNbRqvvi3B9vyE1jKoACYFLvkmtAJNKkHz+8D43FMYHzTy68RA4OhxnVoDJcCgTCjJf1E2exhWQN1NS/tJ4NTnqGA088fbxEyKqXzQZdYCu8NHFehGj1d/QFVRVsF4Kl6XH+sJljH6+8ks5LQ2jDrhYbTc+1OWvDMk6Qaro2B3WdgJkGSyLNDAtvpuYeYkxBciKL8nTgdfIfv9Z36M3v+b04+9N7d+DKSDinG6XoVM3a6957MziUDTVOIGHwJrHTkS05YSsslhHk/1CmAOSBYsuhrMMN7lThDggaVyP9QvJF7U9trIKqAqouzGqA7QQGg08kbaENbm0lQHiAJexwtKXoJojxhxwfb/ZuVYk+dWpFqtgLAfM4nAnttuIMQWoa7VO/sktsC2s7gWyDHcZI2JMmP6T1GgSzCt+2oDxVWDNY+eld2h6mMpAlsGmGpgmMP5kR4djoTZG2gSkKVrkREgapo/MtFebIIx3havIH7kZMloHlGldo4/GSPY+BCBNB3VnV7QjhGiKQA8llNni/tcdIUnSSBuHI4gs5gBbR2JUWpME9+aMUNuAHpXNum8rB8BkpxqoSl7nAERYWAuBIjOOUAXUAXmzrptx006wngTb4ISOjj3mHyfxZ6N9jmgaAAAAAElFTkSuQmCC",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> patron_drink_b: frames 00-05 = image 0, 06-08 = images 2,4,6, 09-11 = images 8,9,10 (head back, bottle up), 12-15 = images 7,5,3,1",
+   "note": "",
+   "post": "frames snapped to the wretched palette, aligned to the rest key frame, composited onto it inside the motion zones only (everything else incl. feet = rest frame), greys/brights removed, props redrawn (ember = one px of #e8dc7a, glass/bottle highlight = 1-2 px of #f2eeb0), centred: art/raw/wretched/proc_src/patrons/p_drink_b.py + finalize.py"
+  },
+  {
+   "id": "wretched/anim8_patron_smoke_a_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "He slowly raises the hand holding the cigarette from down by his hip up to his mouth and takes a drag. Only the arm with the cigarette moves; his other hand stays in his pocket. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+   "first_frame": "art/raw/wretched/key_patron_smoke_a_rest.png",
+   "no_background": true,
+   "seed": 821,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADB0lEQVR4nO2asWrcQBCGR8chw3EoQqAjqBLm0gR3SeUqjV/CVaoQXOQJgp/BTQjkAURKkzZ5gjxACA4Ig+EIsTGKOAS3CG+KeOPV3kpn+XZmFaEPVGilu9X8OzszuxLAwMDAwMAAKW9eveTzIOI77qRy2H4uEn6+e6E13pYIDnWH+7OY/ygyyBkDz3XXrl8uM9JnGlF2BgDQZLwNyAV4MvGpu2yEXIB4PIJn/oy621rIBUgWKXncaYJcAIC7OLCJcOqjZwUrAohIv0mEAy+AeRChimBFgPRoj4ssUCdCOPV5skidi2WG6glWBDgpnwMAgCxCzthaDbDjTjh2uiQJSPn1KV98/QDJ6zMAAHh/dVWpBWQvWLHi3zPJI49VIKEK8PHpLv+U3Z1/zq8BQO/2nutWRLlcZk449bm4VxbGJKgCiLJXhzBMNlxXIdZ5hynQYsBxPOe/ys2prgkhiDgwQPOAeRDx36xovKduKsjXZMNzxox7AYoHpEd7a2mryViboAjw9rQAdfRNGIshGIoA5+XNWtuBF2jvte0FxgU4jHYrkV9X4KgIEeT5L+b6fdYM22BUgON4ztXR3yZoYeV+GbJSOFmkziN30vp3K1Y4olQOo8fGn8uoAEleDXyq6x967QUA+CvCihXOt7Pv3S6E1MivruK+FKXJ7owwNvlntyNeMTqc+px6p7cNxmOAzti2mxqUqRFtZHSbGE3b4bprFJ6DlgXq8reuXbRh53wdaAKI9CWj2wCxYbQMah2gK2TUbbAmKN4VohdCbecxtUeQpCd5c7OtgdjlMFl+fog792ot0KX3gTJW3guoUIx0HdYFsGk8AKEA8XhkffdHh1UPkEfflieQCXBe3liv+nSQCbDtSxIsrAfBJnpRCgsullnl3Hb0F3TaAyggEWB/Fnf2M1iyxZDappsC6n29WgvIdGX+AwwxAF8AG27dBlQBuhz8BKgCdLX6k0EVYNMnMl0AVQB18dN2/veqFAZ4mEHYH0yjRuQ6g+s84T4C/RdfiW1L11LlwECP+QNtcH+anr2tyAAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "note": "not used (same motion as _2)"
+  },
+  {
+   "id": "wretched/anim16_patron_smoke_a_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "He slowly raises the hand holding the cigarette from down by his hip up to his mouth, takes a drag, then slowly lowers the hand back down to his hip. Only the arm with the cigarette moves; his other hand stays in his pocket. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+   "first_frame": "art/raw/wretched/key_patron_smoke_a_rest.png",
+   "no_background": true,
+   "seed": 822,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADIElEQVR4nO2bMWvbQBTH/yrmDMI4omAPhoAIzlL6CTxl7kfwJyiFLqVj8NZOpZ3ST1A8dyx0Ldm6lzYEk0IINhjFGIGPkOtQTj2dT7KV6N7JqX4QkIXiu/e/907v3kuAmpqampoaJ4zCvhh0Q9FkfvLTaQXC9bxIGIV90WkFKeOlAJQieFQD6XRagVhwnvvMisfW59ewPcA27LcCXPM4dW+TOGXxiGQUA3vMT6514wGa1QccCtBtMOy3AlfDJzgLgV9xBABoM+ZqCgAcesBsGWW6OFX8Aw4FALINpYp/wKEAg24ogHURKFffGR/fjVJJj0yCXMyFzNV+fHkmxs9/4ol/i5cXcyw4T22A8vOhH+B0OiGbl9WBrk6OxKs3F8nnr4t5cq27epuxRIQ95uNsfkkigtVBhr0DoRqtIgVQDde9Iu9NURbWNsHzF08zjd+GnU+Fjz+vp7cqcqWloa52fysCXJ0cra2+ycCsLHDnEyF145O4TnmzsCLA5OZ27d6hHxifdS1M6QIMewdCHnSAv+48W0Ze2MgeSorgQoxSBRiFfaGvvszrTV5RBUoV4IynjVQ3s9PpxFOLIFWhVAHUVV5wvnaqG7aLCUBxPihVADX224xBr+6OF/m5gfq7VJQqwGwZed+jaerefUrcbcase0HpbwFTMaP/uFfZZoeVPEA/xFzzGE3mi9/LqPB32fYCa2eBrHTWdN90HpCnQ3ltC2sCrHjs6QbpByD9Og9b7TKrNUFdBCB9CqxC/c96UbRohTdPFBubKUnZSXXfIqsuxdPdv8xKEUlnaLaMPFdV302Q9QWq0Ac0UYn2+IrHuR6ietCHt68BQHx7/wnjy/N7hwJZ/X3QDYWeJgP/4twkgL6BNpkvym6bkYVAXkFkW2z0DJ02R1WDKBuiKmQC/BcVoTymN+6zPhNOQ2ATO1cRykM/CruKeZ1KewAFJALIvwapIiRuuE2SY3qOIkychEBV4h+o9wD7Arhw6yJYFaDK5XBJHQI2v/wufQBqSD2gaPw/qFQYuJtBtv99xuqOnGVwlidsI9DOVoSKULVXZU3NA+YPWLlvnVBYnlYAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> patron_smoke_a: frames 00-05 = image 0, 06-08 = images 2,3,4, 09-11 = images 7,8,9 (drag), 12-15 = images 4,3,2,1",
+   "note": "",
+   "post": "frames snapped to the wretched palette, aligned to the rest key frame, composited onto it inside the motion zones only (everything else incl. feet = rest frame), greys/brights removed, props redrawn (ember = one px of #e8dc7a, glass/bottle highlight = 1-2 px of #f2eeb0), centred: art/raw/wretched/proc_src/patrons/p_smoke_a.py + finalize.py"
+  },
+  {
+   "id": "wretched/anim8_patron_smoke_b_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "He turns his head slightly and brings the cigarette to his lips for a short drag. Only the forearm with the cigarette and the head move. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+   "first_frame": "art/raw/wretched/key_patron_smoke_b_rest.png",
+   "no_background": true,
+   "seed": 831,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADP0lEQVR4nO2bv2vbQBTHn4y4BGFsL8lgKAiTlGA6dyhdW/o3mP4FmUroWDx0Lh37F5TgsXRNxw4lW5cuDsZQakoMRhVGyMLkOhi1V+Wkk3X3nuRUHzAIW9Lpvvfu/biTAWpqampq/l+sshr2Fx/4s5MXAAAwDrx/fpsvPbLnKkWAuPPJjotQidCgaKTKlGIBjw5dPg488KMo9ZxVFJA8G5kAg26Px8eXYQi/okB5DcU0ILWAg2aHZ416GpjWQD4F8opANQVKcYItxspoVgqpAKP+xg/4UaQUYY85PPMEQ9gUjcR8CzZ6txirRAQAKDEPqMo0IFH6y5M+n/4I4dVPefhLswYKS0BtYNTv8Y/eJu4DQGrsv5MCTE4f8KejhTLhKdr5PeZwEwKh+YDr8U2ubK/FWGF/YCJSoAlw9lXd+SyyOif+dtDsaImAIoCY9+sgE8F0foAiwGUYZtb6JmkzR+t64wIM3SOeZ+6b4mox03KExgX4FKyl36sKINERiseiyWOkx0YFGHR7XGb6eXL/JEkRZJ2vVBgcdHv8wl+Yup0SU0kSajHkR9HfB2WMpLrbFtRiSDRjXW8tYjJFNibA47PnmZ18uL+vvEcZFaIxAU5fvrZknSySqcURQzbSpgsko1PgfDaxjp3OLUvQSVdXUWCJH+2HTGDcB7h2Aw7t26Z84S+UuUAZGBfgfDaxXLuh7fRMOs0s0NYD0sxelRTFVnKv2QEA/VRXBVoYnC89K2nyVZwCqInQKgosYIy3mQPfl57yfFGgPOebAH1ZfL70LGhCoSjQYgyAMY65R0iyLH7sdP4cb5vsYDtDko0R127AuCL7AElIBJiubwpdR+E00afAuzdD7trFm2kzR3vhMwt0AT6/fQ+66wSYfgBVgEG3x4uaf0wcDrF2i9Et4Hqdbx5vs2ZoElQBput8u0NlgibA0D3ieUdfBaaIaAJcRdUffQBEAXSdXxKsSIAmwLZbY1mrPpgJEWqtLYYulRcXC560kIexJEbyikyeGC52DmsXSAZ6HtC/f5I6mpiLnXlBb7jIaN4ZC6B62VEH8vcEyzR3GWgCUJqxDjvzj5GdrQZF0l50oLpexs5YQE1NDQq/Af3teIwz7/INAAAAAElFTkSuQmCC",
+     "format": "png"
+    }
+   },
+   "note": "rejected (draws a smoke trail, hat rim flickers)"
+  },
+  {
+   "id": "wretched/anim16_patron_smoke_b_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Holding a cigarette up beside his face, he turns his head slightly, brings the cigarette to his lips for a short drag, then moves it away again. Only the forearm with the cigarette and the head move. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+   "first_frame": "art/raw/wretched/key_patron_smoke_b_rest.png",
+   "no_background": true,
+   "seed": 832,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADbklEQVR4nO1aTWsTQRh+ImVSlpAEIVICQgitlOJZxIMERBGP3gz+Aj1Y/AEBD54U8ZL6B0R78NC7Ih6kB+96aSmhSghpCXEJSzOEjgfdutnux+zuvLNr3edU0slM5nmf92PmHSBHjhw5cvy/KKS1sDnaErdX1wEAO9Z47n8Hk7G235UKAYNuS9x90ju1cSd0kXBOxyJuGPfWMZzxNJY+hVQUcO1CQ+xYY5jcn4Qpt7T8Nm0EtOtNAQC92TGGM46f3Ar9jg430KqAWqkqgqzuB0o1pOICRWaIsDG6XCCVIKhrczLQSsDmWlPUSlUhowCZMSqglYBv1u/lyowFjptyq3AmXeDOyt+Nh5GgC1pYHnRbwvp6iFubI8/055cZ/FRgu4cKlZASMOi2xMazH/hgzQJzvxcBZcZ864AiM8SN61fR2+8DAD4+WsLSw0+x9kJKQLveFO/NUeCYqNYH5gNkUhWQxYBBtyV6s+PQcWXGpONBkRlSGSQKyBRg1/uy8FKCl3XdBGRSARvPO0qspKMWUE6AOdoSn1+8DjzrR4GTBNXWBwgIsN6+hIzvZwXKCXj8dN/T+mGnQGcgdAdFSldQSkCnseyZ9kzOI1d+ukhQRkC73hSvDg9VTRcKVWcFLWeBLB1/3SAjwOQcJucn5eyKUY08hx9xKglVRoA78kep8ILg3qxqNSkjYHvYK3hZ2Q5ejYXwpWzC3BnDvh+gcCWlLrA97BVuls+jwoy5z2ulqtS5IA2QxIAri4snf9tWDesDpAXlBLzp7ymRqVtFVCBLT7VS1bNwCSuKbJVcLFUBALujPmkKJUuDB5NxwS35LLrAAuXkU24VwJioMAPfJ+PQ8U6CZMarACkBwJ/+Xgmx6vgyYwBjgrJHqL0zFLU4og6GWgiIUwbrArkL2IhTFusImuQK2HtwWciUwX6oMMM3paoAuQLuv5skvh+sMAMHSDaHH0gV0K43RdK3QHY6pFIBuQvIPIUB0iuSSAnI6gnQCTICOo3lSJ2hIMiqKA7ICNjl2bc+QEjAl6MjpfNRVYRkBKiULWWAJD1rO5sZYZWgzCYp7gS13NdHfRfoNZ6qt0BeB6xdWvXcvPOmN83GCfnCcax5ZhSg67FjEmi/EMlan5CMAJ0yToJUHkvHQebfB8gg6TM3imdy/4wCcuTIQYJfv7yPclVtfp8AAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> patron_smoke_b: frames 00-04 = image 0, 05-07 = images 2,3,4, 08-10 = images 6,8,10 (head turn + drag), 11-13 = images 13,14,15, 14-15 = image 0",
+   "note": "",
+   "post": "frames snapped to the wretched palette, aligned to the rest key frame, composited onto it inside the motion zones only (everything else incl. feet = rest frame), greys/brights removed, props redrawn (ember = one px of #e8dc7a, glass/bottle highlight = 1-2 px of #f2eeb0), centred: art/raw/wretched/proc_src/patrons/p_smoke_b.py + finalize.py"
+  },
+  {
+   "id": "wretched/anim16_patron_talk_a_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "She is talking to someone in front of her: small relaxed open-hand gestures at chest height with her raised hand, her head bobbing slightly as she speaks. The other hand holds the glass perfectly still. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+   "first_frame": "art/raw/wretched/key_patron_talk_a_rest.png",
+   "no_background": true,
+   "seed": 841,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADLElEQVR4nO2az4vaQBTHv4qMIJINUqUILcHuX9BeFg976HYvvRZ6kB6WXnrzb9j9T3os/Rf2XsqW9h/oFqSFPbggVkQ0iNNDmTCJ+aXmvYluPiAmkzDJ+86b92YmAxQUFBQUFBQ8VEpcD+q2HOlUyhgsV/gyHLA9Nxd0W45s1m1ZFTXv3/Q7KchbotfuyJv5HH+mY1/5k7oNAL7yhTtj94wyx0P+ujPfeZjxAGDCM0gF6LU7crBcYeK6AABLCLywWwDWjVdwi0DuAcOl6x3fT8clp1KONN4ELF1A52Y+944tIbgfvwa7ALejOy/Qqa4RhLMbsAsAJEd7zmzAKkCv3ZHNui2bdVuqTGAaNgHePHoMADi3GjgStdBAaAnBPhaoUFY+WK58hl5PRt6xJURoDKiKmuQUgexBvXZHXk9GmLhubLQPiqCE4RKBrAvoxiu3n7huqMFBLCHYMgGZAPfTcWnhzkrnVsMrs4SIdH1F3DUKyIfCwP/Bjz4fUCIkGcvhBUYmQ0G2HRFmIRB5EAyiB0V9krRJMFSGq2vB800gTYNJpGl5PS1WRU3q4mXhAWRdYLBcrZVtG+Bev3rprSJFxY5t0yZJF+i2HPlzNvaVJaW/qC4QRVbjBBIPcCr+asMM0cuuLvs4Oz3B2ekJgPRdY8fXBMCUBVT+Vz+FEuHd++f49vUHPn3up64z1x4AAEeiFnktKMSzpxf49ftj6rqzHCaTxIDjRlsm5f6wOYKeFvVzBcX8gMQD9FWfXVm4s5L6ZVWnDulcIGm4q1+/uuz7yrkgDYLBlosyTBmvsoC6l2NKzPpt8Pt4mPr+vV8P2JW9Xw/YF9gE0L8Q5Qk2AW5HdyX1XTAtB7MgkoSJz+KKXAhgEuMCqNaP8gLqbmBcAJ2D3SGSZ9gECFslCuPDxVv6l9Fg9QCO6e2mGJ0LxC15J92XFWwekMb9TcAiwHGjLdPM8Q9um5yiVTG/GSqKvUiDzbpN5hnkAsQthKR1ecolstx4gKkN1LkRwBSkAnRbTmatSuUh5B6wyUKoCVhGgnGtFxzlRd1LNRo0tkFiU4N22QUSR26DYB4mSgUFD4B/kmWWRMIMoTcAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "rejected (hand barely moves)"
+  },
+  {
+   "id": "wretched/anim8_patron_talk_a_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "She is talking to someone in front of her: her raised hand turns and lifts a little in a small gesture, her head bobbing slightly as she speaks. The other hand holds the glass perfectly still. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+   "first_frame": "art/raw/wretched/key_patron_talk_a_rest.png",
+   "no_background": true,
+   "seed": 842,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADjUlEQVR4nO2asWvbQBTGP4VwLiI4JrghGGKM7ZTiMaVgOnQpHjtlCxlCtyyZO4X2b8jQtVMoHTt0yZ4aSjp2aQImpSHYISjGiPoIVYdw4ixLtmT7PSmJfmCwZdnSfffed3dPB6SkpKSkpKQ8VAzOizUbNUe9rx/+ZL127DQbNefxQs7JCNN9xX1PADDPcZFmo+ZsHVvoSjlwPCNM51luGQBwbLUBAH1ps0YGiwAAcC1t931WCPe9argiI0yHU4Q56gs0GzXn9bdzt/ezQmC/uIQ1MzcUEQrO9CAXwEunZxlfrOGejwsWAbw93br5x3HZULBHAAActVtjc5wrDVgE0E1PMc7ouIyQNQI28iuoLhXc+QAArC7khs6L2vhpooV8GPz6S2JRmFgzc6iKOQCPcChtZIVAV0r87lnuudxzAIB4KrxZKDuH3SsAwE4+jw+XlwPfe81RiRJFiGnnDWQCZITpqAb5eYDCK8LqQg7X0kanZ428NxX2k4imQ+YBfWkbqvE7+Tye19fRldK31/2ImteT+gCpCfalbewXlwAA35s/kBXC7TFdCF0E3RM4hkJSAdTy96BrDxxXDQ6aCuvUnjwdEkEXRv3HpClAOgq0/vyd+j9OW2cDn71RMe3IQWaCe6Wqo3peXwl6TVF9DhoRFH1pG0EpMY0IpBGgNzyIUSOEDpUfkHmAN++BcDmvWBRmqPOmTQESAfZKVcfb+3rjwwgRJnpmMXMkXwv4jf3quOL9u11USkW8elkHcJsW4yJgVtNmMgFUA9TYr146SoStN+vonF/g0+dd97tRETDLNQOJCZ7I4IKHdwQAgEpxG6dnH33P97r/rBdMJAKEqfh4h8NKcTvQGyhXiSQpcNRuGWFMLAmQeUCnZxlBBqjwGqHfcWpYChB+S2O9kZ2LAwBAvf52YOrLUSBhq8C8WC45UUrh97ImGIV7VRVOMmwCtG/4jC0KbAKcXJ0bG/mVSL+58xWhsMRRDlckQoBRUEdB7AKo3o8rCmIXQCdIBMooYBUgSY/FFWwC+M0E/XqcOxXYBCjNJyrbXNjuKmz4c2+fYxFgs1COtBDihEUA9Yh8HHFsnmQRIGyNPw6S6UyMkAuwWSg7+iNvnSghf+cejQG3jQ97blybp2kfjydw5uflTnkARZSQRkD7ZnAbXBJhK4v7Hc8KMbQbjGITxChiE2DSpe+shUisB8RZJktJeUD8B2TQrdMIuC7MAAAAAElFTkSuQmCC",
+     "format": "png"
+    }
+   },
+   "note": "rejected (rim light flares orange for 5 frames)"
+  },
+  {
+   "id": "wretched/anim16_patron_talk_b_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "He is listening to someone in front of him: he slowly nods his head, shifts his weight from one foot to the other and back again. He keeps the glass still at his chest. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+   "first_frame": "art/raw/wretched/key_patron_talk_b_rest.png",
+   "no_background": true,
+   "seed": 851,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADCklEQVR4nO2asWvbQBTGPxdzARHkYKgHQ4sxmUyG0tF0yFB365IxmAwe3S2UTqVQQzuVDoV26hz8B5QuWTK1IZA1FBKCaSCEJBhFGNEeIdchlZEtnWJZunduer9JWDL33nfv3Xu6E2AwGAwGg8Fg+D/J6Rz8sL0kdrY8fDi/wuklH/5+0D8ms0ubACcfl8XK696I40GoRLhDMUgU629+Sp2nRIsA3VpV9C6vYp9ZLJYFhS15ikGikM3+BfdI7dCWAj5Bh/3rArPIxtciwPKz+yjlWWi2C8widR7QWAXictwX5mzgKLdPSwTUSxVxNHBi853CeUCDAN1aVVTy18O6nONo4FCbMAJpFdhu1MTXfY5N93z4m81YSITf3LtdneB2oyYAoLk7GvYujy6FMgE+vXs1sm60n3dS2688BVbLVdHcdfD0+3Eo523GYDMW+s8cs8QcsyIXyWbr4fD67vxC6mZJaQQctpfEk24/cXMTjIxgNCwWy+LLxgO01vaw7zkA0i+WyiNgms5OFhkA0Gn9AJBds6RUgJ2tsPOyvJcRTIUL7uHRehPNF2vpjfuL0iqw54X1tRmDy7l0hn1kQr1/+xnAtRhZ9ArKy2CBWZGL36TYjAGMibOBk3M5TxxBN6E0BTq9g9yqHZ2rcY4E7/nXsqqQFpJGSBYFcSLcm18YNkhZz3oQ5Y1QvVQRj608NlxvqoqQtFlKivIy+O20l6tZ8bs/OiF5GXp58guytUCGigUvCpJ3Ab9lbdhFbLp96XOTOpzlyxKpAEBYhCinx8ukrDXOAnIBgMmcHn9e1Suyll3hJI2QarTvCuuGRACq/b1pIDPMb2WThL+/VqjcIiNfAyhqexLMGqDbAN2QCFAvVUhOeqfBRIBuA3QzEwJQngSNMxMC6IREgEm+BYqLAlX7gQCRAHEnwDrDHyA6G1Q9RhqUCxC3A6R79gECAWat9x9HWxWImn0dEaFUgCzO71WjVADVhxpZYBoh3QbohlyAm8Jfdl9VN0guQBpH4j6empZ/LgVm6UzBYLgF/AEkPEr1nXAH+QAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "note": "rejected (he takes a step and drinks)"
+  },
+  {
+   "id": "wretched/anim16_patron_lean_1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Leaning back against a wall, he slowly turns his head to look across the room towards the viewer, then slowly turns it back. The bottle hangs still from his hand. Only the head moves. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+   "first_frame": "art/raw/wretched/key_patron_lean_rest.png",
+   "no_background": true,
+   "seed": 861,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADL0lEQVR4nO2azWrbQBDHxyWsgzCOKIkPBoMw7sXXQik59FL6EnmDvoQfIhe/Qs69tg8QCjn2lKNviSiyMMIeSraHdMVqs7JkeWfWdfQDgy3J0u5/52vHBmhpaWlpaWl5rXR8PXgWTeQ8jl8cf1wlrGPyIsDVcCx/rtewxMx6nlOEN1wPUtxMt08eAOCiF0qu8bALcB0/WSefInIPBQCYBbjohfI+S14cV5M/EwHncACAWQCbb6eIMOqFMOqFsMSMXQRWAS4HUcG3U0ToC1G4ZrFKjjMIlpk/ABRiwudPH5lG9AxrGtSjux70dCvgrgPYLGAWTaTybzPip4j5ixsWAa6GYzmP49zU9RUf9cL82AYz9sKMVIDbL1N5OYjk9/R3vsJ6lNeFSBFZCyAFqQDXv9ZgBr4Pp6f5+xQRFqvieW4RSE2uKujpaVB/fxRpcBZNCiupm/u7IKR67M6QCTANngqfdQsoqwcA+MUhMzXTl80U1xfC6gIpIms2YN8NKprm/Fk0kaZ77QOJADfTsdTTXdlk1YpXXaczj2P4kf3Zf5D/IBHgW9L8u30hoCuC0hVOEeEueWj+AAMSAao6PjbMXaFNhG3CNOXE9Q0Birs7m1mbpl+GPuH34QDuswTORPB8fyGki3qBPAj2hSisbt3Jm9wlD3nl6LJpwp4FqiZva5Ioyo7vA4kAj6ukY25vXQz+6/k59IWAxSpxtnUmswBbMbOrCBvMOupV5/5NIHWBDWYdWwWoUOdsDZIyXDdNyGNAlQgK8xrbCrssgBQsQdAUQbXCdeq4h8sCSMHaglJ53dYD0FFicWyKSAqhOth8+Wibogq1onUmX7UncIWXn8dNV1CUWQClK3jpB5RNiKLSq8JbQwSgvs9TuoI3AXz8CGLDqwUA+PtjhMKrALasUBYHqNyApQ7YZfDcFsHihy5WjypmeKsEq+AKkl6zgG2vz10LHEQhZFttjjIYwIMAdUyb0wq8bIbqnOMSga0h0iSocfxZwnslaMJdBxyUANv6BVQcxIZExxb9j64fsA3uXeLBCWDjKPsBu9IVgeyKQE7eDp2K8d8IoFhixlYltrS8Av4C9h+yZftqNvUAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "rejected (head turns to camera with glowing eyes)"
+  },
+  {
+   "id": "wretched/anim16_patron_talk_b_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "He stands on the spot and listens to someone in front of him: a slow small nod of the head, then he shifts his weight slightly onto his other leg, hips swaying a little, and shifts back. His feet never leave the floor, no steps, no walking. He does not drink: the glass stays still at his chest. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, no eyes, no face details, same character.",
+   "first_frame": "art/raw/wretched/key_patron_talk_b_rest.png",
+   "no_background": true,
+   "seed": 852,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADCklEQVR4nO2asWvbQBTGPxdzARHkYKgHQ4sxmUyG0tF0yFB365IxmAwe3S2UTqVQQzuVDoV26hz8B5QuWTK1IZA1FBKCaSCEJBhFGNEeIdchlZEtnWJZunduer9JWDL33nfv3Xu6E2AwGAwGg8Fg+D/J6Rz8sL0kdrY8fDi/wuklH/5+0D8ms0ubACcfl8XK696I40GoRLhDMUgU629+Sp2nRIsA3VpV9C6vYp9ZLJYFhS15ikGikM3+BfdI7dCWAj5Bh/3rArPIxtciwPKz+yjlWWi2C8widR7QWAXictwX5mzgKLdPSwTUSxVxNHBi853CeUCDAN1aVVTy18O6nONo4FCbMAJpFdhu1MTXfY5N93z4m81YSITf3LtdneB2oyYAoLk7GvYujy6FMgE+vXs1sm60n3dS2688BVbLVdHcdfD0+3Eo523GYDMW+s8cs8QcsyIXyWbr4fD67vxC6mZJaQQctpfEk24/cXMTjIxgNCwWy+LLxgO01vaw7zkA0i+WyiNgms5OFhkA0Gn9AJBds6RUgJ2tsPOyvJcRTIUL7uHRehPNF2vpjfuL0iqw54X1tRmDy7l0hn1kQr1/+xnAtRhZ9ArKy2CBWZGL36TYjAGMibOBk3M5TxxBN6E0BTq9g9yqHZ2rcY4E7/nXsqqQFpJGSBYFcSLcm18YNkhZz3oQ5Y1QvVQRj608NlxvqoqQtFlKivIy+O20l6tZ8bs/OiF5GXp58guytUCGigUvCpJ3Ab9lbdhFbLp96XOTOpzlyxKpAEBYhCinx8ukrDXOAnIBgMmcHn9e1Suyll3hJI2QarTvCuuGRACq/b1pIDPMb2WThL+/VqjcIiNfAyhqexLMGqDbAN2QCFAvVUhOeqfBRIBuA3QzEwJQngSNMxMC6IREgEm+BYqLAlX7gQCRAHEnwDrDHyA6G1Q9RhqUCxC3A6R79gECAWat9x9HWxWImn0dEaFUgCzO71WjVADVhxpZYBoh3QbohlyAm8Jfdl9VN0guQBpH4j6empZ/LgVm6UzBYLgF/AEkPEr1nXAH+QAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "note": "rejected (knee bend reads as a squat)"
+  },
+  {
+   "id": "wretched/anim16_patron_talk_b_3",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "He stands on the spot and listens to someone in front of him: a slow small nod of the head, then he shifts his weight slightly onto his other leg, hips swaying a little, and shifts back. His feet never leave the floor, no steps, no walking. He does not drink: the glass stays still at his chest. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, no eyes, no face details, same character.",
+   "first_frame": "art/raw/wretched/key_patron_talk_b_rest.png",
+   "no_background": true,
+   "seed": 853,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADCklEQVR4nO2asWvbQBTGPxdzARHkYKgHQ4sxmUyG0tF0yFB365IxmAwe3S2UTqVQQzuVDoV26hz8B5QuWTK1IZA1FBKCaSCEJBhFGNEeIdchlZEtnWJZunduer9JWDL33nfv3Xu6E2AwGAwGg8Fg+D/J6Rz8sL0kdrY8fDi/wuklH/5+0D8ms0ubACcfl8XK696I40GoRLhDMUgU629+Sp2nRIsA3VpV9C6vYp9ZLJYFhS15ikGikM3+BfdI7dCWAj5Bh/3rArPIxtciwPKz+yjlWWi2C8widR7QWAXictwX5mzgKLdPSwTUSxVxNHBi853CeUCDAN1aVVTy18O6nONo4FCbMAJpFdhu1MTXfY5N93z4m81YSITf3LtdneB2oyYAoLk7GvYujy6FMgE+vXs1sm60n3dS2688BVbLVdHcdfD0+3Eo523GYDMW+s8cs8QcsyIXyWbr4fD67vxC6mZJaQQctpfEk24/cXMTjIxgNCwWy+LLxgO01vaw7zkA0i+WyiNgms5OFhkA0Gn9AJBds6RUgJ2tsPOyvJcRTIUL7uHRehPNF2vpjfuL0iqw54X1tRmDy7l0hn1kQr1/+xnAtRhZ9ArKy2CBWZGL36TYjAGMibOBk3M5TxxBN6E0BTq9g9yqHZ2rcY4E7/nXsqqQFpJGSBYFcSLcm18YNkhZz3oQ5Y1QvVQRj608NlxvqoqQtFlKivIy+O20l6tZ8bs/OiF5GXp58guytUCGigUvCpJ3Ab9lbdhFbLp96XOTOpzlyxKpAEBYhCinx8ukrDXOAnIBgMmcHn9e1Suyll3hJI2QarTvCuuGRACq/b1pIDPMb2WThL+/VqjcIiNfAyhqexLMGqDbAN2QCFAvVUhOeqfBRIBuA3QzEwJQngSNMxMC6IREgEm+BYqLAlX7gQCRAHEnwDrDHyA6G1Q9RhqUCxC3A6R79gECAWat9x9HWxWImn0dEaFUgCzO71WjVADVhxpZYBoh3QbohlyAm8Jfdl9VN0guQBpH4j6empZ/LgVm6UzBYLgF/AEkPEr1nXAH+QAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> patron_talk_b: weight shift frames 06-11 = images 3,4,5,5,4,3 (rows 0-54; feet rows 55-60 = rest frame). Frames 00-05 and 12-15 are the rest frame with a procedural nod (head block dips 1 px / tips 1 px forward)",
+   "note": "",
+   "post": "frames snapped to the wretched palette, aligned to the rest key frame, composited onto it inside the motion zones only (everything else incl. feet = rest frame), greys/brights removed, props redrawn (ember = one px of #e8dc7a, glass/bottle highlight = 1-2 px of #f2eeb0), centred: art/raw/wretched/proc_src/patrons/p_talk_b.py + finalize.py"
+  },
+  {
+   "id": "wretched/anim16_patron_talk_a_3",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "She is talking and gesturing with her raised hand at chest height: the open hand turns palm up, dips, lifts and rolls forward in small lively conversational gestures, her head nodding and tilting slightly as she speaks. Her other hand holds the glass perfectly still. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, no eyes, no face details, same character.",
+   "first_frame": "art/raw/wretched/key_patron_talk_a_rest.png",
+   "no_background": true,
+   "seed": 843,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADLElEQVR4nO2az4vaQBTHv4qMIJINUqUILcHuX9BeFg976HYvvRZ6kB6WXnrzb9j9T3os/Rf2XsqW9h/oFqSFPbggVkQ0iNNDmTCJ+aXmvYluPiAmkzDJ+86b92YmAxQUFBQUFBQ8VEpcD+q2HOlUyhgsV/gyHLA9Nxd0W45s1m1ZFTXv3/Q7KchbotfuyJv5HH+mY1/5k7oNAL7yhTtj94wyx0P+ujPfeZjxAGDCM0gF6LU7crBcYeK6AABLCLywWwDWjVdwi0DuAcOl6x3fT8clp1KONN4ELF1A52Y+944tIbgfvwa7ALejOy/Qqa4RhLMbsAsAJEd7zmzAKkCv3ZHNui2bdVuqTGAaNgHePHoMADi3GjgStdBAaAnBPhaoUFY+WK58hl5PRt6xJURoDKiKmuQUgexBvXZHXk9GmLhubLQPiqCE4RKBrAvoxiu3n7huqMFBLCHYMgGZAPfTcWnhzkrnVsMrs4SIdH1F3DUKyIfCwP/Bjz4fUCIkGcvhBUYmQ0G2HRFmIRB5EAyiB0V9krRJMFSGq2vB800gTYNJpGl5PS1WRU3q4mXhAWRdYLBcrZVtG+Bev3rprSJFxY5t0yZJF+i2HPlzNvaVJaW/qC4QRVbjBBIPcCr+asMM0cuuLvs4Oz3B2ekJgPRdY8fXBMCUBVT+Vz+FEuHd++f49vUHPn3up64z1x4AAEeiFnktKMSzpxf49ftj6rqzHCaTxIDjRlsm5f6wOYKeFvVzBcX8gMQD9FWfXVm4s5L6ZVWnDulcIGm4q1+/uuz7yrkgDYLBlosyTBmvsoC6l2NKzPpt8Pt4mPr+vV8P2JW9Xw/YF9gE0L8Q5Qk2AW5HdyX1XTAtB7MgkoSJz+KKXAhgEuMCqNaP8gLqbmBcAJ2D3SGSZ9gECFslCuPDxVv6l9Fg9QCO6e2mGJ0LxC15J92XFWwekMb9TcAiwHGjLdPM8Q9um5yiVTG/GSqKvUiDzbpN5hnkAsQthKR1ecolstx4gKkN1LkRwBSkAnRbTmatSuUh5B6wyUKoCVhGgnGtFxzlRd1LNRo0tkFiU4N22QUSR26DYB4mSgUFD4B/kmWWRMIMoTcAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> patron_talk_a_00..15 = images 0..15 (image 16 = first frame again); arm and head zones only",
+   "note": "",
+   "post": "frames snapped to the wretched palette, aligned to the rest key frame, composited onto it inside the motion zones only (everything else incl. feet = rest frame), greys/brights removed, props redrawn (ember = one px of #e8dc7a, glass/bottle highlight = 1-2 px of #f2eeb0), centred: art/raw/wretched/proc_src/patrons/p_talk_a.py + finalize.py"
+  },
+  {
+   "id": "wretched/anim16_patron_talk_a_4",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "She is talking and gesturing with her raised hand at chest height: the open hand turns palm up, dips, lifts and rolls forward in small lively conversational gestures, her head nodding and tilting slightly as she speaks. Her other hand holds the glass perfectly still. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, no eyes, no face details, same character.",
+   "first_frame": "art/raw/wretched/key_patron_talk_a_rest.png",
+   "no_background": true,
+   "seed": 844,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADLElEQVR4nO2az4vaQBTHv4qMIJINUqUILcHuX9BeFg976HYvvRZ6kB6WXnrzb9j9T3os/Rf2XsqW9h/oFqSFPbggVkQ0iNNDmTCJ+aXmvYluPiAmkzDJ+86b92YmAxQUFBQUFBQ8VEpcD+q2HOlUyhgsV/gyHLA9Nxd0W45s1m1ZFTXv3/Q7KchbotfuyJv5HH+mY1/5k7oNAL7yhTtj94wyx0P+ujPfeZjxAGDCM0gF6LU7crBcYeK6AABLCLywWwDWjVdwi0DuAcOl6x3fT8clp1KONN4ELF1A52Y+944tIbgfvwa7ALejOy/Qqa4RhLMbsAsAJEd7zmzAKkCv3ZHNui2bdVuqTGAaNgHePHoMADi3GjgStdBAaAnBPhaoUFY+WK58hl5PRt6xJURoDKiKmuQUgexBvXZHXk9GmLhubLQPiqCE4RKBrAvoxiu3n7huqMFBLCHYMgGZAPfTcWnhzkrnVsMrs4SIdH1F3DUKyIfCwP/Bjz4fUCIkGcvhBUYmQ0G2HRFmIRB5EAyiB0V9krRJMFSGq2vB800gTYNJpGl5PS1WRU3q4mXhAWRdYLBcrZVtG+Bev3rprSJFxY5t0yZJF+i2HPlzNvaVJaW/qC4QRVbjBBIPcCr+asMM0cuuLvs4Oz3B2ekJgPRdY8fXBMCUBVT+Vz+FEuHd++f49vUHPn3up64z1x4AAEeiFnktKMSzpxf49ftj6rqzHCaTxIDjRlsm5f6wOYKeFvVzBcX8gMQD9FWfXVm4s5L6ZVWnDulcIGm4q1+/uuz7yrkgDYLBlosyTBmvsoC6l2NKzPpt8Pt4mPr+vV8P2JW9Xw/YF9gE0L8Q5Qk2AW5HdyX1XTAtB7MgkoSJz+KKXAhgEuMCqNaP8gLqbmBcAJ2D3SGSZ9gECFslCuPDxVv6l9Fg9QCO6e2mGJ0LxC15J92XFWwekMb9TcAiwHGjLdPM8Q9um5yiVTG/GSqKvUiDzbpN5hnkAsQthKR1ecolstx4gKkN1LkRwBSkAnRbTmatSuUh5B6wyUKoCVhGgnGtFxzlRd1LNRo0tkFiU4N22QUSR26DYB4mSgUFD4B/kmWWRMIMoTcAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "not used (spare, smaller gestures than _3)"
+  },
+  {
+   "id": "wretched/anim16_patron_lean_2",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Leaning back against a wall, he slowly turns his head away to look over at the far side of the room, holds the look, then slowly turns his head back. The bottle hangs still from his hand. Only the head and hair move. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, no eyes, no face details, same character.",
+   "first_frame": "art/raw/wretched/key_patron_lean_rest.png",
+   "no_background": true,
+   "seed": 862,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADL0lEQVR4nO2azWrbQBDHxyWsgzCOKIkPBoMw7sXXQik59FL6EnmDvoQfIhe/Qs69tg8QCjn2lKNviSiyMMIeSraHdMVqs7JkeWfWdfQDgy3J0u5/52vHBmhpaWlpaWl5rXR8PXgWTeQ8jl8cf1wlrGPyIsDVcCx/rtewxMx6nlOEN1wPUtxMt08eAOCiF0qu8bALcB0/WSefInIPBQCYBbjohfI+S14cV5M/EwHncACAWQCbb6eIMOqFMOqFsMSMXQRWAS4HUcG3U0ToC1G4ZrFKjjMIlpk/ABRiwudPH5lG9AxrGtSjux70dCvgrgPYLGAWTaTybzPip4j5ixsWAa6GYzmP49zU9RUf9cL82AYz9sKMVIDbL1N5OYjk9/R3vsJ6lNeFSBFZCyAFqQDXv9ZgBr4Pp6f5+xQRFqvieW4RSE2uKujpaVB/fxRpcBZNCiupm/u7IKR67M6QCTANngqfdQsoqwcA+MUhMzXTl80U1xfC6gIpIms2YN8NKprm/Fk0kaZ77QOJADfTsdTTXdlk1YpXXaczj2P4kf3Zf5D/IBHgW9L8u30hoCuC0hVOEeEueWj+AAMSAao6PjbMXaFNhG3CNOXE9Q0Birs7m1mbpl+GPuH34QDuswTORPB8fyGki3qBPAj2hSisbt3Jm9wlD3nl6LJpwp4FqiZva5Ioyo7vA4kAj6ukY25vXQz+6/k59IWAxSpxtnUmswBbMbOrCBvMOupV5/5NIHWBDWYdWwWoUOdsDZIyXDdNyGNAlQgK8xrbCrssgBQsQdAUQbXCdeq4h8sCSMHaglJ53dYD0FFicWyKSAqhOth8+Wibogq1onUmX7UncIWXn8dNV1CUWQClK3jpB5RNiKLSq8JbQwSgvs9TuoI3AXz8CGLDqwUA+PtjhMKrALasUBYHqNyApQ7YZfDcFsHihy5WjypmeKsEq+AKkl6zgG2vz10LHEQhZFttjjIYwIMAdUyb0wq8bIbqnOMSga0h0iSocfxZwnslaMJdBxyUANv6BVQcxIZExxb9j64fsA3uXeLBCWDjKPsBu9IVgeyKQE7eDp2K8d8IoFhixlYltrS8Av4C9h+yZftqNvUAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "picked": "picked -> patron_lean: frames 00-02 = image 0, 03-07 = images 1,2,3,4,5 (head turns away), 08-10 = image 7, 11-15 = images 5,4,3,2,1; head zone (rows 0-17) only",
+   "note": "",
+   "post": "frames snapped to the wretched palette, aligned to the rest key frame, composited onto it inside the motion zones only (everything else incl. feet = rest frame), greys/brights removed, props redrawn (ember = one px of #e8dc7a, glass/bottle highlight = 1-2 px of #f2eeb0), centred: art/raw/wretched/proc_src/patrons/p_lean.py + finalize.py"
+  },
+  {
+   "id": "wretched/anim16_patron_lean_3",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "Leaning back against a wall, he slowly turns his head away to look over at the far side of the room, holds the look, then slowly turns his head back. The bottle hangs still from his hand. Only the head and hair move. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, no eyes, no face details, same character.",
+   "first_frame": "art/raw/wretched/key_patron_lean_rest.png",
+   "no_background": true,
+   "seed": 863,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAADL0lEQVR4nO2azWrbQBDHxyWsgzCOKIkPBoMw7sXXQik59FL6EnmDvoQfIhe/Qs69tg8QCjn2lKNviSiyMMIeSraHdMVqs7JkeWfWdfQDgy3J0u5/52vHBmhpaWlpaWl5rXR8PXgWTeQ8jl8cf1wlrGPyIsDVcCx/rtewxMx6nlOEN1wPUtxMt08eAOCiF0qu8bALcB0/WSefInIPBQCYBbjohfI+S14cV5M/EwHncACAWQCbb6eIMOqFMOqFsMSMXQRWAS4HUcG3U0ToC1G4ZrFKjjMIlpk/ABRiwudPH5lG9AxrGtSjux70dCvgrgPYLGAWTaTybzPip4j5ixsWAa6GYzmP49zU9RUf9cL82AYz9sKMVIDbL1N5OYjk9/R3vsJ6lNeFSBFZCyAFqQDXv9ZgBr4Pp6f5+xQRFqvieW4RSE2uKujpaVB/fxRpcBZNCiupm/u7IKR67M6QCTANngqfdQsoqwcA+MUhMzXTl80U1xfC6gIpIms2YN8NKprm/Fk0kaZ77QOJADfTsdTTXdlk1YpXXaczj2P4kf3Zf5D/IBHgW9L8u30hoCuC0hVOEeEueWj+AAMSAao6PjbMXaFNhG3CNOXE9Q0Birs7m1mbpl+GPuH34QDuswTORPB8fyGki3qBPAj2hSisbt3Jm9wlD3nl6LJpwp4FqiZva5Ioyo7vA4kAj6ukY25vXQz+6/k59IWAxSpxtnUmswBbMbOrCBvMOupV5/5NIHWBDWYdWwWoUOdsDZIyXDdNyGNAlQgK8xrbCrssgBQsQdAUQbXCdeq4h8sCSMHaglJ53dYD0FFicWyKSAqhOth8+Wibogq1onUmX7UncIWXn8dNV1CUWQClK3jpB5RNiKLSq8JbQwSgvs9TuoI3AXz8CGLDqwUA+PtjhMKrALasUBYHqNyApQ7YZfDcFsHihy5WjypmeKsEq+AKkl6zgG2vz10LHEQhZFttjjIYwIMAdUyb0wq8bIbqnOMSga0h0iSocfxZwnslaMJdBxyUANv6BVQcxIZExxb9j64fsA3uXeLBCWDjKPsBu9IVgeyKQE7eDp2K8d8IoFhixlYltrS8Av4C9h+yZftqNvUAAAAASUVORK5CYII=",
+     "format": "png"
+    }
+   },
+   "note": "not used (spare: head lifts instead of turning)"
+  }
+ ],
+ "procedural": [
+  {
+   "sprites": "walker_00..15, mirrorball_00..15, smoke_00..07, steam_00..07, car.png",
+   "note": "walker_00..15, mirrorball_00..15, smoke_00..07, steam_00..07 and car.png are drawn by the scripts in art/raw/wretched/proc_src/ (walker.py, mirrorball.py, smoke.py, steam.py, car.py; common.py = palette helpers; finalize.py writes art/final/wretched/sprites). walker reuses the hat/torso pixels of the approved walker frame 3; mirrorball reuses the outline and hanger of the approved mirrorball_00."
+  },
+  {
+   "sprites": "patron_drink_a, patron_drink_b, patron_smoke_a, patron_smoke_b, patron_talk_a, patron_talk_b, patron_lean (16 frames each, 64x64) + art/final/wretched/patrons.json",
+   "note": "Bar patrons replacing the dancers. Each loop is assembled from one PixelLab still (raw_patron_*, shortened to 51-56 px -> key_patron_*_rest.png) and one animate-with-text-v3 clip started from it (anim16_patron_*): scripts in art/raw/wretched/proc_src/patrons/ (p_<name>.py = frame order, motion zones and prop clean-up per sprite; build.py/prep.py/shrink.py = helpers; finalize.py --write writes art/final/wretched/sprites/patron_*_NN.png and patrons.json; verify.py re-checks the written files; the scripts read/write previews in a scratch folder, adjust S in common.py). patrons.json: per frame, mouth = front-most face pixel at mouth height (tracked from the head position), ember = the single #e8dc7a pixel, glass = top-left pixel of the #f2eeb0 highlight; keys that do not apply to a sprite are omitted."
   }
  ]
 }

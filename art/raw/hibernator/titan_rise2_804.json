@@ -1,0 +1,22 @@
+{
+ "id": "hibernator/titan_rise2_804",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "the giant dinosaur skeleton wakes up from sleep: it lifts its huge skull off the ground, plants its two feet, heaves its heavy body up on its bent hind legs and uncurls its long tail off the ground, ending in a low crouch on bent legs with the head still held low and the jaw closed, heavy and slow, side view facing right, staying on the same spot",
+ "first_frame": "art/raw/hibernator/_ref/titan_sleep.png",
+ "no_background": true,
+ "seed": 804,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": {
+   "@img": "art/raw/hibernator/_ref/titan_crouch_b.png"
+  }
+ },
+ "images": 9,
+ "seconds": 42,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 8,
+  "cost_if_paid": 0.01605454644229677
+ }
+}

@@ -47,6 +47,7 @@ vec2 warp(vec2 p){
     if (r < u_glitch.x) p.x += (h21(vec2(row, u_glitch.y + 7.0)) - 0.5) * 60.0 * u_glitch.x; }
   return p;
 }
+float vn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f); return mix(mix(h21(i), h21(i + vec2(1.0, 0.0)), f.x), mix(h21(i + vec2(0.0, 1.0)), h21(i + vec2(1.0, 1.0)), f.x), f.y); }
 vec3 tap(sampler2D s, vec2 p){ vec2 q = floor(p) + 0.5; return texture(s, vec2(q.x, u_res.y - q.y) / u_res).rgb; }
 void main(){
   vec2 px = vec2(v_uv.x, 1.0 - v_uv.y) * u_res;       // logical pixel, y down
@@ -64,6 +65,7 @@ void main(){
     else if (ty == 4) { vec2 d = abs(px - u_res * 0.5) / u_res; m = step(d.x + d.y, k * 1.05); }                 // diamond iris
     else if (ty == 5) { m = step(px.x / u_res.x + (bayer4(cell) - 0.5) * 0.18, k * 1.2 - 0.1); }                 // dithered wipe
     else if (ty == 6) { m = step(bayer4(cell), k); }                                                             // ordered dissolve
+    else if (ty == 7) { m = step(vn(px / 30.0 + u_cut.z) * 0.7 + vn(px / 8.0 - u_cut.z) * 0.2 + bayer4(cell) * 0.1, k * 1.15 - 0.05); } // smoke: the new shot seeps through in soft patches
     else m = step(0.5, k);
     col = mix(tap(u_hold, px), col, m);
   }
@@ -235,12 +237,37 @@ export class Visualizer {
     if (seeked) { this.cutState = null; this.flashEnv = 0; if (this.world.onSeek) this.world.onSeek(f); }
     this.lastT = t;
     ctx.post = DEFAULT_POST();
+    this.arcCut(f, t, seeked);
     this.world.update(f, dt);
     g.bind(this.scene, [0, 0, 0]);
     this.world.draw(f, dt);
+    this.arc(f, t, seeked);
     g.flush();
     this.authored(f, t, seeked);
     this.present(dt);
+  }
+
+  /**
+   * The song's arc, laid over every world the same way: in the two bars before a drop the frame
+   * closes in and creeps forward; on the downbeat it snaps open with a cut, a punch of the lens
+   * and one flash (the flash limiter still applies).
+   */
+  arc(f, t, seeked) {
+    const g = this.g, p = this.ctx.post, calm = this.settings.reduceMotion;
+    if (f.build > 0.01) {
+      // the frame closes in from top and bottom: a soft shadow in bands the dither breaks up, never a hard bar
+      const k = f.build * f.build, h = Math.round(k * this.H * 0.16), bands = 8;
+      for (let i = 0; i < bands && h > 0; i++) { const y = Math.round((h * i) / bands), bh = Math.ceil(h / bands), a = 0.85 * (1 - i / bands) ** 1.5 * k; g.rect(0, y, this.W, bh, [0, 0, 0], a); g.rect(0, this.H - y - bh, this.W, bh, [0, 0, 0], a); }
+      if (!calm) p.zoom *= 1 + k * 0.035;
+    }
+    if (f.drop > 0.01 && !calm) { p.zoom *= 1 + f.drop * 0.07; p.chroma += f.drop * 2.2; }
+  }
+  /** Called before the world draws, while the previous frame is still in the scene buffer to cut away from. */
+  arcCut(f, t, seeked) {
+    if (!seeked && f.playing && this.prevArcT != null && t > this.prevArcT && t - this.prevArcT < 0.5) {
+      for (const d of this.features.drops) if (d.t > this.prevArcT && d.t <= t) { this.cut(d.chorus ? 7 : 6, 0.36); this.flash(0.25 + d.s * 0.3, [1, 1, 1]); }
+    }
+    this.prevArcT = t;
   }
 
   /**

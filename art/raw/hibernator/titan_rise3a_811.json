@@ -1,0 +1,22 @@
+{
+ "id": "hibernator/titan_rise3a_811",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "the giant dinosaur skeleton wakes up from sleep: it slowly lifts its huge skull off the ground, plants its two feet and heaves its heavy body up onto its bent hind legs, the long tail still drags on the ground, heavy and slow, side view facing right, staying on the same spot",
+ "first_frame": "art/raw/hibernator/_ref/titan_sleep.png",
+ "no_background": true,
+ "seed": 811,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": {
+   "@img": "art/raw/hibernator/_ref/titan_rise_mid.png"
+  }
+ },
+ "images": 9,
+ "seconds": 38,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 8,
+  "cost_if_paid": 0.0158933404551612
+ }
+}

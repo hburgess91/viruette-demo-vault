@@ -1,0 +1,22 @@
+{
+ "id": "hibernator/vulture_flap_701",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "the two-headed vulture stays perched on the wooden post and slowly beats its wings once: it unfolds both big dark wings, raises them high and wide above its two heads, then lowers them and folds them back against its body, the two bald heads bob slightly, the feet and the wooden post stay perfectly still, the animation ends in exactly the starting pose, seamless loop",
+ "first_frame": "art/final/hibernator/sprites/vulture_00.png",
+ "no_background": true,
+ "seed": 701,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": {
+   "@img": "art/final/hibernator/sprites/vulture_00.png"
+  }
+ },
+ "images": 9,
+ "seconds": 41,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.014977825694613986
+ }
+}

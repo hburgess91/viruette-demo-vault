@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim16_patron_smoke_a_2",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "He slowly raises the hand holding the cigarette from down by his hip up to his mouth, takes a drag, then slowly lowers the hand back down to his hip. Only the arm with the cigarette moves; his other hand stays in his pocket. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+ "first_frame": "art/raw/wretched/key_patron_smoke_a_rest.png",
+ "no_background": true,
+ "seed": 822,
+ "extra": {
+  "frame_count": 16,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 17,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.020972752114137013
+ }
+}

@@ -63,6 +63,7 @@ class Suffocate {
     const s = f.section;
     if (s.kind === 'outro' || f.t < this.wakeT + 1) return 'corridor';
     const idx = this.mains.indexOf(s), bars = f.barI - s.bar0;
+    if (s.chorus) return ['corridor', 'fanroom', 'corridor', 'monitors'][Math.floor(bars / 2) % 4];      // the chorus cannot stay in one room
     let plan = ORDER[Math.max(0, idx) % ORDER.length];
     // long sections break into phrases: 6 bars of one place, 2 of another, sooner as the song goes on
     if (idx === 0) plan = 'corridor';
@@ -72,7 +73,7 @@ class Suffocate {
   }
   update(f) {
     const next = this.shotAt(f);
-    if (next !== this.shot) { if (f.playing && this.prevT != null && Math.abs(f.t - this.prevT) < 0.3) this.c.cut(hash(f.barI, 3) < 0.5 ? 2 : 1, 0.18); this.shot = next; }
+    if (next !== this.shot) { if (f.playing && this.prevT != null && Math.abs(f.t - this.prevT) < 0.3) this.c.cut(hash(f.barI, 3) < 0.5 ? 7 : 5, 0.2); this.shot = next; }
     this.prevT = f.t;
   }
   onSeek() { this.prevT = null; }
@@ -80,14 +81,16 @@ class Suffocate {
   // disorientation grows with the song; D drives almost everything
   params(f) {
     const F = this.c.features, D = smooth(0.12, 0.88, f.progress), slowBass = F.avg('bass', f.t, 0.3);
-    const breath = Math.sin(f.bar * Math.PI * 0.5) * 0.5 + 0.5;            // two-bar lungs
+    const ch = f.chorus;
+    // two-bar lungs; in the chorus they hyperventilate, a gasp on every beat laid over the slow breath
+    const breath = clamp(Math.sin(f.bar * Math.PI * 0.5) * 0.5 + 0.5 + ch * (f.pulse - 0.4) * 0.6, -0.2, 1.2);
     const squeeze = 1 - D * 0.3;
     return {
-      D, breath,
-      half: [(0.62 * squeeze) * (1 + (breath - 0.5) * (0.1 + D * 0.3) + slowBass * 0.06), 0.5 * (1 - (breath - 0.5) * (0.06 + D * 0.2))],
-      twist: Math.sin(f.bar * 0.37) * D * D * 0.16, bend: Math.sin(f.bar * 0.23 + 1) * (0.3 + D * 2.4),
+      D, breath, ch, z: f.beat * (0.55 + D * 0.35) + f.chorusBeats * 0.65,
+      half: [(0.62 * squeeze) * (1 + (breath - 0.5) * (0.1 + D * 0.3 + ch * 0.12) + slowBass * 0.06), 0.5 * (1 - (breath - 0.5) * (0.06 + D * 0.2 + ch * 0.08))],
+      twist: Math.sin(f.bar * 0.37) * (D * D * 0.16 + ch * 0.07), bend: Math.sin(f.bar * 0.23 + 1) * (0.3 + D * 2.4),
       roll: Math.sin(f.bar * 0.19) * D * 0.25 + (f.snare > 0.6 ? (f.snareN % 2 ? 1 : -1) * 0.03 * D : 0),
-      green: smooth(0.45, 0.9, f.progress) * (0.5 + 0.5 * Math.sin(f.bar * 0.5)),
+      green: Math.max(smooth(0.45, 0.9, f.progress) * (0.5 + 0.5 * Math.sin(f.bar * 0.5)), ch * (f.barI % 2 ? 0.95 : 0.15)),     // chorus: every other bar the tubes go toxic
     };
   }
   // where a point (x, y in corridor units, depth d) lands on screen — the inverse of the shader's ray warp
@@ -101,7 +104,7 @@ class Suffocate {
     const c = this.c, T = c.assets.tex, K = this.K;
     c.g.pass(this.prog, target, {
       u_wall: T.wall, u_wall2: T.wall2, u_floor: T.floor, u_ceil: T.ceil, u_res: [target.w, target.h], u_half: p.half,
-      u_z: f.beat * (0.55 + p.D * 0.35) + zOff, u_twist: p.twist, u_bend: p.bend, u_roll: p.roll, u_light: light, u_flick: c.settings.reduceFlash ? 0 : Math.floor(f.hatN / 2), u_seed: (c.seed % 97) * 0.13,
+      u_z: p.z + zOff, u_twist: p.twist, u_bend: p.bend, u_roll: p.roll, u_light: light, u_flick: c.settings.reduceFlash ? 0 : Math.floor(f.hatN / 2), u_seed: (c.seed % 97) * 0.13,
       u_green: p.green, u_fog: mixRgb(K.soot, K.wine2, 0.5 + 0.5 * p.breath), u_tube: K.white, u_toxic: K.toxic,
     });
   }
@@ -135,9 +138,15 @@ class Suffocate {
         else if (name === 'figure_a' && sp.has('breather')) sp.morph('breather', f.beat / 4, fx, fy, o);
         else sp.draw(name, fx, fy, o);
       }
+      // chorus: it is not alone any more. Others come down the corridor behind it, in step, and never arrive
+      if (p.ch > 0.3 && sp.has('strider') && waking >= 1) for (let k = 0; k < 3; k++) {
+        const d = 2.2 + k * 1.5 - ((((f.bar + k * 0.5) % 2) + 2) % 2) * 0.45, side = (k % 2 ? -1 : 1) * (0.28 + k * 0.1);
+        const [sx, sy] = this.project(p, side * p.half[0], p.half[1], d), nd = clamp(light * Math.exp(-d * 0.1) * 1.3, 0, 1) * p.ch;
+        sp.loop('strider', f.beat / 2 + k * 0.33, sx, sy, { s: (1.24 * p.half[1] * H) / d / 96, snap: false, tint: [nd, nd, nd], flipX: k % 2 === 1 });
+      }
       // pipes along the floor vent steam as they go by; a tube shorts out on the snare
       if (sp.has('steam')) for (let k = 0; k < 2; k++) {
-        const d = 4.2 - ((f.beat * (0.55 + D * 0.35) * 2 + k * 2.3 + 0.9) % 4.2); if (d < 0.45) continue;
+        const d = 4.2 - ((p.z * 2 + k * 2.3 + 0.9) % 4.2); if (d < 0.45) continue;
         const side = k ? -1 : 1, [x, y] = this.project(p, side * p.half[0] * 0.8, p.half[1] * 0.98, d);
         sp.morph('steam', t * 1.1 + k * 0.5, x, y, { s: Math.min(3, 1.5 / d), snap: false, a: clamp(0.7 - d * 0.1) * (0.4 + light * 0.6) });
       }
@@ -163,7 +172,9 @@ class Suffocate {
     // ---- grade: colder and greener, then wrong ----
     const P = c.pal;
     post.palOut = P.map((col, i) => (i >= 7 && i <= 12 ? mixRgb(col, P[Math.min(16, 13 + Math.floor((i - 7) * 0.7))], p.green * 0.6) : col));
-    post.zoom = 1 + f.kick * 0.02 + p.breath * D * 0.05;
+    post.zoom = 1 + f.kick * (0.02 + p.ch * 0.015) + p.breath * (D * 0.05 + p.ch * 0.03);
+    // chorus: the whole place flushes red with the pulse (a slow swell, not a strobe; off entirely with reduced flashing)
+    if (p.ch > 0.02 && !c.settings.reduceFlash) post.tint = [1, 0.42, 0.45, p.ch * f.pulse * 0.4];
     post.roll = this.shot === 'corridor' ? 0 : p.roll * 0.3;
     post.chroma = D * 1.2 + f.snare * D * 1.6;
     post.glitch = [D > 0.3 && f.snare > 0.55 ? 0.1 + D * 0.3 : (hash(Math.floor(t * 8), 5) < D * 0.12 ? 0.25 : 0), Math.floor(t * 12), 4 + Math.floor(hash(f.snareN, 2) * 10)];

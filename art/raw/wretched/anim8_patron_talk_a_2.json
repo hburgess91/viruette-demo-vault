@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim8_patron_talk_a_2",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "She is talking to someone in front of her: her raised hand turns and lifts a little in a small gesture, her head bobbing slightly as she speaks. The other hand holds the glass perfectly still. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+ "first_frame": "art/raw/wretched/key_patron_talk_a_rest.png",
+ "no_background": true,
+ "seed": 842,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 9,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.01550515024529563
+ }
+}

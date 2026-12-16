@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim16_dancer_e_1",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Sharp robotic disco pops in place: with her hands on her hips she pops one shoulder up, then the other, on the beat; her elbows jerk forward and back; her head snaps to the left, then to the right; her hips shift sharply side to side. Stiff, angular, mechanical, like a mannequin or wind-up robot. The feet stay planted on exactly the same spot. Near-black silhouette, same character.",
+ "first_frame": "art/raw/wretched/first_dancer_e.png",
+ "no_background": true,
+ "seed": 381,
+ "extra": {
+  "frame_count": 16,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 17,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.019425190130869546
+ }
+}

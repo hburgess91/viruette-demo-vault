@@ -1,0 +1,22 @@
+{
+ "id": "hibernator/jackalope_run_731",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "the jackalope runs at full gallop to the right, in place like on a treadmill: hind legs kick back and stretch out, the body stretches, then the legs gather under the body and push off again, long ears and antlers bounce, one complete gallop cycle, seamless looping run cycle, exact side view",
+ "first_frame": "art/raw/hibernator/jackalope_721.14.png",
+ "no_background": true,
+ "seed": 731,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": {
+   "@img": "art/raw/hibernator/jackalope_721.14.png"
+  }
+ },
+ "images": 9,
+ "seconds": 52,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.01807694466246499
+ }
+}

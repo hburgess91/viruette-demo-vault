@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim8_patron_smoke_b_1",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "He turns his head slightly and brings the cigarette to his lips for a short drag. Only the forearm with the cigarette and the head move. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+ "first_frame": "art/raw/wretched/key_patron_smoke_b_rest.png",
+ "no_background": true,
+ "seed": 831,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 9,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.01579844703939226
+ }
+}

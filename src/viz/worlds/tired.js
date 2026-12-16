@@ -47,7 +47,7 @@ class Tired {
 
   draw(f) {
     const c = this.c, post = c.post, P = c.pal, feat = c.features;
-    const mid = feat.avg('mid', f.t, 1.5), lvl = f.section.level, chorus = smooth(0.9, 0.97, lvl) * smooth(0, 3, f.sectionAge);
+    const mid = feat.avg('mid', f.t, 1.5), chorus = f.chorus;
     this.chorus = chorus; this.midSlow = mid;
     // soft psychedelic colour drift: the whole palette leans toward pink in the big sections
     const drift = Math.sin(f.bar * 0.39) * 5 - chorus * 7 + (mid - 0.6) * 6;      // a few degrees only: turquoise and pink must stay themselves
@@ -66,8 +66,8 @@ class Tired {
     // stars: twinkle on the hats, thin out near the horizon glow
     for (const s of this.stars) {
       const y = s.y * horizon * 0.85, tw = 0.35 + 0.65 * tri(f.t * (0.2 + s.tw * 0.5) + s.tw * 9) + f.hat * 0.5;
-      const x = (s.x - f.beat * 0.25 + 2160) % 216;
-      g.rect(Math.round(x), Math.round(y), 1, 1, s.big ? K.white : K.pale, clamp(tw) * (1 - s.y * 0.6));
+      const x = (((s.x - (f.beat + f.chorusBeats * 5) * 0.25 * (0.5 + s.tw)) % 216) + 216) % 216;
+      g.rect(Math.round(x), Math.round(y), 1 + Math.round(ch * (2 + s.tw * 7)), 1, s.big ? K.white : K.pale, clamp(tw) * (1 - s.y * 0.6));   // in the choruses the sky streaks past
       if (s.big && f.hat > 0.5) { g.rect(Math.round(x) - 1, Math.round(y), 3, 1, K.pale, 0.5); g.rect(Math.round(x), Math.round(y) - 1, 1, 3, K.pale, 0.5); }
     }
     // aurora ribbons breathe with the synth pads in the big sections
@@ -88,7 +88,7 @@ class Tired {
     // clouds slide one way, slowly
     for (let i = 0; i < 3; i++) { const x = ((i * 130 - f.beat * (1.2 + i * 0.5) + c.seed % 200) % 420 + 420) % 420 - 130; sp.draw(i % 2 ? 'cloud_a' : 'cloud_b', x, horizon * (0.42 + i * 0.13), { ax: 0, ay: 0.5, a: 0.8 }); }
     // comets answer the big hits
-    if (f.impact > 0.25 || (this.chorus > 0.5 && f.beatInBar === 0 && f.barI % 4 === 0)) {
+    if (f.impact > 0.25 || (this.chorus > 0.5 && f.beatInBar === 0 && f.barI % 2 === 0)) {
       const age = f.impact > 0.25 ? f.impactAge : f.beatPhase * f.beatDur, k = age / 1.1;
       if (k < 1) sp.draw('comet', 216 - k * 260, horizon * 0.1 + k * 70, { ax: 0, ay: 0.5, a: 1 - k });
     }
@@ -104,6 +104,28 @@ class Tired {
       const p = f.sectionP, x = 216 + 110 - p * (216 + 300), y = horizon * 0.25 + Math.sin(f.bar * 0.4) * 6;
       glow(g, this.glowT, x, y, 70, K.turq, 0.12 + f.bass * 0.1);
       sp.morph('whale', f.beat / 8, x, y, { ay: 0.5, a: 0.92 });
+    }
+  }
+
+  /** Choruses: a shell goes up over the skyline on every bar line (every half bar in the last chorus) and falls as embers. */
+  fireworks(f, horizon) {
+    const c = this.c, g = c.g, K = this.K, ch = this.chorus; if (ch < 0.05) return;
+    const per = f.finale > 0.5 ? 2 : 4, cols = [K.pink, K.turq, K.white, K.rose, K.mint];
+    for (let back = 0; back < 2; back++) {
+      const n = Math.floor(f.beat / per) - back, age = (f.beat - n * per) * f.beatDur, life = 1.7; if (age > life || n < 0) continue;
+      const cx = 24 + hash(n, c.seed, 3) * 168, cy = 34 + hash(n, 9) * 84, col = cols[Math.floor(hash(n, 5) * cols.length)];
+      const R = (28 + hash(n, 7) * 22) * (1 - Math.exp(-age * 4.2)), fade = clamp(1 - age / life), rays = 26;
+      if (age < 0.3) glow(g, this.glowT, cx, cy, 60, K.white, (1 - age / 0.3) * 0.5 * ch);
+      glow(g, this.glowT, cx, cy, R * 2, col, fade * 0.34 * ch);
+      for (let i = 0; i < rays; i++) {
+        const a = (i / rays) * Math.PI * 2 + hash(n, i) * 0.3, rr = R * (0.6 + hash(i, n, 2) * 0.4), droop = age * age * 10;
+        // each ember drags a short tail back towards the burst
+        for (let q = 0; q < 4; q++) {
+          const kq = 1 - q * 0.14, x = cx + Math.cos(a) * rr * kq, y = cy + Math.sin(a) * rr * kq * 0.92 + droop * kq;
+          const big = q < 2 && age < 1.1 ? 2 : 1;
+          g.rect(Math.round(x), Math.round(y), big, big, q === 0 && i % 3 === 0 ? K.white : col, clamp(fade * 1.7) * ch * (1 - q * 0.22) * (0.65 + 0.35 * tri(age * 7 + i * 0.37)));
+        }
+      }
     }
   }
 
@@ -123,14 +145,16 @@ class Tired {
   drive(f) {
     const c = this.c, g = c.g, { W, H } = c, K = this.K, T = c.assets.tex, sp = c.sp;
     const horizon = Math.round(H * 0.56), water0 = horizon + 18, road = H - 84;
-    const dist = f.beat * PX_PER_BEAT;
+    const ch = this.chorus, barD = f.bar + f.chorusBeats / 4;       // the road runs at double speed through the choruses
+    const dist = barD * 4 * PX_PER_BEAT;
     this.sky(f, horizon); this.heavens(f, horizon, this.moonX);
     // city, far to near
     const cityY = water0 - T.city.h + 2, farY = cityY - 42;          // the far skyline shows through the gaps between rooftops
     mirrorStrip(g, T.far, dist * 0.12, farY, W, { tint: mixRgb([1, 1, 1], K.lav, 0.25) });
+    this.fireworks(f, horizon);                                   // behind the near rooftops, over the far towers
     mirrorStrip(g, T.city, dist * 0.34, cityY, W);
     // window lights and signs breathe: a soft pulse laid over the city on the snare
-    g.rect(0, cityY + 40, W, T.city.h - 40, K.pink, f.snare * 0.07 + this.chorus * 0.03, 1);
+    g.rect(0, cityY + 40, W, T.city.h - 40, K.pink, f.snare * (0.07 + ch * 0.08) + ch * (0.03 + f.pulse * 0.07), 1);
     // the sea: flat colour, then the city upside down, then glitter
     g.rect(0, water0, W, road - water0 + 20, K.deep, 1);
     const amp = 1 + this.midSlow * 3 + f.mid * 2.5, phase = f.t * 1.7;
@@ -146,11 +170,17 @@ class Tired {
     // lane markings slide under the wheels; the headlamp throws a pool ahead of the bike
     const rx = 78 + Math.sin(f.bar * 0.8) * 10;
     for (let x = -(((dist * 0.92) % 46) + 46) % 46; x < W; x += 46) g.rect(Math.round(x), road + 46, 16, 1, K.lav, 0.3);
-    glow(g, this.glowT, rx + 58, road + 36, 30, K.pale, 0.12 + f.kick * 0.06);
+    glow(g, this.glowT, rx + 58, road + 36, 30 + ch * 14, K.pale, 0.12 + f.kick * 0.06 + ch * 0.1);
+    // choruses: the bike leaves a ribbon of neon hanging in the air behind it
+    if (ch > 0.02) for (let i = 0; i < 18; i++) {
+      const k = 1 - i / 18, x = Math.round(rx - 14 - i * 6), y = road + 9 + bob + Math.round(Math.sin(f.beat * Math.PI / 2 - i * 0.5) * (i * 0.3));
+      g.rect(x, y, 6, 3, K.pink, ch * k); g.rect(x, y + 1, 6, 1, i < 6 ? K.white : K.blush, ch * k * k); g.rect(x, y + 4, 6, 1, K.turq, ch * k * 0.8);
+    }
+    if (ch > 0.02) glow(g, this.glowT, rx - 16, road + 10 + bob, 16, K.pink, ch * (0.3 + f.pulse * 0.2));
     sp.loop('rider', f.beat / 2, rx, road + 40 + bob, {});
     mirrorStrip(g, T.rail, dist * 1.0, H - T.rail.h, W);
     // one lamp per bar crosses the centre of the screen exactly on the downbeat
-    const spacing = PX_PER_BEAT * 4 * 2.2, off = ((f.bar % 1) * spacing);
+    const spacing = PX_PER_BEAT * 4 * 2.2, off = ((barD % 1) * spacing);
     for (let k = -1; k <= 1; k++) {
       const lx = Math.round(W / 2 - off + k * spacing);
       if (lx < -40 || lx > W + 40) continue;
@@ -161,12 +191,12 @@ class Tired {
     }
     // palms and signs on a seeded rhythm between the lamps
     for (let k = -1; k <= 2; k++) {
-      const idx = Math.floor(f.bar / 2) + k, hsh = hash(c.seed, idx, 4), x = Math.round(W / 2 + ((idx * 2 - f.bar) * spacing) * 0.7 + 60);
+      const idx = Math.floor(barD / 2) + k, hsh = hash(c.seed, idx, 4), x = Math.round(W / 2 + ((idx * 2 - barD) * spacing) * 0.7 + 60);
       if (x < -70 || x > W + 70) continue;
       if (hsh < 0.5) { if (sp.has('palmsway')) sp.loop('palmsway', f.beat / 4 + hsh * 7, x, H - 30, {}); else sp.draw('palm', x, H - 30, {}); }
       else { const n = ['sign_a', 'sign_b', 'sign_c'][Math.floor(hsh * 6) % 3]; const dead = hash(idx, f.hatN) < 0.12; sp.draw(n, x, H - 60, { tint: dead ? K.blue : [1, 1, 1] }); if (!dead) glow(g, this.glowT, x, H - 96, 30, K.pink, 0.16 + f.snare * 0.2); }
     }
-    c.post.zoom = 1 + f.kick * 0.008;
+    c.post.zoom = 1 + f.kick * (0.008 + ch * 0.014);
   }
 
   vista(f) {

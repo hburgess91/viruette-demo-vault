@@ -1,0 +1,19 @@
+{
+ "id": "wretched/anim16_patron_drink_b_2",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "She slowly raises the beer bottle to her lips, tilts her head back and drinks from the bottle, then slowly lowers the bottle back to chest height. Only the arm holding the bottle and her head move. Slow, understated, cool and bored. Everything else stays completely still: the body, clothes, legs and feet stay planted on exactly the same pixels. Faceless near-black silhouette with a thin rim light, same character.",
+ "first_frame": "art/raw/wretched/key_patron_drink_b_rest.png",
+ "no_background": true,
+ "seed": 812,
+ "extra": {
+  "frame_count": 16,
+  "last_frame": "(base64 omitted)"
+ },
+ "images": 17,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.021039741714795432
+ }
+}

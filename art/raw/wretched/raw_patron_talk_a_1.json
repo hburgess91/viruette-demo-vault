@@ -1,0 +1,15 @@
+{
+ "id": "wretched/raw_patron_talk_a_1",
+ "prompt": "A woman with a high ponytail in a short waist-length fur jacket and wide flared trousers, standing still, seen exactly in profile facing right, talking: one hand raised in front of her chest with an open palm gesturing, the other hand holding a drink glass low at her waist. Cold War Berlin nightclub, 1977, cool. Full body, side view, standing still on the ground, realistic adult proportions, tall and slim, small head, long legs, near-black silhouette figure with only a thin crimson and orange rim light along one edge, no face details. Retro 16-bit Amiga game sprite, crisp hard-edged pixel art, no outline, no anti-aliasing, whole figure inside the frame with margin.",
+ "w": 64,
+ "h": 64,
+ "palette": "wretched",
+ "no_background": true,
+ "seed": 741,
+ "style": "art/raw/wretched/raw_dancer_a.1.png",
+ "images": 16,
+ "usage": {
+  "type": "generations",
+  "generations": 10.0
+ }
+}

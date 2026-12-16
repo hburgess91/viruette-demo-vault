@@ -1,7 +1,7 @@
 // HIBERNATOR — a desert road trip in pseudo-3D. The road plane is drawn in a shader, the
 // roadside is OutRun-style scaled billboards, and on the horizon a colossal skeleton sleeps
 // through the verses, wakes in the breakdown and walks with you for the rest of the song.
-import { clamp, smooth, hash, step, easeInOut, TAU, glowTex, glow, mirrorStrip, gradientTex, mixRgb } from '../kit.js';
+import { clamp, smooth, hash, step, easeInOut, TAU, glowTex, glow, coneTex, beam, mirrorStrip, gradientTex, mixRgb } from '../kit.js';
 
 const FS_ROAD = `#version 300 es
 precision highp float;
@@ -45,7 +45,7 @@ class Hibernator {
     this.K = { char: P[0], umber: P[1], brown: P[2], rust2: P[3], rust: P[4], clay: P[5], ochre: P[6], sand: P[7], bone: P[8], rose2: P[9], rose: P[10], blush: P[11], petrol: P[12], teal2: P[13], teal: P[14], sea: P[15], acid2: P[16], acid: P[17] };
     const K = this.K;
     this.prog = g.program('hib-road', FS_ROAD);
-    this.glowT = glowTex(g, 64, 1.4);
+    this.glowT = glowTex(g, 64, 1.4); this.coneT = coneTex(g, 64, 128);
     this.skyDay = gradientTex(g, [[0, K.teal2], [0.35, K.teal], [0.62, K.rose], [0.85, K.blush], [1, K.sand]]);
     this.skyHot = gradientTex(g, [[0, K.rust2], [0.4, K.clay], [0.7, K.ochre], [1, K.bone]]);
     const F = ctx.features, r = ctx.rand;
@@ -70,26 +70,32 @@ class Hibernator {
     // ---- story state ----
     const waking = t >= this.wake.t0 && t < this.wake.t1, awake = t >= this.wake.t1;
     const night = smooth(this.wake.t0 - 0.2, this.wake.t0 + 2.5, t) * (1 - smooth(this.wake.t1 - 0.6, this.wake.t1 + 0.15, t));
-    const finale = f.section === this.lastMain && awake ? smooth(0, 4, f.sectionAge) : 0;
-    const hot = clamp(smooth(0.8, 0.95, lvl) * (1 - night));
+    const ch = f.chorus * (1 - night), big = ch > 0.5;            // the choruses: foot down, sky on fire
+    const finale = (f.section === this.lastMain || f.finale > 0) && awake ? Math.max(f.finale, smooth(0, 4, f.sectionAge)) : 0;
+    const hot = clamp(Math.max(ch, smooth(0.8, 0.95, lvl) * 0.5) * (1 - night));
     // ---- elastic camera: the whole frame leans and bounces with the rhythm section ----
-    const sway = Math.sin(f.bar * Math.PI) * (0.16 + lvl * 0.12);
-    const speedK = waking ? 0.25 : 1, dist = this.distAt(f.beat);
-    const bounce = kick * 3 * speedK;
+    const sway = Math.sin(f.bar * Math.PI) * (0.16 + lvl * 0.12 + ch * 0.1);
+    const speedK = waking ? 0.25 : 1, dist = this.distAt(f.beat) + f.chorusBeats * 0.7 * SPEED;   // 70% faster through the choruses
+    const bounce = kick * (3 + ch * 3) * speedK;
     const horizon = Math.round(H * 0.5 + bounce * 0.6 - finale * 8);
     const curve = Math.sin(f.bar * 0.21 + c.seed % 7) * 0.0026 * (0.4 + lvl);
-    post.zoom = 1 + groove * 0.012 + kick * 0.02 * speedK;
-    post.roll = Math.sin(f.bar * Math.PI) * 0.012 * lvl + (f.snare > 0.6 ? (f.snareN % 2 ? 0.012 : -0.012) : 0);
+    post.zoom = 1 + groove * 0.012 + kick * (0.02 + ch * 0.016) * speedK;
+    post.roll = Math.sin(f.bar * Math.PI) * (0.012 + ch * 0.014) * lvl + (f.snare > 0.6 ? (f.snareN % 2 ? 0.012 : -0.012) : 0);
     post.haze = [1.2 + lvl * 2.2 + hot * 1.5, (horizon - 46) / H, (horizon + 30) / H, t * 1.9];
     post.dither = 0.09;
     if (night > 0.01) post.palOut = c.pal.map((col, i) => mixRgb(col, this.nightPal[i], night));
-    else if (finale > 0) post.palOut = c.pal.map((col, i) => (i === 14 || i === 15 ? mixRgb(col, K.acid2, finale * (0.4 + 0.3 * f.pulse)) : col));
+    else if (finale > 0 || ch > 0.02) { const k = Math.max(finale * (0.4 + 0.3 * f.pulse), ch * 0.3 * f.pulse); post.palOut = c.pal.map((col, i) => (i === 14 || i === 15 ? mixRgb(col, K.acid2, k) : col)); }
 
     // ---- sky and sun ----
     g.sprite(this.skyDay, 0, 0, 1, this.skyDay.h, 0, 0, W, horizon + 2);
     if (hot > 0.01) g.sprite(this.skyHot, 0, 0, 1, this.skyHot.h, 0, 0, W, horizon + 2, { a: hot * 0.85 });
     const sunR = 44 + groove * 8 + finale * 16, sunX = W / 2 - sway * 30 - this.side * 26, sunY = horizon - 40 - Math.sin(Math.min(1, f.progress * 1.2) * Math.PI) * 60;
-    this.sun(sunX, sunY, sunR, f);
+    // choruses: the sun throws a wheel of rays that turns a notch on every beat
+    if (ch > 0.02) {
+      const turn = (Math.floor(f.beat) + 1 - (1 - Math.min(1, f.beatPhase * 3)) ** 3) * (TAU / 24), rays = 12;
+      for (let i = 0; i < rays; i++) beam(g, this.coneT, sunX, sunY, turn + (i / rays) * TAU, 300, 46, i % 2 ? K.bone : K.rose, ch * (0.1 + f.pulse * 0.1 + finale * 0.06));
+    }
+    this.sun(sunX, sunY, sunR + ch * 6, f);
     if (this.rare && awake) { this.sun(W - sunX + 30, sunY + 30, 22, f); if (sp.has('skull_rex')) sp.draw('skull_rex', W - sunX + 30, sunY + 44, { s: 0.3, tint: K.umber, solid: 1, snap: false }); }
     // ---- far mesas, and the Hibernator itself ----
     mirrorStrip(g, T.mesa, dist * 1.6 + sway * 40 + 400, horizon - T.mesa.h + 8, W);
@@ -98,11 +104,11 @@ class Hibernator {
       const a = t * (0.32 + i * 0.05) + i * 2.1, vx = sunX + Math.cos(a) * (38 + i * 16), vy = sunY - 26 - i * 9 + Math.sin(a) * (9 + i * 3);
       sp.loop('vulture_soar', f.beat / 2 + i * 0.3, vx, vy, { s: 0.5, ay: 0.5, snap: false, flipX: Math.sin(a) > 0, tint: K.umber, solid: 1 });
     }
-    this.titan(f, horizon, waking, awake, sway);
+    this.titan(f, horizon, waking, awake, sway, ch);
     // ---- the road ----
     g.pass(this.prog, c.scene(), {
       u_sand: T.sand, u_res: [W, H], u_horizon: horizon, u_k: K_PERSP, u_dist: dist, u_camx: sway, u_curve: curve,
-      u_cSand2: K.bone, u_cRoad: K.umber, u_cRoad2: K.brown, u_cLine: K.sand, u_cEdge: K.rust, u_cFog: mixRgb(K.blush, K.sand, 0.5),
+      u_cSand2: K.bone, u_cRoad: K.umber, u_cRoad2: K.brown, u_cLine: mixRgb(K.sand, K.acid, ch * f.pulse), u_cEdge: mixRgb(K.rust, K.rose, ch), u_cFog: mixRgb(mixRgb(K.blush, K.sand, 0.5), K.ochre, ch * 0.5),
     });
     // ---- roadside, far to near ----
     const first = Math.floor(dist / SEG);
@@ -111,14 +117,14 @@ class Hibernator {
       const d = K_PERSP / z, y = horizon + d, shade = clamp(1.25 - z / 36);
       const X = (wx) => W / 2 + (wx - sway - curve * z * z) * d;
       // ribcage arches over the road in the loud sections: you drive through the animal
-      if (lvl > 0.8 && s % 6 === 0 && hash(c.seed, s, 1) < 0.75 && sp.has('ribs_arch')) {
+      if ((big ? s % 3 === 0 : lvl > 0.8 && s % 6 === 0 && hash(c.seed, s, 1) < 0.5) && sp.has('ribs_arch')) {      // every third slot in a chorus: a tunnel of ribs
         const fr = sp.frame('ribs_arch'), sc = d * 4.6 / fr.h;
         sp.draw('ribs_arch', X(0), y + 2, { s: sc, sy: 1 + (awake ? kick * 0.05 : 0), snap: false, tint: [shade, shade, shade] });
         continue;
       }
       for (const sideK of [-1, 1]) {
         if (hash(c.seed, s, sideK + 5) < 0.3) continue;
-        const odd = hash(c.seed, s, sideK + 9) < 0.34 + lvl * 0.2, list = odd ? ODD : COMMON;
+        const odd = hash(c.seed, s, sideK + 9) < 0.3 + f.heat * 0.2 + ch * 0.25, list = odd ? ODD : COMMON;
         const [name, hu, minOff] = PROPS[list[Math.floor(hash(c.seed, s, sideK + 13) * list.length)]];
         const fr = sp.frame(name) || sp.frame(name + '_00'); if (!fr) continue;
         const wander = name === 'dustdevil' ? Math.sin(t * 0.9 + s) * 0.7 : 0;
@@ -132,11 +138,11 @@ class Hibernator {
       // every so often a tumbleweed bowls across the road, bouncing
       if (s % 5 === 2 && sp.has('tumble') && hash(c.seed, s, 41) < 0.7) {
         const cross = (((f.beat * 0.16 + hash(s, 6)) % 1) + 1) % 1, wx = (cross - 0.5) * 9 * (s % 2 ? 1 : -1), fr = sp.frame('tumble_00') || sp.frame('tumbleweed');
-        if (fr) sp.loop('tumble', (f.beat * 0.9 + hash(s, 7)) * (s % 2 ? 1 : -1), X(wx), y - Math.abs(Math.sin(f.beat * Math.PI * 0.9 + s)) * d * 0.35, { s: d * 0.8 / fr.h, snap: false, tint: [shade, shade, shade] });
+        if (fr) sp.loop('tumble', (f.beat * 0.9 + hash(s, 7)) * (s % 2 ? 1 : -1), X(wx), y + 4 * d * 0.8 / fr.h - Math.abs(Math.sin(f.beat * Math.PI * 0.9 + s)) * d * 0.35, { s: d * 0.8 / fr.h, snap: false, tint: [shade, shade, shade] });
       }
     }
     // a jackalope keeps pace with the car when the band is at full tilt
-    if (sp.has('jackalope') && lvl > 0.8 && !waking) {
+    if (sp.has('jackalope') && (big || lvl > 0.9) && !waking) {
       const z = 2.6 + Math.sin(f.bar * 0.45) * 0.9, d = K_PERSP / z, fr = sp.frame('jackalope_00'), jside = c.seed % 2 ? 1 : -1;
       const enter = smooth(0, 2.5, f.sectionAge) * smooth(0, 1.5, f.sectionLeft);
       if (fr && enter > 0.01) sp.loop('jackalope', f.beat, W / 2 + (jside * (1.05 + (1 - enter) * 3) - sway - curve * z * z) * d, horizon + d - Math.abs(Math.sin(f.beat * TAU)) * 2, { s: d * 0.9 / fr.h, snap: false, flipX: jside < 0 });
@@ -163,11 +169,13 @@ class Hibernator {
     }
   }
 
-  titan(f, horizon, waking, awake, sway) {
+  titan(f, horizon, waking, awake, sway, ch = 0) {
     const c = this.c, sp = c.sp, K = this.K, g = c.g, { W } = c; if (!sp.has('titan_sleep') && !sp.has('titan_walk')) return;
     const base = horizon + 36, side = this.side;
     // parallax: it sits far away and slides slowly as the road sways
-    const x = W / 2 + side * (46 - sway * 26) + (awake ? Math.sin(f.bar * 0.35) * 10 : 0);
+    // standing, it is taller than it was long: it shuffles in towards the road as it gets up so its head stays in the picture
+    const riseLen0 = Math.min((this.wake.t1 - this.wake.t0) * 0.6, f.beatDur * 8), stood = awake ? 1 : waking ? easeInOut(clamp((f.t - (this.wake.t1 - riseLen0)) / riseLen0)) : 0;
+    const x = W / 2 + side * (46 - stood * 30 - sway * 26) + (awake ? Math.sin(f.bar * 0.35) * 8 : 0);
     const o = { flipX: side < 0 };
     if (!waking && !awake) {
       sp.draw('titan_sleep', x, base, { ...o, tint: [0.86, 0.82, 0.86] });
@@ -188,11 +196,15 @@ class Hibernator {
       return;
     }
     sp.loop('titan_walk', f.beat / 2, x, base + Math.round(f.pulse * 2), o);   // a full stride every two beats: a footfall on each beat
-    glow(g, this.glowT, x + side * 34, base - 170, 12 + f.kick * 10, K.acid, 0.55 + f.snare * 0.4);
-    if (f.beatPhase < 0.12) g.rect(0, horizon + 10, W, 2, K.bone, 0.35 * (1 - f.beatPhase / 0.12), 1);   // dust line at each footfall
+    const ex = x + side * 34, ey = base - 170;
+    // choruses: its eye becomes a searchlight raking the desert in time
+    if (ch > 0.02) beam(g, this.coneT, ex, ey, -side * (0.5 + Math.sin(f.beat * Math.PI / 2) * 0.55), 260, 50, K.acid, ch * (0.22 + f.kick * 0.2));
+    glow(g, this.glowT, ex, ey, 12 + f.kick * 10 + ch * 6, K.acid, 0.55 + f.snare * 0.4);
+    // dust kicked up at each footfall: a low cloud that rolls out from the feet and thins
+    if (f.beatPhase < 0.5) { const k = f.beatPhase / 0.5; for (let i = 0; i < 14 + Math.round(ch * 14); i++) { const dx = (hash(i, f.beatI) - 0.5) * (60 + k * 120), dy = -hash(i, 3, f.beatI) * (4 + k * 16 * (1 + ch)); g.rect(Math.round(x + dx), Math.round(base - 2 + dy), 2, 1, i % 3 ? K.sand : K.bone, (1 - k) * 0.6); } }
   }
 
-  dispose() { const g = this.c.g; for (const t of [this.glowT, this.skyDay, this.skyHot]) g.freeTexture(t); }
+  dispose() { const g = this.c.g; for (const t of [this.glowT, this.coneT, this.skyDay, this.skyHot]) g.freeTexture(t); }
 }
 
 export default { id: 'hibernator', palette: 'hibernator', images: { mesa: 'strip_mesa.png', sand: 'tex_sand.png' }, repeat: ['sand'], create: (ctx) => new Hibernator(ctx) };

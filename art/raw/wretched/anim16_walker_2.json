@@ -1,0 +1,18 @@
+{
+ "id": "wretched/anim16_walker_2",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "Walking to the right in place, a steady looping walk cycle of two full steps with long even strides, legs scissoring, the long coat swaying, hands in pockets. Exact side view in profile, silhouette, the figure stays centred and does not travel, the animation ends in the starting pose.",
+ "first_frame": "art/raw/wretched/raw_walker2.1.png",
+ "no_background": true,
+ "seed": 332,
+ "extra": {
+  "frame_count": 16,
+  "last_frame": {
+   "type": "base64",
+   "base64": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAACWUlEQVR4nOVbO27CQBCdGSFHojAUKEKuUiQnyFE4DE3ukTrnSE4QiROEgjJCKAIKhCzERE5AcQyYn3dmdv0ag9drM2++u2PwJmpCnUFQczQ0H97rdDk7vs6//p2fpykGT0A/Sfh5MsmE3RmLo4ilSCBQwjBd7xU+w6HzLoBaQXCj5bJLMEgX6CcJvy1WcNf4M77Rag2D6bh4KUsQgYppcCvgIYQdA6yANNOfBZDWg+MoKhsOuw54Xy53SJBMfeoWMEsX51pEOAS83J/k/xwkAf0k4afPX/MvouACYjEApeqAbe1fhhwJGJwFDNP1OZeH6QLHTF8jEBLUHCTl/8VND83cL07AsMT/i2Yv7QYESrCgffUYoFX9iRLQP+D/VlIhafi/FfMXc4GW4eYLafr+CZbAQawFHtu3/LGYXuoKGMSGSCtq7t0H2JcNCsSwSxIIBDCYjvEaV8h6CN7HgFm6ONQGOzrXZdYgEMJDs/0jbFGYM4Rjrwm4y3WCtkJvj5oVIRlOgeF2huKcxk/oD/jfG+x1umevBzYW4twKCGoOgpqDwCg2sSGMtUB8YSUnEQcIBDZEwDDIWEMkPAJGq7XpOECu8/++fQBLIKva956Angfad0pAVdp3HQeoztp3WQhxlWt8lwURubhp9mMtNT+0SmHOfzlmEVovTqMrF7hgDpbMRZ/6Alwydqkg7EsM4JIxsTe/tAjgioRHHwlgAYHYt94gggcgo8J797o8Cv3Hp/IUSVAdyvK4WVCF9+LC52uJOKbZSrpGDagOeTdwBbSeBdD4/fxpjIAQvgGANNo4Ex0y1gAAAABJRU5ErkJggg==",
+   "format": "png"
+  }
+ },
+ "images": 17,
+ "seconds": 68
+}
