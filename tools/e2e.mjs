@@ -75,7 +75,7 @@ ok('collapse keeps playing', !(await state()).paused && (await P(() => document.
 // download = the original file, byte for byte
 const [dl] = await Promise.all([page.waitForEvent('download', { timeout: 30000 }), page.locator('#tracks li').nth(2).locator('.dl').tap()]);
 const file = await dl.path(); const sha = (p) => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
-ok('download name', /VIRUETTE - Hibernator \(v1\)\.mp3/.test(dl.suggestedFilename()), dl.suggestedFilename());
+ok('download name', /^VIRUETTE - Hibernator \(v\d+\)\.mp3$/.test(dl.suggestedFilename()), dl.suggestedFilename());
 ok('download is the original recording', sha(file) === sha(new URL('../vault/source/Hibernator.mp3', import.meta.url)));
 ok('playback survived the download', !(await state()).paused);
 // reload: stays unlocked on this device; lock forgets

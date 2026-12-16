@@ -35,6 +35,9 @@ function fitLanding() {
   const scale = Math.ceil(need * dpr - 0.001) / dpr;
   document.documentElement.style.setProperty('--land-w', `${384 * scale}px`);
   document.documentElement.classList.toggle('wide', w / h > 0.8);
+  // the lettering too: as large as fits, on whole device pixels
+  const room = Math.min(w - 56, 400, h * 0.5), ls = Math.max(1, Math.floor((room / 200) * dpr)) / dpr;
+  document.documentElement.style.setProperty('--logo-w', `${200 * ls}px`);
 }
 fitLanding(); window.addEventListener('resize', fitLanding);
 
