@@ -1,0 +1,15 @@
+name: Publish media
+# New recordings were pushed: ask the main branch to rebuild the site with them.
+on:
+  push:
+    branches: [media]
+permissions:
+  actions: write
+  contents: read
+jobs:
+  kick:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
