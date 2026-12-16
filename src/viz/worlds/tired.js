@@ -25,6 +25,8 @@ class Tired {
     this.z = Object.assign({ moon: { x: 283, y: 100, r: 60 }, planet: [120, 30, 120, 90], sea: [200, 340, 184, 120], signs: [], road: [0, 480, 384, 208] }, (ctx.zones || {}).vista);
     const arr = (r) => (Array.isArray(r) ? r : [r.x, r.y, r.w, r.h]);       // zones may arrive as {x,y,w,h}
     for (const k of ['planet', 'sea', 'road']) this.z[k] = arr(this.z[k]); this.z.signs = this.z.signs.map(arr);
+    this.whale = r() < 0.3 || /rare|whale/.test(location.search);   // something enormous swims over the city in the last big section
+    this.lastBig = mains.filter((s) => s.level > 0.85).pop() || mains[mains.length - 1];
     this.shot = 'vista';
   }
 
@@ -94,7 +96,27 @@ class Tired {
     for (const d of this.drifters) {
       if (f.sectionI !== d.section % Math.max(1, f.sectionCount)) continue;
       const x = ((f.t * d.speed + d.phase) % 340) - 100, y = horizon * d.y + Math.sin(f.t * 0.6 + d.phase) * 6;
-      sp.anim('drifter', f.beat * 0.5, x, y, { ay: 0.5, a: 0.55 + f.mid * 0.3, tint: K.pale });
+      sp.morph('drifter', f.beat / 4 + d.phase, x, y, { ay: 0.5, a: 0.55 + f.mid * 0.3, tint: K.pale });
+    }
+    this.birds(f, horizon);
+    // rare: a whale crosses the sky, slowly, right over the skyline
+    if (this.whale && sp.has('whale') && f.section === this.lastBig) {
+      const p = f.sectionP, x = 216 + 110 - p * (216 + 300), y = horizon * 0.25 + Math.sin(f.bar * 0.4) * 6;
+      glow(g, this.glowT, x, y, 70, K.turq, 0.12 + f.bass * 0.1);
+      sp.morph('whale', f.beat / 8, x, y, { ay: 0.5, a: 0.92 });
+    }
+  }
+
+  /** A few gulls cross on their own schedule, flapping in time. */
+  birds(f, horizon, X = (x) => x, Y = (y) => y) {
+    const c = this.c, sp = c.sp; if (!sp.has('gull')) return;
+    const cyc = Math.floor(f.bar / 4), pp = ((f.bar / 4) % 1 + 1) % 1;
+    if (hash(c.seed, cyc, 31) > 0.55) return;
+    const dir = hash(cyc, 2, c.seed) < 0.5 ? 1 : -1, n = 3 + Math.floor(hash(cyc, 8) * 3), y0 = horizon * (0.22 + hash(cyc, 5) * 0.3);
+    for (let i = 0; i < n; i++) {
+      const lead = pp * (216 + 160) - 70 - i * 15, x = dir > 0 ? lead : 216 - lead;
+      const y = y0 + (i % 2 ? 1 : -1) * Math.ceil(i / 2) * 8 + Math.sin(f.beat * 0.7 + i * 1.3) * 3;
+      sp.loop('gull', f.beat + i * 0.23, X(x), Y(y), { ay: 0.5, flipX: dir < 0, a: 0.9 });
     }
   }
 
@@ -121,7 +143,11 @@ class Tired {
     // road: rider behind the rail, lamps in front, everything locked to the bar
     g.rect(0, road + 30, W, H - road, K.night, 1);
     const bob = Math.round(Math.sin(f.beat * Math.PI) * 1.2);
-    sp.anim('rider', f.beat * 4, 78 + Math.sin(f.bar * 0.8) * 10, road + 40 + bob, {});
+    // lane markings slide under the wheels; the headlamp throws a pool ahead of the bike
+    const rx = 78 + Math.sin(f.bar * 0.8) * 10;
+    for (let x = -(((dist * 0.92) % 46) + 46) % 46; x < W; x += 46) g.rect(Math.round(x), road + 46, 16, 1, K.lav, 0.3);
+    glow(g, this.glowT, rx + 58, road + 36, 30, K.pale, 0.12 + f.kick * 0.06);
+    sp.loop('rider', f.beat / 2, rx, road + 40 + bob, {});
     mirrorStrip(g, T.rail, dist * 1.0, H - T.rail.h, W);
     // one lamp per bar crosses the centre of the screen exactly on the downbeat
     const spacing = PX_PER_BEAT * 4 * 2.2, off = ((f.bar % 1) * spacing);
@@ -137,7 +163,7 @@ class Tired {
     for (let k = -1; k <= 2; k++) {
       const idx = Math.floor(f.bar / 2) + k, hsh = hash(c.seed, idx, 4), x = Math.round(W / 2 + ((idx * 2 - f.bar) * spacing) * 0.7 + 60);
       if (x < -70 || x > W + 70) continue;
-      if (hsh < 0.5) sp.draw('palm', x, H - 30, {});
+      if (hsh < 0.5) { if (sp.has('palmsway')) sp.loop('palmsway', f.beat / 4 + hsh * 7, x, H - 30, {}); else sp.draw('palm', x, H - 30, {}); }
       else { const n = ['sign_a', 'sign_b', 'sign_c'][Math.floor(hsh * 6) % 3]; const dead = hash(idx, f.hatN) < 0.12; sp.draw(n, x, H - 60, { tint: dead ? K.blue : [1, 1, 1] }); if (!dead) glow(g, this.glowT, x, H - 96, 30, K.pink, 0.16 + f.snare * 0.2); }
     }
     c.post.zoom = 1 + f.kick * 0.008;
@@ -156,6 +182,7 @@ class Tired {
     for (const [x, y, w, h] of z.signs) { const i = x + y; if (hash(i, f.hatN) < 0.1) g.rect(X(x), Y(y), w, h, K.deep, 0.7); else glow(g, this.glowT, X(x + w / 2), Y(y + h / 2), Math.max(w, h), i % 2 ? K.turq : K.pink, 0.12 + f.snare * 0.2); }
     for (const s of this.stars) if (s.big) g.rect(Math.round(X(s.x * 1.7)), Math.round(Y(s.y * 180)), 1, 1, K.white, clamp(tri(f.t * 0.4 + s.tw * 7) + f.hat));
     if (f.impact > 0.3 && f.impactAge < 1.1) c.sp.draw('comet', X(380 - f.impactAge * 240), Y(30 + f.impactAge * 60), { ax: 0, ay: 0.5, a: 1 - f.impactAge / 1.1 });
+    this.birds(f, 300, (x) => X(x + 90), Y);
   }
 
   dispose() { const g = this.c.g; g.freeTexture(this.glowT); g.freeTexture(this.skyA); g.freeTexture(this.skyB); }

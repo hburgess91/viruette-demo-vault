@@ -72,6 +72,8 @@ function enter(fresh) {
   $('#vault').hidden = false;
   $('#vault-rev').textContent = `${vault.tracks.length} RECORDINGS · REV ${vault.index.rev}`;
   screen('vault'); fitList();
+  // fetch the visualizer code now, quietly, while nothing else is going on
+  const idle = window.requestIdleCallback || ((fn) => setTimeout(fn, 600)); idle(() => loadEngine().catch(() => {}));
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitList);
   if (navigator.serviceWorker && navigator.serviceWorker.controller) navigator.serviceWorker.controller.postMessage({ type: 'media-keep', files: vault.mediaFiles() });
   if (fresh) toast('VAULT OPEN');
@@ -236,9 +238,13 @@ window.addEventListener('resize', () => { sizeCanvas(); fitHudName(); });
 window.addEventListener('orientationchange', () => setTimeout(sizeCanvas, 250));
 if (window.visualViewport) window.visualViewport.addEventListener('resize', sizeCanvas);
 
+// The visualizer code is fetched once, as soon as the list is up, and kept: nothing is loaded
+// song by song, so publishing a new version cannot break a page that is already open.
+let enginePromise = null;
+const loadEngine = () => (enginePromise ||= import('./viz/engine.js').catch((e) => { enginePromise = null; throw e; }));
 async function ensureViz() {
   if (viz) return viz;
-  const { Visualizer } = await import('./viz/engine.js');
+  const { Visualizer } = await loadEngine();
   sizeCanvas();
   viz = new Visualizer($('#viz'), settings);
   viz.getTime = () => player.time(); viz.isPlaying = () => player.playing; viz.getLive = () => player.live();
@@ -255,8 +261,20 @@ async function loadWorld() {
     if (ticket !== worldTicket) return;
     await v.setWorld(player.track.theme, player.features, player.seed);
     if (ticket === worldTicket && stageOpen) v.start();
-  } catch (e) { console.error(e); toast('VISUALS UNAVAILABLE ON THIS DEVICE'); }
+  } catch (e) {
+    console.error(e); window.__vizError = String((e && e.message) || e);
+    // the code file is gone: a newer version has been published since this page was opened
+    if (/import|module|fetch|load/i.test(window.__vizError) && !viz) return staleReload();
+    toast(`VISUALS UNAVAILABLE — ${window.__vizError.slice(0, 60).toUpperCase()}`, 6000);
+  }
 }
+let reloading = false;
+function staleReload() {
+  if (reloading || navigator.onLine === false) return toast('VISUALS NEED A CONNECTION THE FIRST TIME');
+  reloading = true; toast('NEW VERSION — RELOADING', 4000);
+  setTimeout(() => location.reload(), 1300);
+}
+window.addEventListener('vite:preloadError', (e) => { e.preventDefault(); });
 function openStage(fromEl) {
   if (stageOpen) return;
   const st = $('#stage'); stageOpen = true;

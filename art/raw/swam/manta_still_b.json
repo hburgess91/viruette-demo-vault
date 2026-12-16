@@ -1,0 +1,11 @@
+{
+ "id": "swam/manta_still_b",
+ "prompt": "A manta ray swimming left underwater, three-quarter side view, wide wingspan with both wing tips lifted high at the top of a wing beat, pale underside hidden, washed-out blue-grey body, darker blue back markings, small bright seafoam green bioluminescent dots along the trailing edges of both wings, short head fins, long thin tail to the right. Single animal centred with empty margin around it, nothing cropped. Retro 16-bit PC-98 / Amiga game sprite, crisp hard-edged pixel art, no outline, dithered shading, limited palette, no anti-aliasing, not cute, not cartoon, realistic proportions, no bubbles, no text.",
+ "w": 128,
+ "h": 64,
+ "palette": "swam",
+ "no_background": true,
+ "seed": 612,
+ "images": 4,
+ "seconds": 68
+}

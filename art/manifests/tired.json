@@ -333,6 +333,168 @@
    "no_background": true,
    "seed": 183,
    "palette": "tired"
+  },
+  {
+   "id": "tired/whale_201",
+   "prompt": "A huge serene humpback whale swimming, strict side view profile facing left, long streamlined body filling the width of the frame, midnight blue and deep violet body, thin turquoise and soft pink rim light along its back, a few tiny bright star-like speckles scattered on its back, long pectoral fin hanging down, broad horizontal tail flukes at the right end. Whole whale visible inside the frame with empty margin around it, isolated, no water, no bubbles, no shadow, no outline, not cute, realistic proportions. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 160,
+   "h": 80,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 201,
+   "picked": true,
+   "note": "PICKED (image 0) as the whale still: straight body, level flukes, speckled back. Animated procedurally, see \"procedural\"."
+  },
+  {
+   "id": "tired/whale_202",
+   "prompt": "A huge serene humpback whale swimming, strict side view profile facing left, long streamlined body filling the width of the frame, midnight blue and deep violet body, thin turquoise and soft pink rim light along its back, a few tiny bright star-like speckles scattered on its back, long pectoral fin hanging down, broad horizontal tail flukes at the right end. Whole whale visible inside the frame with empty margin around it, isolated, no water, no bubbles, no shadow, no outline, not cute, realistic proportions. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 160,
+   "h": 80,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 202,
+   "picked": false,
+   "note": "alternates, not used"
+  },
+  {
+   "id": "tired/whale_203",
+   "prompt": "A huge serene humpback whale swimming, strict side view profile facing left, long streamlined body filling the width of the frame, midnight blue and deep violet body, thin turquoise and soft pink rim light along its back, a few tiny bright star-like speckles scattered on its back, long pectoral fin hanging down, broad horizontal tail flukes at the right end. Whole whale visible inside the frame with empty margin around it, isolated, no water, no bubbles, no shadow, no outline, not cute, realistic proportions. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+   "w": 160,
+   "h": 80,
+   "palette": "tired",
+   "no_background": true,
+   "seed": 203,
+   "picked": false,
+   "note": "alternates, not used"
+  },
+  {
+   "id": "tired/anim/drifter_16_131",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The sleeping figure keeps exactly the same horizontal pose and stays in place, floating weightless. Very slow gentle motion: the long hair sways like seaweed, the loose clothes ripple softly, the raised arms and the feet drift a little and return. Body rises and sinks very slightly. Calm, dreamlike, seamless loop that ends exactly where it began.",
+   "first_frame": "art/raw/tired/stills/drifter_still.png",
+   "no_background": true,
+   "seed": 131,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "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",
+     "format": "png"
+    }
+   },
+   "note": "16-frame AI loop: pose and proportions change (knees straighten, arms drop) - replaced by the procedural shear loop",
+   "picked": false
+  },
+  {
+   "id": "tired/anim/drifter_16_132",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The sleeping figure keeps exactly the same horizontal pose and stays in place, floating weightless. Very slow gentle motion: the long hair sways like seaweed, the loose clothes ripple softly, the raised arms and the feet drift a little and return. Body rises and sinks very slightly. Calm, dreamlike, seamless loop that ends exactly where it began.",
+   "first_frame": "art/raw/tired/stills/drifter_still.png",
+   "no_background": true,
+   "seed": 132,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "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",
+     "format": "png"
+    }
+   },
+   "note": "same problem as _131",
+   "picked": false
+  },
+  {
+   "id": "tired/anim/whale_16_211",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The huge whale swims slowly and serenely in place, staying centred in the frame facing left. Its tail flukes rise and fall in one slow smooth undulating stroke, the rear body flexes gently with the tail, the long pectoral fin sways slowly. The head barely moves. The body colours, speckles and size stay exactly the same. Slow, weightless, seamless loop.",
+   "first_frame": "art/raw/tired/whale_201.png",
+   "no_background": true,
+   "seed": 211,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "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",
+     "format": "png"
+    }
+   },
+   "note": "nice motion but the flukes change shape and the far pectoral fin appears/disappears; procedural loop used instead",
+   "picked": false
+  },
+  {
+   "id": "tired/anim/whale_16_212",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The huge whale swims slowly and serenely in place, staying centred in the frame facing left. Its tail flukes rise and fall in one slow smooth undulating stroke, the rear body flexes gently with the tail, the long pectoral fin sways slowly. The head barely moves. The body colours, speckles and size stay exactly the same. Slow, weightless, seamless loop.",
+   "first_frame": "art/raw/tired/whale_201.png",
+   "no_background": true,
+   "seed": 212,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAKAAAABQCAYAAACeXX40AAAIRklEQVR4nO2dX4gVVRjAZyKWZYlNRJZF1MREQmSJiIhayl7ELOQ+LBv4EPsoRmYiPoiESPiwbFBGEvWyiAiJDzfJWnzRwkKkfBCRWEz8hyyLiC2yXPahG9/Z+12++facmTMzZ+65O/P9YL1/Zu7MmTm/+c6fOXMMe/vWBILgi2e87VkQREDBNxIBBa+IgIJXREDBKyKg4BURUPCKCCh4RQQUvCICCl4RAQWviICCV0RAwSsioOAVEVDwiggoeEUEFLwiAgpeeTYoETM37zeL2O6ZFXfV6+iTF9qf8b2Jwc1rw7h04jYpBzbUgoXGI+Pvyki43J4J0Un2z41/jet/cOBQYWn5YeKY9vsXtzxvlBTS+s7pI0EwdUl97u1bHTTmH7aXd6OAeM5f3f5RMPf0jvqu/7n16v3c4+thKQTMEr1QPCrZQO+mYLYxHXm1Jcv6Ov6c+kb7/abh9yKfGy3xFhqP8KuukY/mB4hnOi/Xpidypdu7gHCgL9W/1y47v3F0yXcm2ZJY378+uDO3ePUCP9c/CaZO3Q2On61bpZP+Hn6758Mfg6uzF4I8zM7+sURAmvFxxXiRQBrg4v5i/JI6Zn7ugFuPLqgLKG/E7riAeILfn/k1uHVlMYL8N1Fvh3UkTSQCQEQoEj8+PNn+jNvQRSpYF4rCgWsLgSv4/vgxmCLmXKtYQ3759nS7KO+kjBgMID82rtpmXA+OY/aVnmChfjZ3mgoTkFe0D+z5Ur32/jadKFtSVLNZjtvlmQ6ZTfetA+Qsuu6IFwpC04lpRDFByL+Gn7SXQ93StZCQX7Sopenh5/rGvUlndVWnAsJBYGQ7OrYtOLxlT3sZz3Q4qK8/H8uV0TrBsgrx7u5dkUzn8PQniWwjOl8XxecS8DRNXz4faXjRSEmxlfT4w8vN8dfHjeeTCgjLH9w7B2+7Q0AsUiHanfz7TnB9xz7VsgNsMsCU4RQUwzZDk7YPdRdMI/3MvzehWw/TRtNJ950l7Sb4PiBCmiS0YUftK/UadzHTi6JrBFxx7LPm/NWb2noUF8YkAmKT8UmZaSMz33/cfrOmz/bimUtxUaWJ9vw8wHFcPLnY7UOBOvDFXUesSiHcPzScXHYVZRKwp3dVM22m0MxkLT/YXuxvs2Z+FjCdughZJP0OI6SOuACA0f+7/YuNwcOnxrW/n3t8Hd46rXtmErB/5VCTC2XDwMAbqdaHg9YJUTRZi+S8ojZiivY8kT4LvPRy0eXiSsAmRCx6ouDK4FFMJ1vaEwcnAUI/tLoAF5mb5cLRESecrZANR+Katsv3gemmpGkoNd7a5KTrJbeA8A8KB0UpvqcHnQQtgikmkbHTljdwbKR2JZ2JvPI0HAqYdKFhftH9pSn+u6IOyCVE8KBadYWIpPjZNgrBerid/pVD6iRRCU11tTSyuyKpDmtLr8WxZEF3/DTNsF9fEmZuBffURpoL9bPak590wHHwxgmVF6IhSphmO53ClYiujo+nJ67USSOhi0EILjuiVZ2QRy3dVWbq2mhVcCPrU/EQEJA2TOi6PNp2K/ycNKIjYZzvy7BNLk8TShnAVkJXUTC3gBgJATwIgBeRcUVmmrojZpptHTKObpfVIbaiKBFtbyC4iIKu7wW3oyEnjYj4nU19kRfZpnoUj7A8XTRyl4Awx29V/d5GxAf3znWdgNZFta57QHeLjC7j8JYjHV+nK35ohMb1aaswLrIuA0KH22p3tRUtoY/xgJEWtG1HrymS0rpinDw6+ZFlHP3CgrefKGLeuqD3AalUSFOnblyDJa7IRWiE00XNZRj1wg7uqz1Ads26ncaVsg5Q6AYBjVedqUi2aVUDvHjV3aHRtao5nRS0pxXJNa36bhiu364fIjQyZpGwGwXUFtNx9UOOqb6I2zDdX9V1B8XVDfN2/fRYRPGe2ojz218uoyI7B6WIgJFBD/Q+s+3QKSTSeNm+VQ0bgzpL3KAI2tFte3uM3wtPGulj2m5jaf9mt4nnnK4W0HYwhM24PYxiUHzERUKdiLqiPGl/NjSikbX0spVFwNgxinFSqEhVG2k/lwLYSphlwKxpDF7VpSulgJTfz9xo0oe/eZ1KMXXJqp8ryyhrts/KS1Y5AXX3OGnkmbl5Xz1sDRHORkKbARAiWjZKNTdMHCAa1uEGN69VkXDg2uLoGpt7nyJYMZR9dixV/IFg+AcSQoNiaG/NuphttZoLmfio6pRdwCXPtaKEPw2+HTzd/bL6DqJikoT8PrLghtILiEOGQEIUESSEiYJg7hnsEwQJoThOeDBdoqBjSi8gADMw8PlaQCiYDQGkm7hdj4holFCioHMqIeCbo1tCnVTY+Ni7ejgYnBxVd0s68RCTUDEBdVJhJGx1MIcwpUjfa5sjT+HppKUd3kJ+KiMgdKPAnHZUPnjFuh0snz96Qk0uGVcct1rRIqEjKiMgNkj4/CogIRnREa479Glw8MrBJRLSeVxaUVMkdEDZ74RoWbNuZ1Mz5VhIH7SC4njD5PySWRnofd4iZgqoGpWKgCb4BIwgFcz6dXusz9gwUf2JZFCDkI1KCqh7kIbX61DCiRP7Fovj7VsjxTGg7q6sHGpCxOxg8ktFJYtgBOShcyHvHakFY8eGdUVq8/jDy2qaYYh6umdLXM0UUDUqLSCtE1o8aB2RkFPU9GVlRwRMh5IQ0ImIkVGioT0iYMbnVGBMIfyXBlBPBBGxdex6+rKyIwI6mBMHZERgrKEMtbdHBHQDtIJD8ipYUslumAJA6US+lIiAgldEQMErIqDgFRFQ8IoIKHhFBBS8IgIKXhEBBa+IgIJXREDBKyKg4BURUPCKCCh4RQQUAp/8D1w4F6fA7oIuAAAAAElFTkSuQmCC",
+     "format": "png"
+    }
+   },
+   "note": "same class of problems as _211",
+   "picked": false
+  }
+ ],
+ "procedural": [
+  {
+   "anim": "rider",
+   "frames": 16,
+   "size": [
+    96,
+    64
+   ],
+   "script": "art/raw/tired/procedural/mk_rider.py",
+   "base": "art/raw/tired/procedural/orig/rider_00.png (the approved first frame)",
+   "note": "wheel discs rebuilt as an under-layer, rim glints + hub glow rotate 15deg/frame (3-fold pattern, repeats every 8 frames); sprung body rides 1px high on frames 5-12; pink scarf ribbon drawn as a travelling sine"
+  },
+  {
+   "anim": "drifter",
+   "frames": 16,
+   "size": [
+    96,
+    64
+   ],
+   "script": "art/raw/tired/procedural/mk_drifter.py",
+   "base": "art/raw/tired/procedural/orig/drifter_00.png (the approved first frame)",
+   "note": "hair and body layers moved by integer row/column shears only (no pixel is created or lost) + whole-figure bob 0,1,1,2,2,2,1,1,0,-1,-1,-2,-2,-2,-1,-1"
+  },
+  {
+   "anim": "palmsway",
+   "frames": 8,
+   "size": [
+    64,
+    128
+   ],
+   "script": "art/raw/tired/procedural/mk_palm.py",
+   "base": "art/final/tired/sprites/palm.png",
+   "note": "trunk rows y>=100 never move; crown offset 0,+1,+2,+1,0,-1,-2,-1; fronds sheared by rows/columns"
+  },
+  {
+   "anim": "gull",
+   "frames": 8,
+   "size": [
+    32,
+    24
+   ],
+   "script": "art/raw/tired/procedural/mk_gull.py",
+   "base": null,
+   "note": "hand-pixelled pose tables; wings fully up on frame 0, fully down on frame 4"
+  },
+  {
+   "anim": "whale",
+   "frames": 16,
+   "size": [
+    160,
+    80
+   ],
+   "script": "art/raw/tired/procedural/mk_whale.py",
+   "base": "art/raw/tired/whale_201.png",
+   "note": "still moved up 2px to centre its bbox; rim regraded turquoise->white->pink, star speckles added, stray outline specks removed; tail/head column shears + two pectoral fins on row shears"
   }
  ]
 }

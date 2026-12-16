@@ -1,0 +1,11 @@
+{
+ "id": "swam/manta_still_a",
+ "prompt": "A manta ray gliding to the left, seen in three-quarter view from slightly above and in front, both broad triangular wings raised with the wing tips curled up, two small head fins (cephalic lobes) at the front, long thin whip tail trailing to the right, washed-out pale blue back with darker blue shading, a row of small seafoam green bioluminescent glowing spots along the edges of the wings, weightless, melancholic. Single animal centred with empty margin around it, nothing cropped. Retro 16-bit PC-98 / Amiga game sprite, crisp hard-edged pixel art, no outline, dithered shading, limited palette, no anti-aliasing, not cute, not cartoon, realistic proportions, no bubbles, no text.",
+ "w": 128,
+ "h": 64,
+ "palette": "swam",
+ "no_background": true,
+ "seed": 611,
+ "images": 4,
+ "seconds": 55
+}

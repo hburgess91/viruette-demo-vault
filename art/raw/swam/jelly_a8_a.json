@@ -1,0 +1,19 @@
+{
+ "id": "swam/jelly_a8_a",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "jellyfish swimming pulse in place: the bell quickly squeezes narrower and taller pushing water, then slowly relaxes wide again to the starting shape, the long tentacles trail and sway below with a delay. Same size, same colours, no particles, seamless loop.",
+ "first_frame": "art/raw/swam/_first/jelly_a_f0.png",
+ "no_background": true,
+ "seed": 604,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": {
+   "type": "base64",
+   "base64": "iVBORw0KGgoAAAANSUhEUgAAADAAAABACAYAAABcIPRGAAAETUlEQVR4nO1ZPWgjRxh9G8wVMggXhxCHioFTtcWy1SFMMCoUJcUhlpBCpFLpIhhjzHGYI0UI5gjGGFVXpFCpcjFX3CkqTAjCpBIqtrJhCyHEksIIosIINoX4NrOjlW9HO+uEZF81O3/63ny/MwIyZMiQIcP/GVoam+Zrlk/tJ6Vi0P9H553y39tStVG+ZvlPSkXcj6c4e3cYOecE8AHgfjzFrG8rIZN4k6etfR8A6s0qAKBaLj40PcDJj10lRBItztcs/+VxE9VyEXtFhrvtHez8eYe77R2MboefXH91M8X7s24iEhsvzNcsn0xlr8gAAHfbOwCA9scPAOS0sal/bLQoSngA+OG361jrRWJJNCG9gBceWBKIK7gInsimJD6TmUyRhgcJXy0XA4GiTCdq/OpmGhov1StBUIgLKQIAcPqmGbRJAF4gUXjxlKvlYmgeT+Lw64qsOPEJiKazTvirm2lIqHXCryNx+qYppQUpDZDDigJGCRUFfp64D7X5oBAH0ibEQxSG/5bZIwmkCFCc/zdBisDodgjjuRnqe8hpP3W64rjx3MSvUxf34/halIq55MhEgjLuwZdfRc6XHR/dDnG8fyGVCzZKZNT+3b4AALywDlfm9X7phL7rX7RW5tD6z797i4LO4HYuMXcGUjJtXErM+rZGZBYTD3NnoOVrll+qL2P5uBfOzmI/v37Wt7WcvuvLCg8kjEKk6rkz0HL6rl+qV2AaLCRwqV4JXWpK9QoWEy+0R75mbSQ8kJCACNNgGI5ceI4bEAGAgs7gOS5O976B27kM+ukAeEKy2IgAr34e9lEb4941CjoL+shkCjqDVSlrc2egbT0rBONJTh9QoIFZ39aetvb9rWcFzJ2BRqc5HLmBGQEIaQSAdNG2DkpMiK6GdJp06p7jqtj+QSj1AQJpgTcl+6gNYHnys76tySSrh6CUAIVD1moAWNo/b0ZpQCmBk5/7gV3zeUC0f5VQSuDi/HtY5wfwHHfl5FmrgZy+q8RxeSj3geHIDX2Pe9foda9gGgys1ZAq1OJgIwJUSoj9c2eguZ3LwHkpAxf0ZYIzDZYoaUUhsQZ4MmIY5aOQaTC8P+uurF+XFOMilTBKd2c+DwxHLhYTD7kXhtLfSoXA8f4FgFUNAPjnfUA0GbGd03f9l8fLpxdRA6zVwGLiRb4vPRoBGdSbVSwmHkyDwTSWFal1frAyL4kfKCcwdwaafdQOSmvg7zKCsJh4ykxJCYF1YVW8IhZ0Bvuojbkz0JJGH0JqJiQmNPFbFVIjEFX/pFFep0KAtRqRJ17QGazzA6U1UapRiIdpsJWXChWQJsA7KzlilEM6r15rvAOLV0xVeFQNAAiikKp9E/9PTNWleBsj8H1iWFVRmSbWAL3I8X3Oq9caPx61jn9OWZdH4kC5CZkGw7cfur7Yp9p0CEoI8E+MYtnwn4D+09uQRlSUEIRHi0IZMmTIkCFDhgj8BU+3SExDlCb2AAAAAElFTkSuQmCC",
+   "format": "png"
+  }
+ },
+ "last_frame_path": "art/raw/swam/_first/jelly_a_f0.png",
+ "images": 9,
+ "seconds": 31
+}

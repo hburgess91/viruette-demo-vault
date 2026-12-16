@@ -1,0 +1,19 @@
+{
+ "id": "swam/angler8_b",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "anglerfish hovering in place: the tail fin sweeps slowly from side to side, the small fins wave, the lower jaw opens and closes slightly, the glowing lure on its stalk swings gently back and forth. Same size, same colours, seamless idle loop.",
+ "first_frame": "art/raw/swam/_first/angler_f0.png",
+ "no_background": true,
+ "seed": 626,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": {
+   "type": "base64",
+   "base64": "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",
+   "format": "png"
+  }
+ },
+ "last_frame_path": "art/raw/swam/_first/angler_f0.png",
+ "images": 9,
+ "seconds": 31
+}

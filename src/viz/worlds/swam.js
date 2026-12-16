@@ -22,7 +22,7 @@ class Swam {
     const after = mains.filter((s) => s.t0 >= this.tUp);
     this.tSurface = after.length ? Math.min(F.dur - 8, after[0].t0 + (after[0].t1 - after[0].t0) * 0.85) : F.dur * 0.92;
     // seeded population of the column
-    this.jellies = Array.from({ length: 14 }, () => ({ x: 20 + r() * 344, y: 200 + r() * (COLUMN - 300), kind: r() < 0.45 ? 'jelly_a' : 'jelly_b', ph: r() * 8, drift: 4 + r() * 9 }));
+    this.jellies = Array.from({ length: 14 }, (_, i) => ({ x: 20 + r() * 344, y: 200 + r() * (COLUMN - 300), kind: r() < 0.45 ? 'jelly_a' : 'jelly_b', ph: r() * 8, drift: 4 + r() * 9, odd: i % 2 }));
     this.debris = Array.from({ length: 11 }, (_, i) => ({ x: 20 + r() * 344, y: 250 + r() * (COLUMN - 500), kind: DEBRIS[Math.floor(r() * DEBRIS.length)], spin: (r() - 0.5) * 0.5, ph: r() * 9, rise: 2 + r() * 5 }));
     this.kelp = Array.from({ length: 7 }, () => ({ x: r() * BG_W, y: BG_H - 60 - r() * 40, ph: r() * 5 }));
     this.sleepers = Array.from({ length: 3 }, () => ({ x: 60 + r() * 260, y: BG_H + 120 + r() * 380, ph: r() * 9 }));
@@ -30,6 +30,8 @@ class Swam {
     this.levi = r() < 0.3 || /rare/.test(location.search);     // something very large passes in the deep
     this.leviSide = r() < 0.5 ? 1 : -1;
     this.panPh = r() * TAU;
+    this.mantas = Array.from({ length: 2 }, (_, i) => ({ y: BG_H * (0.8 + i * 0.9) + r() * 300, ph: r() * 900, dir: r() < 0.5 ? 1 : -1, speed: 11 + r() * 6 }));
+    this.vents = Array.from({ length: 4 }, () => ({ x: 30 + r() * 324, y: 300 + r() * (COLUMN - 700), ph: r() * 9 }));
   }
   update() {}
 
@@ -56,25 +58,36 @@ class Swam {
     // ---- zone glows: windows and growths pulse with the low end ----
     for (const gl of this.glows) { const y = Y(gl.y); if (y < -40 || y > H + 40) continue; glow(g, this.glowT, X(gl.x), y, gl.r * (1.6 + f.bass * 0.9), depth > 0.6 ? K.mint : K.wash, 0.14 + 0.3 * tri(t * 0.15 + gl.ph) * (0.5 + bloom) + f.kick * 0.12); }
     // ---- kelp, sleepers, debris, anglers ----
-    for (const k of this.kelp) sp.anim('kelp', t * 1.2 + k.ph, X(k.x), Y(k.y), {});
-    for (const s of this.sleepers) sp.anim('sleeper', t * 0.6 + s.ph, X(s.x + Math.sin(t * 0.1 + s.ph) * 20), Y(s.y + Math.sin(t * 0.23 + s.ph) * 10), { ay: 0.5, a: 0.9 });
+    for (const k of this.kelp) sp.morph('kelp', t * 0.3 + k.ph, X(k.x), Y(k.y), {});
+    for (const s of this.sleepers) sp.morph('sleeper', t * 0.16 + s.ph, X(s.x + Math.sin(t * 0.1 + s.ph) * 20), Y(s.y + Math.sin(t * 0.23 + s.ph) * 10), { ay: 0.5 });
     for (const d of this.debris) {
       // sunk things drift upward: gravity runs backwards here
       const y = ((d.y - t * d.rise - camY + 200) % (COLUMN * 0.6) + COLUMN * 0.6) % (COLUMN * 0.6) - 100;
       if (y < -90 || y > H + 90 || !sp.has(d.kind)) continue;
       sp.draw(d.kind, X(d.x + Math.sin(t * 0.2 + d.ph) * 14), y, { ay: 0.5, rot: Math.sin(t * d.spin + d.ph) * 0.5 + t * d.spin * 0.3, snap: false, tint: [0.8, 0.86, 0.9] });
     }
-    for (const a of this.anglers) { const x = X(a.x + Math.sin(t * 0.17 + a.ph) * 50), y = Y(a.y + Math.sin(t * 0.3 + a.ph) * 14); if (y < -60 || y > H + 60) continue; const fl = Math.cos(t * 0.17 + a.ph) > 0; sp.anim('angler', t * 2, x, y, { ay: 0.5, flipX: fl }); glow(g, this.glowT, x + (fl ? 20 : -20), y - 12, 10 + f.hat * 14, K.lumen, 0.5 + f.hat * 0.5); }
+    for (const a of this.anglers) { const x = X(a.x + Math.sin(t * 0.17 + a.ph) * 50), y = Y(a.y + Math.sin(t * 0.3 + a.ph) * 14); if (y < -60 || y > H + 60) continue; const fl = Math.cos(t * 0.17 + a.ph) > 0; sp.morph('angler', t * 0.55 + a.ph, x, y, { ay: 0.5, flipX: fl }); glow(g, this.glowT, x + (fl ? 20 : -20), y - 12, 10 + f.hat * 14, K.lumen, 0.5 + f.hat * 0.5); }
     // rare: the leviathan crosses the abyss, eclipsing everything
     if (this.levi && depth > 0.72 && sp.has('leviathan')) { const p = (t - this.tDown + 12) / 34; if (p > 0 && p < 1) sp.draw('leviathan', this.leviSide > 0 ? -280 + p * 800 : W + 280 - p * 800, H * 0.42 + Math.sin(p * 6) * 20, { ay: 0.5, s: 1.5, flipX: this.leviSide < 0, snap: false }); }
 
-    // ---- jellyfish: pulse once per beat, glow with the song's level ----
+    // manta rays cross the middle depths on long, slow wingbeats
+    if (sp.has('manta')) for (const m of this.mantas) {
+      const y = Y(m.y + Math.sin(t * 0.12 + m.ph) * 40); if (y < -70 || y > H + 70) continue;
+      const span = BG_W + 320, k = ((t * m.speed + m.ph) % span + span) % span, x = m.dir < 0 ? BG_W + 160 - k : -160 + k;   // the art faces left
+      sp.morph('manta', t * 0.4 + m.ph, X(x), y, { ay: 0.5, flipX: m.dir > 0, tint: [0.86, 0.9, 0.94] });
+    }
+    // bubble chains: here they sink
+    if (sp.has('bubble_a')) for (const v of this.vents) particles(7, 61 + Math.floor(v.ph * 10), t, 5, (i, age, r1, r2) => {
+      const y = Y(v.y + age * 230); if (y < -10 || y > H + 10) return;
+      sp.draw(['bubble_a', 'bubble_b', 'bubble_c', 'bubble_d'][Math.floor(r2 * 3.99)], X(v.x + Math.sin(age * 11 + i + v.ph) * 5 + (r1 - 0.5) * 10), y, { ay: 0.5, a: 0.75 * (1 - age * age) });
+    });
+    // ---- jellyfish: pulse on the beat (half of them on the off-beat), glow with the song's level ----
     for (const j of this.jellies) {
       const y = ((j.y - t * j.drift * 0.4 - camY + 300) % (COLUMN + 200) + COLUMN + 200) % (COLUMN + 200) - 150;
       if (y < -80 || y > H + 80) continue;
       const x = X(j.x + Math.sin(t * 0.21 + j.ph) * 18), n = sp.count(j.kind);
       glow(g, this.glowT, x, y - 26, 24 + slow * 16 + bloom * 14, j.kind === 'jelly_a' ? K.foam : K.mauve, 0.18 + slow * 0.22 + bloom * 0.25 + f.kick * 0.1);
-      sp.anim(j.kind, Math.floor(f.beatPhase * n + j.ph), x, y, {});
+      sp.morph(j.kind, f.beat / 2 + (j.odd ? 0.5 : 0), x, y, {});
     }
     // bloom: bioluminescent motes swarm in the loud passages
     if (bloom > 0.05) particles(Math.round(50 * bloom), 21, t, 3.5, (i, age, r1, r2, r3) => { const x = r1 * W + Math.sin(t * 0.7 + i) * 12, y = r2 * H + Math.cos(t * 0.5 + i * 2) * 10; glow(g, this.glowT, x, y, 3 + r3 * 4, r3 < 0.5 ? K.mint : K.lilac, tri(age) * bloom * (0.3 + f.treble * 0.5)); });
@@ -83,12 +96,12 @@ class Swam {
     {
       const n = sp.count('swimmer'), x = W * 0.56 - Math.sin(f.bar * 0.22) * 34 - f.kick * 5, y = H * 0.52 + Math.sin(f.bar * 0.5) * 22;
       const visible = surfaced ? 1 - smooth(this.tSurface, this.tSurface + 10, t) * 0.0 : 1;
-      sp.anim('swimmer', -Math.floor(f.beat * 2), x, y, { ay: 0.5, a: visible });
+      sp.morph('swimmer', -f.beat / 4, x, y, { ay: 0.5 });
       // bubbles sink from the swimmer instead of rising
-      particles(9, 31, t, 2.6, (i, age, r1, r2) => { g.rect(Math.round(x + 30 + (r1 - 0.5) * 14 + Math.sin(age * 9 + i) * 3), Math.round(y - 6 + age * 90), 1 + (i % 2), 1 + (i % 2), K.pale, (1 - age) * 0.7); });
+      particles(11, 31, t, 2.6, (i, age, r1, r2) => { const bx = Math.round(x + 30 + (r1 - 0.5) * 14 + Math.sin(age * 9 + i) * 3), by = Math.round(y - 6 + age * 90); if (sp.has('bubble_a')) sp.draw(['bubble_a', 'bubble_b', 'bubble_a', 'bubble_c'][i % 4], bx, by, { ay: 0.5, a: (1 - age) * 0.85 }); else g.rect(bx, by, 1 + (i % 2), 1 + (i % 2), K.pale, (1 - age) * 0.7); });
     }
     // fish: a loose school swimming tail-first
-    for (let i = 0; i < 12; i++) { const ph = hash(c.seed, i) * TAU, px = ((t * (9 + hash(i, 4) * 8) + hash(i, 2) * 400) % (W + 60)) - 30, py = H * (0.2 + hash(i, 3) * 0.6) + Math.sin(t * 0.8 + ph) * 12; sp.anim('fish', t * 5 + i, px, py, { ay: 0.5, flipX: true, tint: depth > 0.6 ? K.teal : K.wash }); }
+    for (let i = 0; i < 18; i++) { const ph = hash(c.seed, i) * TAU, px = ((t * (9 + hash(i, 4) * 8) + hash(i, 2) * 400) % (W + 60)) - 30, py = H * (0.2 + hash(i, 3) * 0.6) + Math.sin(t * 0.8 + ph) * 12; sp.loop('fish', t * 2.6 + i * 0.37, px, py, { ay: 0.5, flipX: true, tint: depth > 0.6 ? K.teal : K.wash }); }
 
     // ---- marine snow rises; two depths of it ----
     particles(60 + Math.round(f.treble * 50), 41, t, 7, (i, age, r1, r2, r3) => { const near = i % 3 === 0; const x = (r1 * W + Math.sin(age * 5 + i) * 6 - camX * (near ? 0.5 : 0.2) + 400) % W, y = H * (1.1 - age * 1.25) + (r2 - 0.5) * H; g.rect(Math.round(x), Math.round(((y % H) + H) % H), near ? 2 : 1, near ? 2 : 1, near ? K.mist : K.wash, (0.25 + r3 * 0.4) * (near ? 0.7 : 0.5)); });

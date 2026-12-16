@@ -72,11 +72,20 @@ dirty off-white; no palette contains pure `#000` or `#fff`. The interface uses b
 
 ## 6. Animation
 
-- 4–8 frames, held on twos; the engine advances frames on the beat grid rather than on a
-  clock, so loops must read at any speed and frame 0 must be a strong pose.
+- Loops are 8–16 frames (16 for anything with a body: dancers, walkers, swimmers, the
+  titan). The engine plays a loop by **phase**, not by frame number — `sp.loop(name, beats / n)`
+  — so a 16-frame loop over two beats lands frame 0 and frame 8 on the beat whatever the
+  tempo. Frame 0 must be the strong accent pose; put a second accent half-way round.
+- Slow motion (breathing, swaying, drifting, wingbeats under ~8 fps) is drawn with
+  `sp.morph`, which dissolves each frame into the next: the body stays solid and only the
+  pixels that differ fade. Keep consecutive frames close (a few pixels of change) so the
+  dissolve reads as movement, not as a double exposure; big pose changes use `sp.loop` /
+  `sp.once` instead.
+- Small effects (steam, smoke, sparks, bubbles) are built procedurally on the palette
+  with ordered dither rather than generated.
 - Loops must be seamless, stay in place (no travel across the canvas) and keep the feet /
   base anchored at the same pixel.
-- Motion vocabulary per world: **Wretched F** angular, stepped, mechanical ·
+- Motion vocabulary per world: **Wretched F** angular, mechanical, eased between accents ·
   **I'm Not Tired Yet** gliding, floating, continuous · **Hibernator** heavy, swaggering,
   elastic · **I Swam Backwards** weightless, slow, reversed · **I Suffocate** twitchy,
   held too long, then too fast.

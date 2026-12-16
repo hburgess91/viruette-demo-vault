@@ -1,0 +1,19 @@
+{
+ "id": "swam/manta16_a1",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "manta ray gliding in place, beating its wings slowly and gracefully: both wings sweep smoothly downward until the wing tips point down below the body, then rise smoothly back up to the starting pose with the wing tips raised. The body stays in exactly the same spot at the same size, the thin tail trails behind. Same colours, the glowing spots stay on the wing edges, no particles, seamless loop.",
+ "first_frame": "art/raw/swam/_first/manta_a1.png",
+ "no_background": true,
+ "seed": 622,
+ "extra": {
+  "frame_count": 16,
+  "last_frame": {
+   "type": "base64",
+   "base64": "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",
+   "format": "png"
+  }
+ },
+ "last_frame_path": "art/raw/swam/_first/manta_a1.png",
+ "images": 17,
+ "seconds": 37
+}

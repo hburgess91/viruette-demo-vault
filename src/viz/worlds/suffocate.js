@@ -126,7 +126,24 @@ class Suffocate {
       const dim = clamp(light * Math.exp(-dist * 0.1) * 1.4, 0, 1);
       if (seen && sp.has('figure_a')) {
         const name = hash(Math.floor(f.barI / 2), 2) < 0.5 ? 'figure_c' : hash(f.barI, 2) < 0.5 ? 'figure_a' : 'figure_b', o = { s: scale, snap: false, tint: [dim, dim, dim] };
-        if (name === 'figure_c' && sp.has('figure_c')) sp.anim('figure_c', Math.floor(f.beat * 2), fx, fy, o); else sp.draw(name, fx, fy, o);
+        if (name === 'figure_b' && sp.has('strider') && f.sectionI >= 2) {
+          // later on it does not hold its distance: it walks at you for two bars, then is back where it started
+          const near = Math.max(1.3, dist - (((f.bar % 2) + 2) % 2) * 0.5 * (1.2 + D * 2.2)), [sx, sy] = this.project(p, 0.12 * p.half[0], p.half[1], near), nd = clamp(light * Math.exp(-near * 0.1) * 1.4, 0, 1);
+          sp.loop('strider', f.beat / 2, sx, sy, { s: (1.24 * p.half[1] * H) / near / 96, snap: false, tint: [nd, nd, nd] });
+        }
+        else if (name === 'figure_c' && sp.has('figure_c')) sp.loop('figure_c', f.beat / 2, fx, fy, o);
+        else if (name === 'figure_a' && sp.has('breather')) sp.morph('breather', f.beat / 4, fx, fy, o);
+        else sp.draw(name, fx, fy, o);
+      }
+      // pipes along the floor vent steam as they go by; a tube shorts out on the snare
+      if (sp.has('steam')) for (let k = 0; k < 2; k++) {
+        const d = 4.2 - ((f.beat * (0.55 + D * 0.35) * 2 + k * 2.3 + 0.9) % 4.2); if (d < 0.45) continue;
+        const side = k ? -1 : 1, [x, y] = this.project(p, side * p.half[0] * 0.8, p.half[1] * 0.98, d);
+        sp.morph('steam', t * 1.1 + k * 0.5, x, y, { s: Math.min(3, 1.5 / d), snap: false, a: clamp(0.7 - d * 0.1) * (0.4 + light * 0.6) });
+      }
+      if (sp.has('spark') && f.snareAge < 0.32 && f.snare > 0.25 && waking >= 1 && hash(f.snareN, 6, c.seed) < 0.3 + D * 0.4) {
+        const d = 1.2 + hash(f.snareN, 7) * 2.6, side = hash(f.snareN, 8) < 0.5 ? -1 : 1, [x, y] = this.project(p, side * p.half[0] * 0.7, -p.half[1] * 0.96, d);
+        sp.once('spark', f.snareAge / 0.32, x, y, { ay: 0.2, s: Math.min(4, 2.6 / d), snap: false });
       }
       // an exit sign that is always the same distance away
       if (sp.has('exit_sign')) { const [ex, ey] = this.project(p, 0, -p.half[1] * 0.62, 5.2); sp.draw('exit_sign', ex, ey, { ay: 0.5, s: 1, a: f.hatN % 5 === 0 ? 0.3 : 1 }); glow(g, this.glowT, ex, ey, 16, K.green, 0.3 * light + (outro ? 0.25 : 0)); }
@@ -134,7 +151,8 @@ class Suffocate {
       for (let k = 0; k < 2; k++) {
         const d = 3.4 - ((f.beat * (0.55 + D * 0.35) * 2 + k * 1.7) % 3.4); if (d < 0.5 || !sp.has('camera')) continue;
         const side = k ? 1 : -1, [x, y] = this.project(p, side * p.half[0] * 0.9, -p.half[1] * 0.72, d);
-        sp.anim('camera', Math.floor(f.beat), x, y, { ay: 0.5, s: Math.min(2.5, 1.3 / d), snap: false, flipX: side > 0, tint: [dim + 0.3, dim + 0.3, dim + 0.3] });
+        // the head pans as it passes, so the lens stays on you
+        sp.once('camera', 1 - (d - 0.5) / 2.9, x, y, { ay: 0.5, s: Math.min(2.5, 1.3 / d), snap: false, flipX: side > 0, tint: [dim + 0.3, dim + 0.3, dim + 0.3] });
         if (f.beatI % 2) g.rect(Math.round(x), Math.round(y), 2, 2, K.red, 1);
       }
       // rare: at the very end something presses against the screen
@@ -145,7 +163,7 @@ class Suffocate {
     // ---- grade: colder and greener, then wrong ----
     const P = c.pal;
     post.palOut = P.map((col, i) => (i >= 7 && i <= 12 ? mixRgb(col, P[Math.min(16, 13 + Math.floor((i - 7) * 0.7))], p.green * 0.6) : col));
-    post.zoom = 1 + step(f.kick, 4) * 0.02 + p.breath * D * 0.05;
+    post.zoom = 1 + f.kick * 0.02 + p.breath * D * 0.05;
     post.roll = this.shot === 'corridor' ? 0 : p.roll * 0.3;
     post.chroma = D * 1.2 + f.snare * D * 1.6;
     post.glitch = [D > 0.3 && f.snare > 0.55 ? 0.1 + D * 0.3 : (hash(Math.floor(t * 8), 5) < D * 0.12 ? 0.25 : 0), Math.floor(t * 12), 4 + Math.floor(hash(f.snareN, 2) * 10)];
@@ -194,10 +212,13 @@ class Suffocate {
     if (sp.has('fan_blades')) { const fr = sp.frame('fan_blades'), sc = (z.fan.r * 2) / fr.w; g.sprite(c.assets.atlas.tex, fr.x, fr.y, fr.w, fr.h, fx - z.fan.r, fy - z.fan.r, fr.w * sc, fr.h * sc, { rot: ang, tint: [0.75, 0.75, 0.78] }); }
     // red beacon sweeping the walls
     const sweep = f.beat * 0.5 * TAU; beam(g, this.coneT, X(z.door.x + z.door.w / 2), Y(z.door.y - 10), sweep, 300, 90, K.red, 0.22);
-    if (sp.has('beacon')) sp.anim('beacon', f.beat * 2, X(z.door.x + z.door.w / 2), Y(z.door.y - 4), {});
+    if (sp.has('beacon')) sp.loop('beacon', f.beat / 2, X(z.door.x + z.door.w / 2), Y(z.door.y - 4), {});
     // more of them every time we come back
     const n = Math.min(this.figures.length, 1 + Math.floor(f.progress * 4));
-    for (let i = 0; i < n; i++) { const fg = this.figures[i]; if (!sp.has(fg.kind)) continue; if (fg.kind === 'figure_c') sp.anim('figure_c', Math.floor(f.beat * 2 + fg.ph), X(fg.x), Y(z.floor_y), { tint: K.ink, solid: 0.8 }); else sp.draw(fg.kind, X(fg.x), Y(z.floor_y), { tint: K.ink, solid: 0.8, flipX: i % 2 === 1 }); }
+    for (let i = 0; i < n; i++) { const fg = this.figures[i]; if (!sp.has(fg.kind)) continue; const o = { tint: K.ink, solid: 0.8, flipX: i % 2 === 1 }; if (fg.kind === 'figure_c') sp.loop('figure_c', f.beat / 2 + Math.floor(fg.ph) / 4, X(fg.x), Y(z.floor_y), o); else if (fg.kind === 'figure_a' && sp.has('breather')) sp.morph('breather', f.beat / 4 + fg.ph, X(fg.x), Y(z.floor_y), o); else sp.draw(fg.kind, X(fg.x), Y(z.floor_y), o); }
+    // leaking pipework either side of the door, and the fan motor arcing when it stalls
+    if (sp.has('steam')) for (let i = 0; i < 2; i++) sp.morph('steam', f.t * 1.0 + i * 0.5, X(z.door.x + (i ? z.door.w + 34 : -34)), Y(z.floor_y - 4), { s: 2, a: 0.3 + f.bass * 0.3 });
+    if (sp.has('spark') && f.snareAge < 0.3 && f.snare > 0.3) sp.once('spark', f.snareAge / 0.3, fx + Math.cos(f.snareN * 2.4) * z.fan.r * 0.2, fy + Math.sin(f.snareN * 2.4) * z.fan.r * 0.2, { ay: 0.5, s: 3 });
     // dust dragged toward the fan
     particles(30, 51, f.t, 2.4, (i, age, r1, r2) => { const a = r1 * TAU, rad = (1 - age) * 240; g.rect(Math.round(fx + Math.cos(a) * rad), Math.round(fy + Math.sin(a) * rad * 1.2), 1, 1, K.ash, age * 0.7); });
     g.rect(0, 0, W, H, K.ink, 0.5 - light * 0.3);

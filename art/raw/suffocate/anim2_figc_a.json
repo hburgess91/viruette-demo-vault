@@ -1,0 +1,20 @@
+{
+ "id": "suffocate/anim2_figc_a",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "The dark silhouette figure stands in place swaying very slowly from side to side, then its head suddenly jerks sideways in an unnatural twitch, then it returns to the starting pose. Feet stay planted and do not move. Front view, same size, same position.",
+ "seed": 701,
+ "no_background": true,
+ "first_frame": "art/final/suffocate/sprites/figure_c_00.png",
+ "last_frame": "art/final/suffocate/sprites/figure_c_00.png",
+ "extra": {
+  "frame_count": 8
+ },
+ "images": 9,
+ "seconds": 31,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.014604923486709595
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "id": "suffocate/anim2_breather_a",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "The dark silhouette figure stands still and breathes heavily: chest and shoulders slowly rise and fall, the head tilts slightly. Feet stay planted and do not move. Front view, same size, same position, idle breathing loop.",
+ "seed": 711,
+ "no_background": true,
+ "first_frame": "art/final/suffocate/sprites/figure_a.png",
+ "last_frame": "art/final/suffocate/sprites/figure_a.png",
+ "extra": {
+  "frame_count": 8
+ },
+ "images": 9,
+ "seconds": 26,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 1,
+  "cost_if_paid": 0.012935491548644172
+ }
+}

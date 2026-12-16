@@ -10,6 +10,8 @@ export const tri = (x) => 1 - Math.abs(((x % 1) + 1) % 1 * 2 - 1); // 0..1..0
 export const TAU = Math.PI * 2;
 /** Quantise a value to n steps: the "held on twos" look for mechanical motion. */
 export const step = (x, n) => Math.floor(x * n) / n;
+/** Beat-locked ease: snaps most of the way on the beat, then glides — motion with weight that still lands in time. */
+export const glide = (ph, sharp = 3) => 1 - (1 - clamp(ph)) ** sharp;
 
 export function mulberry32(seed) {
   let a = seed >>> 0;
@@ -45,7 +47,20 @@ export function atlasKit(g, atlas) {
   /** Draw animation frame by (possibly fractional / negative) index. */
   const anim = (name, i, x, y, o) => { const list = A[name]; if (!list) return draw(name, x, y, o); const n = list.length; draw(list[((Math.floor(i) % n) + n) % n], x, y, o); };
   const count = (name) => (A[name] ? A[name].length : 1);
-  return { frame, draw, anim, count, has: (n) => !!(F[n] || A[n]) };
+  /** Draw a looping animation by phase (1 = one whole loop), whatever its frame count: tempo-locked loops stay locked when frames are added. */
+  const loop = (name, phase, x, y, o) => anim(name, (phase - Math.floor(phase)) * count(name), x, y, o);
+  /** Draw a play-once animation by progress 0..1 (holds the last frame). */
+  const once = (name, p, x, y, o) => anim(name, Math.max(0, Math.min(count(name) - 1, Math.floor(p * count(name)))), x, y, o);
+  /** Like loop(), but dissolves each frame into the next: slow loops (breathing, swaying, drifting) read as continuous motion.
+   *  The body stays solid throughout — only the pixels that differ fade in, then the old ones fade out. */
+  const morph = (name, phase, x, y, o = {}) => {
+    const n = count(name); if (n < 2) return draw(A[name] ? A[name][0] : name, x, y, o);
+    const p = (phase - Math.floor(phase)) * n, i = Math.floor(p), fr = p - i, a = o.a == null ? 1 : o.a;
+    const a0 = 1 - smooth(0.5, 1, fr), a1 = smooth(0, 0.5, fr);
+    if (a0 > 0.01) anim(name, i, x, y, a0 > 0.99 ? o : { ...o, a: a * a0 });
+    if (a1 > 0.01) anim(name, i + 1, x, y, a1 > 0.99 ? o : { ...o, a: a * a1 });
+  };
+  return { frame, draw, anim, loop, once, morph, count, has: (n) => !!(F[n] || A[n]) };
 }
 
 /** Draw a 384-wide strip mirror-tiled horizontally so it scrolls forever without a seam. */

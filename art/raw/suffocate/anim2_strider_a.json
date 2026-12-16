@@ -1,0 +1,19 @@
+{
+ "id": "suffocate/anim2_strider_a",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "The tall thin dark silhouette figure walks straight towards the viewer, front view walk cycle in place, legs stepping alternately, long arms hanging and swinging slightly, head slightly tilted. Seamless looping walk cycle, stays centred, same size.",
+ "seed": 721,
+ "no_background": true,
+ "first_frame": "art/final/suffocate/sprites/figure_b.png",
+ "extra": {
+  "frame_count": 16
+ },
+ "images": 17,
+ "seconds": 52,
+ "usage": {
+  "usd": 0.0,
+  "type": "generations",
+  "generations": 2,
+  "cost_if_paid": 0.017643126924832664
+ }
+}

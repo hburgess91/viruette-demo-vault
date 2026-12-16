@@ -2,18 +2,19 @@
 // (warp -> palette quantise -> CRT) and the life cycle of the current song world.
 import { GL, loadImage } from './gl.js';
 import { palette, mulberry32, atlasKit, clamp } from './kit.js';
+import wretched from './worlds/wretched.js';
+import tired from './worlds/tired.js';
+import hibernator from './worlds/hibernator.js';
+import swam from './worlds/swam.js';
+import suffocate from './worlds/suffocate.js';
 
 export const LOGICAL_W = 216;
 const MAX_PAL = 24;
 const BASE = import.meta.env.BASE_URL;
 
-const WORLDS = {
-  wretched: () => import('./worlds/wretched.js'),
-  tired: () => import('./worlds/tired.js'),
-  hibernator: () => import('./worlds/hibernator.js'),
-  swam: () => import('./worlds/swam.js'),
-  suffocate: () => import('./worlds/suffocate.js'),
-};
+// The worlds are bundled with the engine rather than fetched one by one: a page that is open
+// while a new version is published must never need a code file that no longer exists.
+const WORLDS = { wretched, tired, hibernator, swam, suffocate };
 export const THEMES = Object.keys(WORLDS);
 
 // ---- pass 1: scene warp, transitions, lighting, palette quantise (logical resolution) ----
@@ -153,7 +154,7 @@ export class Visualizer {
     if (this.worldId === id && this.world) { this.reseed(seed); return; }
     const ticket = (this.loading = {});
     this.disposeWorld();
-    const mod = (await (WORLDS[id] || WORLDS.wretched)()).default;
+    const mod = WORLDS[id] || WORLDS.wretched;
     const base = `${BASE}art/${mod.id}/`;
     const g = this.g, assets = { tex: {}, atlas: null, zones: {} };
     const jobs = Object.entries(mod.images || {}).map(async ([name, file]) => {

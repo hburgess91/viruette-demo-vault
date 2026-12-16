@@ -1,0 +1,11 @@
+{
+ "id": "tired/whale_201",
+ "prompt": "A huge serene humpback whale swimming, strict side view profile facing left, long streamlined body filling the width of the frame, midnight blue and deep violet body, thin turquoise and soft pink rim light along its back, a few tiny bright star-like speckles scattered on its back, long pectoral fin hanging down, broad horizontal tail flukes at the right end. Whole whale visible inside the frame with empty margin around it, isolated, no water, no bubbles, no shadow, no outline, not cute, realistic proportions. Retro PC-98 and Amiga era adventure game art, crisp dithered pixel art, limited palette, ordered dithering, no anti-aliasing, no text.",
+ "w": 160,
+ "h": 80,
+ "palette": "tired",
+ "no_background": true,
+ "seed": 201,
+ "images": 4,
+ "seconds": 81
+}

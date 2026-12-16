@@ -1,0 +1,19 @@
+{
+ "id": "swam/jelly_b8_a",
+ "endpoint": "animate-with-text-v3",
+ "prompt": "jellyfish swimming pulse in place: the bell quickly squeezes narrower and taller pushing water, then slowly relaxes wide again to the starting shape, the short tentacles trail and sway below with a delay. Same size, same colours, no particles, seamless loop.",
+ "first_frame": "art/raw/swam/_first/jelly_b_f0.png",
+ "no_background": true,
+ "seed": 605,
+ "extra": {
+  "frame_count": 8,
+  "last_frame": {
+   "type": "base64",
+   "base64": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAwCAYAAABwrHhvAAACOklEQVR4nO2VMWjbQBSGfxUPpWjwVDoUc0MQwggTSsjcwYMwHjIIzxk6aDQeOgSNoYOH4iFDhgzGUzEdNAijwUPHUkopQRhjPBwhQ/GkQZQMgeuQ6iLLtnynOG2h+ibp9PTe/+69ewcUFBQU/O8oeX5qHNgsvUYXc0yuxtL+SnkCt0wT5abB10MvAAAM/T0GAKOv58JChAVUK3W2b1s4NAh0o4RpcIsvAYVGI5SbBkIvQMs0Y3MmKkLIqHFgszhr3Shh8GG+YqPRaOl96PtCO/Fkm0G1UmeJzDANbqHRaCmgRiPMiIpy08CMqADuyrSuV6QFkOd7/Dn0AoRewIPEImZEhUYjhF7ASyJK5hbFW5/FjKg4NAgXmKY7OMs8HVKnYBPrAouSWQK6WG22NOnm26mAP0GmgMnVWOkOznI7H/r+1ukoNAeqlTpLngZRROaA1Ow+uRiz78Eco56tdKweq+mEfzs+PVI6Vo+9/9iW8inVAxqN0FJfAACmL5/y9csplXGTX0D32yf+rF/frHyv6QQdq7d1+uUWQBb3Qf2fdK1Ncmd2LmDftgAAfcdlk1GP17qmE1Qb7bur+neJHkXAuzf1jQ1mPiM4Pj1SAHAxOxeQpO+4bBj94EGTJ+Ltq9fCfnIJiG9D/foGjfb5UraxoEcR0HdcBtyXIs46FpSHB98FcdPJZi4tIM4+HajcNJZuxL7jMhkx//ZtmCSd1aYs85YiF33HZe7nudTo3TknF+O/K6CgoKCg4KH8AjACygxvF+g4AAAAAElFTkSuQmCC",
+   "format": "png"
+  }
+ },
+ "last_frame_path": "art/raw/swam/_first/jelly_b_f0.png",
+ "images": 9,
+ "seconds": 25
+}

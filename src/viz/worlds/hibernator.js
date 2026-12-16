@@ -1,7 +1,7 @@
 // HIBERNATOR — a desert road trip in pseudo-3D. The road plane is drawn in a shader, the
 // roadside is OutRun-style scaled billboards, and on the horizon a colossal skeleton sleeps
 // through the verses, wakes in the breakdown and walks with you for the rest of the song.
-import { clamp, smooth, hash, step, glowTex, glow, mirrorStrip, gradientTex, mixRgb } from '../kit.js';
+import { clamp, smooth, hash, step, easeInOut, TAU, glowTex, glow, mirrorStrip, gradientTex, mixRgb } from '../kit.js';
 
 const FS_ROAD = `#version 300 es
 precision highp float;
@@ -31,8 +31,10 @@ void main(){
 
 // what can stand beside the road: [sprite, height in road units, min side offset]
 const PROPS = [['cactus_a', 2.2, 1.1], ['cactus_b', 1.5, 1.0], ['rock_a', 1.0, 1.0], ['rock_b', 1.0, 1.2], ['skull_rex', 3.2, 2.2], ['spine', 2.6, 2.6], ['mammoth', 5.5, 3.4], ['pumpjack', 4.2, 2.6],
-  ['gas_station', 4.5, 3.6], ['motel_sign', 4.4, 1.5], ['water_tower', 5.5, 2.4], ['billboard', 4.2, 2.4], ['wrecked_car', 1.7, 1.5], ['vulture', 2.0, 1.0], ['lizard', 2.2, 0.95], ['tumbleweed', 0.7, 0.9]];
-const COMMON = [0, 1, 2, 3, 15, 0, 1], ODD = [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14];
+  ['gas_station', 4.5, 3.6], ['motel_sign', 4.4, 1.5], ['water_tower', 5.5, 2.4], ['billboard', 4.2, 2.4], ['wrecked_car', 1.7, 1.5], ['vulture', 2.0, 1.0], ['lizard', 2.2, 0.95], ['tumbleweed', 0.7, 0.9], ['dustdevil', 4.6, 2.8]];
+// loops per beat for the roadside things that move
+const LOOPS = { pumpjack: 0.5, vulture: 1, lizard: 0.5, dustdevil: 1 };
+const COMMON = [0, 1, 2, 3, 15, 0, 1], ODD = [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16];
 const SEG = 3.2;        // road units between roadside slots
 const SPEED = 2.2;      // road units per beat
 const K_PERSP = 58;
@@ -73,10 +75,10 @@ class Hibernator {
     // ---- elastic camera: the whole frame leans and bounces with the rhythm section ----
     const sway = Math.sin(f.bar * Math.PI) * (0.16 + lvl * 0.12);
     const speedK = waking ? 0.25 : 1, dist = this.distAt(f.beat);
-    const bounce = step(kick, 5) * 3 * speedK;
+    const bounce = kick * 3 * speedK;
     const horizon = Math.round(H * 0.5 + bounce * 0.6 - finale * 8);
     const curve = Math.sin(f.bar * 0.21 + c.seed % 7) * 0.0026 * (0.4 + lvl);
-    post.zoom = 1 + groove * 0.012 + step(kick, 4) * 0.02 * speedK;
+    post.zoom = 1 + groove * 0.012 + kick * 0.02 * speedK;
     post.roll = Math.sin(f.bar * Math.PI) * 0.012 * lvl + (f.snare > 0.6 ? (f.snareN % 2 ? 0.012 : -0.012) : 0);
     post.haze = [1.2 + lvl * 2.2 + hot * 1.5, (horizon - 46) / H, (horizon + 30) / H, t * 1.9];
     post.dither = 0.09;
@@ -91,6 +93,11 @@ class Hibernator {
     if (this.rare && awake) { this.sun(W - sunX + 30, sunY + 30, 22, f); if (sp.has('skull_rex')) sp.draw('skull_rex', W - sunX + 30, sunY + 44, { s: 0.3, tint: K.umber, solid: 1, snap: false }); }
     // ---- far mesas, and the Hibernator itself ----
     mirrorStrip(g, T.mesa, dist * 1.6 + sway * 40 + 400, horizon - T.mesa.h + 8, W);
+    // vultures turning on the thermal above the sun
+    if (sp.has('vulture_soar')) for (let i = 0; i < 3; i++) {
+      const a = t * (0.32 + i * 0.05) + i * 2.1, vx = sunX + Math.cos(a) * (38 + i * 16), vy = sunY - 26 - i * 9 + Math.sin(a) * (9 + i * 3);
+      sp.loop('vulture_soar', f.beat / 2 + i * 0.3, vx, vy, { s: 0.5, ay: 0.5, snap: false, flipX: Math.sin(a) > 0, tint: K.umber, solid: 1 });
+    }
     this.titan(f, horizon, waking, awake, sway);
     // ---- the road ----
     g.pass(this.prog, c.scene(), {
@@ -106,7 +113,7 @@ class Hibernator {
       // ribcage arches over the road in the loud sections: you drive through the animal
       if (lvl > 0.8 && s % 6 === 0 && hash(c.seed, s, 1) < 0.75 && sp.has('ribs_arch')) {
         const fr = sp.frame('ribs_arch'), sc = d * 4.6 / fr.h;
-        sp.draw('ribs_arch', X(0), y + 2, { s: sc, sy: 1 + (awake ? step(kick, 3) * 0.05 : 0), snap: false, tint: [shade, shade, shade] });
+        sp.draw('ribs_arch', X(0), y + 2, { s: sc, sy: 1 + (awake ? kick * 0.05 : 0), snap: false, tint: [shade, shade, shade] });
         continue;
       }
       for (const sideK of [-1, 1]) {
@@ -114,13 +121,25 @@ class Hibernator {
         const odd = hash(c.seed, s, sideK + 9) < 0.34 + lvl * 0.2, list = odd ? ODD : COMMON;
         const [name, hu, minOff] = PROPS[list[Math.floor(hash(c.seed, s, sideK + 13) * list.length)]];
         const fr = sp.frame(name) || sp.frame(name + '_00'); if (!fr) continue;
-        const wx = sideK * (minOff + hash(c.seed, s, sideK + 17) * 1.6), sc = d * hu / fr.h;
+        const wander = name === 'dustdevil' ? Math.sin(t * 0.9 + s) * 0.7 : 0;
+        const wx = sideK * (minOff + hash(c.seed, s, sideK + 17) * 1.6 + wander), sc = d * hu / fr.h;
         // once the Hibernator is awake, every skeleton on the roadside twitches with the kick
         const bony = name === 'skull_rex' || name === 'spine' || name === 'mammoth';
-        const o = { s: sc, snap: false, flipX: sideK > 0, tint: [shade, shade, shade], sy: bony && awake ? 1 + step(kick, 3) * 0.08 : 1 };
-        if (name === 'pumpjack' || name === 'vulture' || name === 'lizard') sp.anim(name, f.beat * (name === 'pumpjack' ? 2 : 1), X(wx), y, o); else sp.draw(name, X(wx), y, o);
+        const o = { s: sc, snap: false, flipX: sideK > 0, tint: [shade, shade, shade], sy: bony && awake ? 1 + kick * 0.08 : 1 };
+        if (LOOPS[name]) sp.loop(name, f.beat * LOOPS[name] + hash(s, 3), X(wx), y, o); else sp.draw(name, X(wx), y, o);
         if (name === 'motel_sign' && f.beatI % 2 === 0) glow(g, this.glowT, X(wx), y - d * hu * 0.75, d * 0.9, K.acid, 0.3);
       }
+      // every so often a tumbleweed bowls across the road, bouncing
+      if (s % 5 === 2 && sp.has('tumble') && hash(c.seed, s, 41) < 0.7) {
+        const cross = (((f.beat * 0.16 + hash(s, 6)) % 1) + 1) % 1, wx = (cross - 0.5) * 9 * (s % 2 ? 1 : -1), fr = sp.frame('tumble_00') || sp.frame('tumbleweed');
+        if (fr) sp.loop('tumble', (f.beat * 0.9 + hash(s, 7)) * (s % 2 ? 1 : -1), X(wx), y - Math.abs(Math.sin(f.beat * Math.PI * 0.9 + s)) * d * 0.35, { s: d * 0.8 / fr.h, snap: false, tint: [shade, shade, shade] });
+      }
+    }
+    // a jackalope keeps pace with the car when the band is at full tilt
+    if (sp.has('jackalope') && lvl > 0.8 && !waking) {
+      const z = 2.6 + Math.sin(f.bar * 0.45) * 0.9, d = K_PERSP / z, fr = sp.frame('jackalope_00'), jside = c.seed % 2 ? 1 : -1;
+      const enter = smooth(0, 2.5, f.sectionAge) * smooth(0, 1.5, f.sectionLeft);
+      if (fr && enter > 0.01) sp.loop('jackalope', f.beat, W / 2 + (jside * (1.05 + (1 - enter) * 3) - sway - curve * z * z) * d, horizon + d - Math.abs(Math.sin(f.beat * TAU)) * 2, { s: d * 0.9 / fr.h, snap: false, flipX: jside < 0 });
     }
     // ---- the car ----
     if (sp.has('hood')) sp.draw('hood', W / 2 + sway * 22, H + 2 + bounce, { ay: 1 });
@@ -139,7 +158,7 @@ class Hibernator {
     // a banded arcade sun: horizontal slats that slide down through the disc
     for (let j = -r; j < r; j++) {
       const w = Math.sqrt(r * r - j * j), yy = Math.round(y + j), v = (j + r) / (2 * r);
-      if (v > 0.45 && ((Math.round(j) + Math.floor(f.beat * 3)) % 7 + 7) % 7 < 1 + v * 3) continue;
+      if (v > 0.45 && ((Math.round(j) + Math.floor(f.beat * 6)) % 7 + 7) % 7 < 1 + v * 3) continue;
       g.rect(Math.round(x - w), yy, Math.round(w * 2), 1, v < 0.35 ? K.bone : v < 0.65 ? K.sand : v < 0.85 ? K.ochre : K.rose, 1);
     }
   }
@@ -157,13 +176,18 @@ class Hibernator {
       return;
     }
     if (waking) {
-      const n = sp.count('titan_rise'), p = clamp((f.t - this.wake.t0) / (this.wake.t1 - this.wake.t0));
-      // rise in steps rather than smoothly: heavy, reluctant
-      sp.anim('titan_rise', Math.min(n - 1, Math.floor(p * n)), x, base, o);
-      glow(g, this.glowT, x + side * 30, base - 80 - p * 70, 14 + f.kick * 8, K.acid, 0.5 + f.kick * 0.5);
+      // it stirs through the breakdown — a shudder on each kick — then heaves itself up over the last few bars
+      const n = sp.count('titan_rise'), len = this.wake.t1 - this.wake.t0, riseLen = Math.min(len * 0.6, f.beatDur * 8);
+      const up = easeInOut(clamp((f.t - (this.wake.t1 - riseLen)) / riseLen));
+      // while it stirs, the first two frames trade places on the kick; then the whole rise plays through once
+      const fr = up > 0 ? Math.min(n - 1, 1 + Math.floor(up * (n - 1))) : (f.kick > 0.45 ? 1 : 0);
+      sp.anim('titan_rise', fr, x + (up <= 0 && f.kick > 0.5 ? (f.kickN % 2 ? 1 : -1) : 0), base, o);
+      glow(g, this.glowT, x + side * 30, base - 80 - up * 70, 14 + f.kick * 8, K.acid, 0.5 + f.kick * 0.5);
+      // sand pouring off its back
+      for (let i = 0; i < 18; i++) { const a = (f.t * (0.9 + hash(i, 5) * 0.6) + hash(i, 6)) % 1, px = x + (hash(i, 7) - 0.5) * 150, py = base - 30 - up * 120 * hash(i, 8) + a * a * 70; g.rect(Math.round(px), Math.round(Math.min(base, py)), 1, 2, K.sand, (1 - a) * (0.25 + up * 0.5)); }
       return;
     }
-    sp.anim('titan_walk', Math.floor(f.beat), x, base + step(f.kick, 3) * 2, o);   // one footfall per beat
+    sp.loop('titan_walk', f.beat / 2, x, base + Math.round(f.pulse * 2), o);   // a full stride every two beats: a footfall on each beat
     glow(g, this.glowT, x + side * 34, base - 170, 12 + f.kick * 10, K.acid, 0.55 + f.snare * 0.4);
     if (f.beatPhase < 0.12) g.rect(0, horizon + 10, W, 2, K.bone, 0.35 * (1 - f.beatPhase / 0.12), 1);   // dust line at each footfall
   }

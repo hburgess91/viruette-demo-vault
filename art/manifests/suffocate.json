@@ -277,6 +277,145 @@
    "palette": "suffocate",
    "no_background": true,
    "seed": 633
+  },
+  {
+   "id": "suffocate/anim2_figc_a",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The dark silhouette figure stands in place swaying very slowly from side to side, then its head suddenly jerks sideways in an unnatural twitch, then it returns to the starting pose. Feet stay planted and do not move. Front view, same size, same position.",
+   "seed": 701,
+   "no_background": true,
+   "first_frame": "art/final/suffocate/sprites/figure_c_00.png",
+   "last_frame": "art/final/suffocate/sprites/figure_c_00.png",
+   "extra": {
+    "frame_count": 8
+   },
+   "picked": false,
+   "note": "animation-upgrade pass: 8-frame attempt from figure_c_00 (first=last frame). Rejected: the figure grows/shrinks 4px and the legs wobble. figure_c is built procedurally instead (anim_src/figc.py). NB: `last_frame` (path, sent as extra.last_frame) is handled by the scratch runner used for this pass, not by tools/pixellab.py."
+  },
+  {
+   "id": "suffocate/anim2_breather_a",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The dark silhouette figure stands still and breathes heavily: chest and shoulders slowly rise and fall, the head tilts slightly. Feet stay planted and do not move. Front view, same size, same position, idle breathing loop.",
+   "seed": 711,
+   "no_background": true,
+   "first_frame": "art/final/suffocate/sprites/figure_a.png",
+   "last_frame": "art/final/suffocate/sprites/figure_a.png",
+   "extra": {
+    "frame_count": 8
+   },
+   "picked": false,
+   "note": "animation-upgrade pass: 8-frame breathing attempt from figure_a (first=last frame). Rejected: whole body stretches 6px taller and the proportions drift. breather is built procedurally instead (anim_src/breather.py). NB: `last_frame` (path, sent as extra.last_frame) is handled by the scratch runner used for this pass, not by tools/pixellab.py."
+  },
+  {
+   "id": "suffocate/anim2_strider_a",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The tall thin dark silhouette figure walks straight towards the viewer, front view walk cycle in place, legs stepping alternately, long arms hanging and swinging slightly, head slightly tilted. Seamless looping walk cycle, stays centred, same size.",
+   "seed": 721,
+   "no_background": true,
+   "first_frame": "art/final/suffocate/sprites/figure_b.png",
+   "extra": {
+    "frame_count": 16
+   },
+   "picked": false,
+   "note": "animation-upgrade pass: 16-frame front walk attempt from figure_b. Rejected: turns into a cross-legged 3/4 walk, body wobbles sideways, does not loop. strider is built procedurally instead (anim_src/strider.py)."
+  },
+  {
+   "id": "suffocate/anim2_strider_b",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "The tall thin dark silhouette figure walks straight towards the viewer, front view walk cycle in place, legs stepping alternately, long arms hanging and swinging slightly, head slightly tilted. Seamless looping walk cycle, stays centred, same size.",
+   "seed": 722,
+   "no_background": true,
+   "first_frame": "art/final/suffocate/sprites/figure_b.png",
+   "last_frame": "art/final/suffocate/sprites/figure_b.png",
+   "extra": {
+    "frame_count": 16
+   },
+   "picked": false,
+   "note": "as anim2_strider_a with last_frame = first frame. Rejected: same faults plus stray light blobs on the legs. NB: `last_frame` (path, sent as extra.last_frame) is handled by the scratch runner used for this pass, not by tools/pixellab.py."
+  },
+  {
+   "id": "suffocate/anim_src/strips/figure_c",
+   "endpoint": "procedural",
+   "script": "art/raw/suffocate/anim_src/figc.py",
+   "w": 48,
+   "h": 96,
+   "frames": 8,
+   "palette": "suffocate",
+   "picked": true,
+   "final": "art/final/suffocate/sprites/figure_c_00..07.png",
+   "note": "8-frame loop extended from the approved 4-frame set (anim_src/src/figure_c_00..03): slow pendulum sway by row shear with lagging arms, head jerk on frames 5-6 using the approved twitch heads; rows 83-95 (feet) identical on every frame. Not a PixelLab request: rebuild with `python3 art/raw/suffocate/anim_src/build_all.py --install`; the id points at a strip of the built frames so tools/pixellab.py skips this entry."
+  },
+  {
+   "id": "suffocate/anim_src/strips/breather",
+   "endpoint": "procedural",
+   "script": "art/raw/suffocate/anim_src/breather.py",
+   "w": 48,
+   "h": 96,
+   "frames": 8,
+   "palette": "suffocate",
+   "picked": true,
+   "final": "art/final/suffocate/sprites/breather_00..07.png",
+   "note": "8-frame heavy-breathing loop built from art/final/suffocate/sprites/figure_a.png (frame 0 is figure_a exactly): chest opens 1+1 px, shoulders/arms/head rise up to 3 px with the torso rows stretching, head tips at the top of the breath; hips, legs and feet never change. Not a PixelLab request: rebuild with `python3 art/raw/suffocate/anim_src/build_all.py --install`; the id points at a strip of the built frames so tools/pixellab.py skips this entry."
+  },
+  {
+   "id": "suffocate/anim_src/strips/strider",
+   "endpoint": "procedural",
+   "script": "art/raw/suffocate/anim_src/strider.py",
+   "w": 48,
+   "h": 96,
+   "frames": 16,
+   "palette": "suffocate",
+   "picked": true,
+   "final": "art/final/suffocate/sprites/strider_00..15.png",
+   "note": "16-frame front-view walk cycle (two steps), drawn from a posed 3D stick skeleton rasterised as tapered capsules at 4x and thresholded to 1-bit; rim light derived from the silhouette. Centre line fixed at x=23.5. Not a PixelLab request: rebuild with `python3 art/raw/suffocate/anim_src/build_all.py --install`; the id points at a strip of the built frames so tools/pixellab.py skips this entry."
+  },
+  {
+   "id": "suffocate/anim_src/strips/camera",
+   "endpoint": "procedural",
+   "script": "art/raw/suffocate/anim_src/camera.py",
+   "w": 48,
+   "h": 32,
+   "frames": 8,
+   "palette": "suffocate",
+   "picked": true,
+   "final": "art/final/suffocate/sprites/camera_00..07.png",
+   "note": "8-frame pan sweep, yaw -72..+72 deg (frame 0 left, 7 right; ping-pong in code). Mount copied from the approved sprite (anim_src/src/camera_02) and identical on all frames; head is a flat-shaded box model ray-cast at 6x and majority-quantised; 1px LED on the lens face at y=15. Not a PixelLab request: rebuild with `python3 art/raw/suffocate/anim_src/build_all.py --install`; the id points at a strip of the built frames so tools/pixellab.py skips this entry."
+  },
+  {
+   "id": "suffocate/anim_src/strips/beacon",
+   "endpoint": "procedural",
+   "script": "art/raw/suffocate/anim_src/beacon.py",
+   "w": 16,
+   "h": 16,
+   "frames": 8,
+   "palette": "suffocate",
+   "picked": true,
+   "final": "art/final/suffocate/sprites/beacon_00..07.png",
+   "note": "8-frame rotation, 45 deg per frame: frames 0/2/4/6 are the approved 4 frames (anim_src/src/beacon_00..03), 1/3/5/7 hand-authored in-betweens; base and outline identical on all frames. Not a PixelLab request: rebuild with `python3 art/raw/suffocate/anim_src/build_all.py --install`; the id points at a strip of the built frames so tools/pixellab.py skips this entry."
+  },
+  {
+   "id": "suffocate/anim_src/strips/steam",
+   "endpoint": "procedural",
+   "script": "art/raw/suffocate/anim_src/steam.py",
+   "w": 32,
+   "h": 64,
+   "frames": 8,
+   "palette": "suffocate",
+   "picked": true,
+   "final": "art/final/suffocate/sprites/steam_00..07.png",
+   "note": "new: 8-frame seamless steam jet, periodic puff field + nozzle core, 4x4 Bayer dither onto greys/white with green woven into the left flank; nozzle at x=15..16, y=63, bottom 3 rows identical on all frames. Not a PixelLab request: rebuild with `python3 art/raw/suffocate/anim_src/build_all.py --install`; the id points at a strip of the built frames so tools/pixellab.py skips this entry."
+  },
+  {
+   "id": "suffocate/anim_src/strips/spark",
+   "endpoint": "procedural",
+   "script": "art/raw/suffocate/anim_src/spark.py",
+   "w": 16,
+   "h": 16,
+   "frames": 6,
+   "palette": "suffocate",
+   "picked": true,
+   "final": "art/final/suffocate/sprites/spark_00..05.png",
+   "note": "new: 6-frame play-once spark burst, hand-placed; centred on the 2x2 block (7..8,7..8). Not a PixelLab request: rebuild with `python3 art/raw/suffocate/anim_src/build_all.py --install`; the id points at a strip of the built frames so tools/pixellab.py skips this entry."
   }
  ]
 }

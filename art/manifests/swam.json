@@ -444,6 +444,275 @@
    "palette": "swam",
    "no_background": true,
    "seed": 533
+  },
+  {
+   "id": "swam/swimmer16_a",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "one single very slow, graceful breaststroke swimming cycle underwater, staying in exactly the same spot at the same size: the arms sweep slowly outward and back along the body, the knees bend and the legs do one wide slow frog kick, then the arms fold under the chest and glide forward again to the starting pose. The shirt and the long hair trail and drift weightlessly. Side view facing right, same character, same colours, no outline, smooth seamless loop.",
+   "first_frame": "art/raw/swam/_first/swimmer_f0.png",
+   "no_background": true,
+   "seed": 601,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABACAYAAADlNHIOAAADGUlEQVR4nO3ZPWgTYRwG8KcQghQpQSSUkOHA4hBKcSqlOHQIWkqHjMVJRDo4SAcncRJx0NVBHKQ4FCfJUKS0IhmKxE6lVAdJ4YYQQugQRDuEwDn9z7v3PnJ36V1y4flN6X3kLs9z996bFCAiIiIiIiIiIiIiIkqhmXLFmClXjFGfRxBToz6BOEkJv79UpwBgurRsZAp5z+1luyRNTAFq2G7rRLY469i/12ybr5MsYmIKEG5FeA1H1iKsBaj7x2niCgCA0tqW0ezpjuX9VgcAkCnkkS3OOkJXJVFCJu4DJG2mXDF0/QgAML24YC6/ODqBOv6rd0C/1XFsE7eJvAPUIUeufC8S+u35VWxulAEAlaW5dA1B28+qBgDcf1EZi1Ldxn2/Inbef7D9nYoCJHRVnCXUja55zKWpXKDjTJeWzX2sQ0y/1TGD7+6eIrc+b65LqoDIzwCv8B99emX7wBc/v428DDmHutE1Hrx+C62Vw+Hpnq0Ma/hJutRwsrMlI3Mt57n+Msqwhu5FyvDb9uTsGACg1/q4qf9xFNC53vQ9huwnot71QwdSrTcMwH7LWu8AN8MUEaSAsE7OjlFr/J+Srsw5v6ipao027hxesS37pV3Fy4flUJ9tqAIkfPH0+RvbepkOeglSRGltyzyGrh/h64/P4U4yJLkzBqk12thZ3Rj6Ao70BmrwgDN8P4OK0bRFz3XNno79g+3Ax4pT+/u57e8oD+7QD2Fr+N3dU3N5s6ejmNUCvYemLdpK8AtcZZ1KytW6cONWoH3Dbu8n97cL9Xt0td4wwpYQujG3MV/I3DtoEVFIcTIUWYeMQcF6DS9hCxT586L5Ouq0NbYpovWnX7lqw1zpXtQCRNAi1BA351YcGbxr1Fwf9G7bDiuRLxsyK8oU8ihmNTPEsIWozw63B7J1RvP47qpjnVUcgYaV+AkMmqIGlSnksX+w7Xvl+81oxiF8YMQ/xkUtQ4a29ScbgebsVuMSvBirkwnj3t5HY1D44xa2m9T+P8At/DQErkptASKNoRMREREREREREREREREREREREVGM/gGXcj0vhwwuiwAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "last_frame_path": "art/raw/swam/_first/swimmer_f0.png",
+   "picked": true,
+   "note": "ANIM PASS 2026-12. PICKED for swimmer_00..15: output images .16,.1,.2 \u2026 .15 (image .0 is the input frame, .16 lands back on it), palette-snapped; see art/raw/swam/_anim/fin_fig.py"
+  },
+  {
+   "id": "swam/swimmer16_b",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "one single very slow, graceful breaststroke swimming cycle underwater, staying in exactly the same spot at the same size: the arms sweep slowly outward and back along the body, the knees bend and the legs do one wide slow frog kick, then the arms fold under the chest and glide forward again to the starting pose. The shirt and the long hair trail and drift weightlessly. Side view facing right, same character, same colours, no outline, smooth seamless loop.",
+   "first_frame": "art/raw/swam/_first/swimmer_f0.png",
+   "no_background": true,
+   "seed": 602,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABACAYAAADlNHIOAAADGUlEQVR4nO3ZPWgTYRwG8KcQghQpQSSUkOHA4hBKcSqlOHQIWkqHjMVJRDo4SAcncRJx0NVBHKQ4FCfJUKS0IhmKxE6lVAdJ4YYQQugQRDuEwDn9z7v3PnJ36V1y4flN6X3kLs9z996bFCAiIiIiIiIiIiIiIkqhmXLFmClXjFGfRxBToz6BOEkJv79UpwBgurRsZAp5z+1luyRNTAFq2G7rRLY469i/12ybr5MsYmIKEG5FeA1H1iKsBaj7x2niCgCA0tqW0ezpjuX9VgcAkCnkkS3OOkJXJVFCJu4DJG2mXDF0/QgAML24YC6/ODqBOv6rd0C/1XFsE7eJvAPUIUeufC8S+u35VWxulAEAlaW5dA1B28+qBgDcf1EZi1Ldxn2/Inbef7D9nYoCJHRVnCXUja55zKWpXKDjTJeWzX2sQ0y/1TGD7+6eIrc+b65LqoDIzwCv8B99emX7wBc/v428DDmHutE1Hrx+C62Vw+Hpnq0Ma/hJutRwsrMlI3Mt57n+Msqwhu5FyvDb9uTsGACg1/q4qf9xFNC53vQ9huwnot71QwdSrTcMwH7LWu8AN8MUEaSAsE7OjlFr/J+Srsw5v6ipao027hxesS37pV3Fy4flUJ9tqAIkfPH0+RvbepkOeglSRGltyzyGrh/h64/P4U4yJLkzBqk12thZ3Rj6Ao70BmrwgDN8P4OK0bRFz3XNno79g+3Ax4pT+/u57e8oD+7QD2Fr+N3dU3N5s6ejmNUCvYemLdpK8AtcZZ1KytW6cONWoH3Dbu8n97cL9Xt0td4wwpYQujG3MV/I3DtoEVFIcTIUWYeMQcF6DS9hCxT586L5Ouq0NbYpovWnX7lqw1zpXtQCRNAi1BA351YcGbxr1Fwf9G7bDiuRLxsyK8oU8ihmNTPEsIWozw63B7J1RvP47qpjnVUcgYaV+AkMmqIGlSnksX+w7Xvl+81oxiF8YMQ/xkUtQ4a29ScbgebsVuMSvBirkwnj3t5HY1D44xa2m9T+P8At/DQErkptASKNoRMREREREREREREREREREREREVGM/gGXcj0vhwwuiwAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "last_frame_path": "art/raw/swam/_first/swimmer_f0.png",
+   "picked": false,
+   "note": "alternative seed, rejected (stray hand behind the back in the tuck)"
+  },
+  {
+   "id": "swam/sleeper8_a",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "limp unconscious body drifting weightlessly underwater in exactly the same spot: the chest rises and falls slowly as if breathing, the hanging arms and legs sway very slowly back and forth like seaweed in a current, the hair billows gently. Very slow, subtle, same character, same colours, seamless loop.",
+   "first_frame": "art/raw/swam/_first/sleeper_f0.png",
+   "no_background": true,
+   "seed": 603,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABACAYAAADlNHIOAAAHGElEQVR4nO2bT2gaWRzHvwaRIiISQhkWCR4kiIRQSimlFPEgu1JKkRJK6KEEtoQcSnBLT2HpISyl5BBCkEWClJJDkRKChyBu8CASSgg5hBBExIMsEgYJMgQRkcHZw+ybzozjn5hRp+R9QBIy8+Y9f9/3+733fvMLQKFQKBQKhUKhUCiUn5+pxWVh3GO4tXjXP1HjX4OJcQ/gtqO7AJVcqe1vNCSNgFepuACIxpYbnBq/O7p5wEE8AwC4/BI1AdTwI0VtbHsgJMg9gYrRGbNeD7IHQoLFyUgeIOfyS9Q0tbgsaF3r57m97uEvKqjnvl/72UZAFwGIYb3rn4RLiAaxOBkAogGv0gkpLPUjgtX7WDL6s/cLAAC/W3yej3Ep7s2yJQDAktt/w28xHnTzAII9EBL4iwoAoFlmFdfqx2c921u9j4XQxgo+PHl0rX7JJmB3cQ1NNvfTeIOuAlRyJVicDCxORmF8eyAkqMXQ4lUqLvjdTNss14LM/EyRlcTaXEmgVWOlNWeQkDdqhnYQ4y8qIJ7QOC+gcV6Aa/G5IrwA4oz3rn8SehmfGFz+eyKSh9/NIMuWsLl3hEJ2B9ZHPuk+9ZbYiOi6CJPfSajhqxzC79YAAIm9fYRfPELiwoFk7rvU7uvnHVSmysgUO3sIMbhchEQkD0fQgbuXTmzH0yjE1mGZ9khrT6exkfXIKOgiwNTislA/PoPFyWjGeZffjLA/JBn56YNl4d7yPE6juwCAUoaH3689+9cOjwAAK78FsfVPClyKAwAsLQSwHU9jG+muY2uWWUVINJoYugzA6n0sWB/OARC/MH9RAV/l8P6vLQCiAMT4XIqDp9zAneAsnv/+AGt/xHFv1o3XC27FM7Nsqc0riPEJ92bFNuvhl7BMe0DGoEX9+AzmX+5qXhunELp1TGJts8yifpRFLPwZS7FVbL/5iIMnDQA/jA8AqXoJ8DNwXTgQeusBIG4x5YbnUhwcQQdOt46kflwznra+D2KrsEyLf7c+nJNmvZqrVBYAYJ50iD9VgoxDCN0XYfkXDzh9+JZKwVWeUhgfAArZHYQmHwAQdzLE6JkiK90PiCK4ZjzSp1TII7m5LBnqILaKCRsDvsqBr3Jollk0zgttW2AAsAd9sAd9aP6bByBuDhTXAyGhn4OfnuimuDwMAaLLuxafAwCKGzsAgLdPlhA53EZgYUUy3PyXD4o9/068iNPzouLZnnIDG7vhtrGabZMCAEzYlLPdHvShfnwGvsrBHvSpmwEAuN1vinZ3ZmcU10flDbp2ot7ykVlYP8piJfgBABA53AYAtGosJmwMIod/Kxbfd3+mkI5vwX3/V7hmPDiIrYKvVbuO08J4pX5JeJHTaW1Qi6BuO4r0xlDOAVo7oa3UGrZSa2jVfoSGVo1FKcO33duqsShkd3AQW4Vj/mXP/nqdfDudwB3zLxXj4atcz770RlcByMnT+nBODAEXFTTOC5iwMYqZ1qqx0qwuOS8V+3vCjO81ZnyvcbdyB0/D0Z5xucnmTFqzn9BLBCIEWUtGhe4e0CyzHb8sEYIYn69VTa7ylOIeR9AxcN/13HeT/EMWW+l6FxEAKLxhVOguwFU6YSKzqJ+ZlNjbV+z3SdZTDtnvXxe+VjWp43gvEQidzgx6M9RFRr44Ap1j9WosLbj84qHcx7gwy9wHX6uavE/DUvvQi2f4+CYw8HjNtknBMu2RJkU/uyPzpGPoC/FQqyKabM4k//TTJsuWpBCVS26aXJVGryZ9ofaGq1RW86ygXpiHjWHKUrR2Q3ISe/tYjaVvfEiSTwT1QWwcGEaATiRPorp5AaHJ5kytGiuGmD5eEg0TQwmQiOSRKbJt1XXJE3F7exrd7WtL2g/yw904RTCEAGRxDb31wO8WE3RqcslNk8flgafcwLv5Td3yNdaHc4qTsvp0rH6BpDeGEAAATs+LSETySETyUnZUjTwfdFNPIIalIeh/SIaz155/YzdsypfyXe+5Dt1m/ygwjAByMkUW28VM1xnuKTcG9gIy+9VJOnXSbxQpCUMJQLxAnZ5ou+8kqqsXAD/yWFrnlWGuA4YSAEDfp910OTvQ869rzGF7geEEAMQFuZThu4ahgNOneMN2XeThZ5z1Q4YUgISibqUqg2BhvII6SaiVjiAHNfJRZ1X1RPfSRL1I7O0j9OJZx+vJk6gpeTLYs+WJuE6vHtW7IYuNEYZR8mhIDwDE6oeS81Kq+Rw1WsZWZ3f1wLACyNFDBLNtUmjVWMXL916xXyuLq7cIhhaAS3FtxViDQkJK/UhMQ/dTLExQC6GnCIZdA+R8DS7cOPaSKgxAFKFXpYUWt2oNAKAowLopcoOTKjojMPbi1FFjYbyCedIhVtEZ4B85DO0Bw6RbCcsouXUCyGf9sHP9/XDrBADE+qFxVMFRKBQKhUKhUCgUCsUA/AfEOYatmD0GjAAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "last_frame_path": "art/raw/swam/_first/sleeper_f0.png",
+   "picked": true,
+   "note": "PICKED for sleeper_00..07: images .8,.1 \u2026 .7, palette-snapped, stray blue/purple pixels on the trouser legs put back on the teal ramp (art/raw/swam/_anim/finalize.py)"
+  },
+  {
+   "id": "swam/jelly_a8_a",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "jellyfish swimming pulse in place: the bell quickly squeezes narrower and taller pushing water, then slowly relaxes wide again to the starting shape, the long tentacles trail and sway below with a delay. Same size, same colours, no particles, seamless loop.",
+   "first_frame": "art/raw/swam/_first/jelly_a_f0.png",
+   "no_background": true,
+   "seed": 604,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAADAAAABACAYAAABcIPRGAAAETUlEQVR4nO1ZPWgjRxh9G8wVMggXhxCHioFTtcWy1SFMMCoUJcUhlpBCpFLpIhhjzHGYI0UI5gjGGFVXpFCpcjFX3CkqTAjCpBIqtrJhCyHEksIIosIINoX4NrOjlW9HO+uEZF81O3/63ny/MwIyZMiQIcP/GVoam+Zrlk/tJ6Vi0P9H553y39tStVG+ZvlPSkXcj6c4e3cYOecE8AHgfjzFrG8rIZN4k6etfR8A6s0qAKBaLj40PcDJj10lRBItztcs/+VxE9VyEXtFhrvtHez8eYe77R2MboefXH91M8X7s24iEhsvzNcsn0xlr8gAAHfbOwCA9scPAOS0sal/bLQoSngA+OG361jrRWJJNCG9gBceWBKIK7gInsimJD6TmUyRhgcJXy0XA4GiTCdq/OpmGhov1StBUIgLKQIAcPqmGbRJAF4gUXjxlKvlYmgeT+Lw64qsOPEJiKazTvirm2lIqHXCryNx+qYppQUpDZDDigJGCRUFfp64D7X5oBAH0ibEQxSG/5bZIwmkCFCc/zdBisDodgjjuRnqe8hpP3W64rjx3MSvUxf34/halIq55MhEgjLuwZdfRc6XHR/dDnG8fyGVCzZKZNT+3b4AALywDlfm9X7phL7rX7RW5tD6z797i4LO4HYuMXcGUjJtXErM+rZGZBYTD3NnoOVrll+qL2P5uBfOzmI/v37Wt7WcvuvLCg8kjEKk6rkz0HL6rl+qV2AaLCRwqV4JXWpK9QoWEy+0R75mbSQ8kJCACNNgGI5ceI4bEAGAgs7gOS5O976B27kM+ukAeEKy2IgAr34e9lEb4941CjoL+shkCjqDVSlrc2egbT0rBONJTh9QoIFZ39aetvb9rWcFzJ2BRqc5HLmBGQEIaQSAdNG2DkpMiK6GdJp06p7jqtj+QSj1AQJpgTcl+6gNYHnys76tySSrh6CUAIVD1moAWNo/b0ZpQCmBk5/7gV3zeUC0f5VQSuDi/HtY5wfwHHfl5FmrgZy+q8RxeSj3geHIDX2Pe9foda9gGgys1ZAq1OJgIwJUSoj9c2eguZ3LwHkpAxf0ZYIzDZYoaUUhsQZ4MmIY5aOQaTC8P+uurF+XFOMilTBKd2c+DwxHLhYTD7kXhtLfSoXA8f4FgFUNAPjnfUA0GbGd03f9l8fLpxdRA6zVwGLiRb4vPRoBGdSbVSwmHkyDwTSWFal1frAyL4kfKCcwdwaafdQOSmvg7zKCsJh4ykxJCYF1YVW8IhZ0Bvuojbkz0JJGH0JqJiQmNPFbFVIjEFX/pFFep0KAtRqRJ17QGazzA6U1UapRiIdpsJWXChWQJsA7KzlilEM6r15rvAOLV0xVeFQNAAiikKp9E/9PTNWleBsj8H1iWFVRmSbWAL3I8X3Oq9caPx61jn9OWZdH4kC5CZkGw7cfur7Yp9p0CEoI8E+MYtnwn4D+09uQRlSUEIRHi0IZMmTIkCFDhgj8BU+3SExDlCb2AAAAAElFTkSuQmCC",
+     "format": "png"
+    }
+   },
+   "last_frame_path": "art/raw/swam/_first/jelly_a_f0.png",
+   "picked": false,
+   "note": "rejected: white motion-line artefacts around the bell, bell hardly moves. Final jelly_a_00..07 is a procedural rig of _first/jelly_a_f0.png: art/raw/swam/_anim/rig_jelly.py"
+  },
+  {
+   "id": "swam/jelly_b8_a",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "jellyfish swimming pulse in place: the bell quickly squeezes narrower and taller pushing water, then slowly relaxes wide again to the starting shape, the short tentacles trail and sway below with a delay. Same size, same colours, no particles, seamless loop.",
+   "first_frame": "art/raw/swam/_first/jelly_b_f0.png",
+   "no_background": true,
+   "seed": 605,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAACAAAAAwCAYAAABwrHhvAAACOklEQVR4nO2VMWjbQBSGfxUPpWjwVDoUc0MQwggTSsjcwYMwHjIIzxk6aDQeOgSNoYOH4iFDhgzGUzEdNAijwUPHUkopQRhjPBwhQ/GkQZQMgeuQ6iLLtnynOG2h+ibp9PTe/+69ewcUFBQU/O8oeX5qHNgsvUYXc0yuxtL+SnkCt0wT5abB10MvAAAM/T0GAKOv58JChAVUK3W2b1s4NAh0o4RpcIsvAYVGI5SbBkIvQMs0Y3MmKkLIqHFgszhr3Shh8GG+YqPRaOl96PtCO/Fkm0G1UmeJzDANbqHRaCmgRiPMiIpy08CMqADuyrSuV6QFkOd7/Dn0AoRewIPEImZEhUYjhF7ASyJK5hbFW5/FjKg4NAgXmKY7OMs8HVKnYBPrAouSWQK6WG22NOnm26mAP0GmgMnVWOkOznI7H/r+1ukoNAeqlTpLngZRROaA1Ow+uRiz78Eco56tdKweq+mEfzs+PVI6Vo+9/9iW8inVAxqN0FJfAACmL5/y9csplXGTX0D32yf+rF/frHyv6QQdq7d1+uUWQBb3Qf2fdK1Ncmd2LmDftgAAfcdlk1GP17qmE1Qb7bur+neJHkXAuzf1jQ1mPiM4Pj1SAHAxOxeQpO+4bBj94EGTJ+Ltq9fCfnIJiG9D/foGjfb5UraxoEcR0HdcBtyXIs46FpSHB98FcdPJZi4tIM4+HajcNJZuxL7jMhkx//ZtmCSd1aYs85YiF33HZe7nudTo3TknF+O/K6CgoKCg4KH8AjACygxvF+g4AAAAAElFTkSuQmCC",
+     "format": "png"
+    }
+   },
+   "last_frame_path": "art/raw/swam/_first/jelly_b_f0.png",
+   "picked": false,
+   "note": "rejected: bell changes shape and size. Final jelly_b_00..07 is a procedural rig of _first/jelly_b_f0.png: art/raw/swam/_anim/rig_jelly.py"
+  },
+  {
+   "id": "swam/angler8_a",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "anglerfish hovering in place: the tail fin sweeps slowly from side to side, the small fins wave, the lower jaw opens and closes slightly, the glowing lure on its stalk swings gently back and forth. Same size, same colours, seamless idle loop.",
+   "first_frame": "art/raw/swam/_first/angler_f0.png",
+   "no_background": true,
+   "seed": 606,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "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",
+     "format": "png"
+    }
+   },
+   "last_frame_path": "art/raw/swam/_first/angler_f0.png",
+   "picked": false,
+   "note": "rejected: eye blinks shut, teeth redrawn every frame, body turns. Final angler_00..07 is a procedural rig of _first/angler_f0.png: art/raw/swam/_anim/rig_angler.py"
+  },
+  {
+   "id": "swam/kelp8_a",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "tall kelp seaweed swaying slowly from side to side in a gentle underwater current, a slow wave travels up the stem, the blades ripple, the base stays fixed at the bottom. Same colours, seamless loop.",
+   "first_frame": "art/raw/swam/_first/kelp_f0.png",
+   "no_background": true,
+   "seed": 607,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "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",
+     "format": "png"
+    }
+   },
+   "last_frame_path": "art/raw/swam/_first/kelp_f0.png",
+   "picked": false,
+   "note": "rejected: three frozen frames then a jump. Final kelp_00..07 is a procedural travelling-wave warp of _first/kelp_f0.png: art/raw/swam/_anim/rig_kelp.py"
+  },
+  {
+   "id": "swam/manta_still_a",
+   "prompt": "A manta ray gliding to the left, seen in three-quarter view from slightly above and in front, both broad triangular wings raised with the wing tips curled up, two small head fins (cephalic lobes) at the front, long thin whip tail trailing to the right, washed-out pale blue back with darker blue shading, a row of small seafoam green bioluminescent glowing spots along the edges of the wings, weightless, melancholic. Single animal centred with empty margin around it, nothing cropped. Retro 16-bit PC-98 / Amiga game sprite, crisp hard-edged pixel art, no outline, dithered shading, limited palette, no anti-aliasing, not cute, not cartoon, realistic proportions, no bubbles, no text.",
+   "w": 128,
+   "h": 64,
+   "palette": "swam",
+   "no_background": true,
+   "seed": 611,
+   "picked": false,
+   "note": "manta stills, 4 images; .1 was tried as animation source (manta16_a1)"
+  },
+  {
+   "id": "swam/manta_still_b",
+   "prompt": "A manta ray swimming left underwater, three-quarter side view, wide wingspan with both wing tips lifted high at the top of a wing beat, pale underside hidden, washed-out blue-grey body, darker blue back markings, small bright seafoam green bioluminescent dots along the trailing edges of both wings, short head fins, long thin tail to the right. Single animal centred with empty margin around it, nothing cropped. Retro 16-bit PC-98 / Amiga game sprite, crisp hard-edged pixel art, no outline, dithered shading, limited palette, no anti-aliasing, not cute, not cartoon, realistic proportions, no bubbles, no text.",
+   "w": 128,
+   "h": 64,
+   "palette": "swam",
+   "no_background": true,
+   "seed": 612,
+   "picked": true,
+   "note": "manta stills, 4 images; PICKED image .3 -> art/raw/swam/_first/manta_b3.png"
+  },
+  {
+   "id": "swam/manta16_b3",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "manta ray gliding in place, beating its wings slowly and gracefully: both wings sweep smoothly downward until the wing tips point down below the body, then rise smoothly back up to the starting pose with the wing tips raised. The body stays in exactly the same spot at the same size, the thin tail trails behind. Same colours, the glowing spots stay on the wing edges, no particles, seamless loop.",
+   "first_frame": "art/raw/swam/_first/manta_b3.png",
+   "no_background": true,
+   "seed": 621,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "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",
+     "format": "png"
+    }
+   },
+   "last_frame_path": "art/raw/swam/_first/manta_b3.png",
+   "picked": true,
+   "note": "PICKED for manta_00..15: images .16,.1 \u2026 .15, palette-snapped, a few leaked purple pixels remapped to the blue ramp (art/raw/swam/_anim/fin_manta.py + finalize.py). Wing tips up on frame 0, lowest on frames 8-9"
+  },
+  {
+   "id": "swam/manta16_a1",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "manta ray gliding in place, beating its wings slowly and gracefully: both wings sweep smoothly downward until the wing tips point down below the body, then rise smoothly back up to the starting pose with the wing tips raised. The body stays in exactly the same spot at the same size, the thin tail trails behind. Same colours, the glowing spots stay on the wing edges, no particles, seamless loop.",
+   "first_frame": "art/raw/swam/_first/manta_a1.png",
+   "no_background": true,
+   "seed": 622,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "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",
+     "format": "png"
+    }
+   },
+   "last_frame_path": "art/raw/swam/_first/manta_a1.png",
+   "picked": false,
+   "note": "rejected: wing tips turn saturated cyan, shape wobbles"
+  },
+  {
+   "id": "swam/swimmer16_c",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "one slow, graceful breaststroke cycle underwater, staying in exactly the same spot: the body stays stretched out and horizontal the whole time, the arms sweep slowly outward and back to the hips, the legs bend only a little and do one gentle frog kick, then the arms slide forward under the chest and reach out again to the starting pose. The loose shirt and the long hair trail and drift weightlessly. Side view facing right, same character, same size, same colours, no outline, smooth seamless loop.",
+   "first_frame": "art/raw/swam/_first/swimmer_f0.png",
+   "no_background": true,
+   "seed": 623,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "iVBORw0KGgoAAAANSUhEUgAAAGAAAABACAYAAADlNHIOAAADGUlEQVR4nO3ZPWgTYRwG8KcQghQpQSSUkOHA4hBKcSqlOHQIWkqHjMVJRDo4SAcncRJx0NVBHKQ4FCfJUKS0IhmKxE6lVAdJ4YYQQugQRDuEwDn9z7v3PnJ36V1y4flN6X3kLs9z996bFCAiIiIiIiIiIiIiIkqhmXLFmClXjFGfRxBToz6BOEkJv79UpwBgurRsZAp5z+1luyRNTAFq2G7rRLY469i/12ybr5MsYmIKEG5FeA1H1iKsBaj7x2niCgCA0tqW0ezpjuX9VgcAkCnkkS3OOkJXJVFCJu4DJG2mXDF0/QgAML24YC6/ODqBOv6rd0C/1XFsE7eJvAPUIUeufC8S+u35VWxulAEAlaW5dA1B28+qBgDcf1EZi1Ldxn2/Inbef7D9nYoCJHRVnCXUja55zKWpXKDjTJeWzX2sQ0y/1TGD7+6eIrc+b65LqoDIzwCv8B99emX7wBc/v428DDmHutE1Hrx+C62Vw+Hpnq0Ma/hJutRwsrMlI3Mt57n+Msqwhu5FyvDb9uTsGACg1/q4qf9xFNC53vQ9huwnot71QwdSrTcMwH7LWu8AN8MUEaSAsE7OjlFr/J+Srsw5v6ipao027hxesS37pV3Fy4flUJ9tqAIkfPH0+RvbepkOeglSRGltyzyGrh/h64/P4U4yJLkzBqk12thZ3Rj6Ao70BmrwgDN8P4OK0bRFz3XNno79g+3Ax4pT+/u57e8oD+7QD2Fr+N3dU3N5s6ejmNUCvYemLdpK8AtcZZ1KytW6cONWoH3Dbu8n97cL9Xt0td4wwpYQujG3MV/I3DtoEVFIcTIUWYeMQcF6DS9hCxT586L5Ouq0NbYpovWnX7lqw1zpXtQCRNAi1BA351YcGbxr1Fwf9G7bDiuRLxsyK8oU8ihmNTPEsIWozw63B7J1RvP47qpjnVUcgYaV+AkMmqIGlSnksX+w7Xvl+81oxiF8YMQ/xkUtQ4a29ScbgebsVuMSvBirkwnj3t5HY1D44xa2m9T+P8At/DQErkptASKNoRMREREREREREREREREREREREVGM/gGXcj0vhwwuiwAAAABJRU5ErkJggg==",
+     "format": "png"
+    }
+   },
+   "last_frame_path": "art/raw/swam/_first/swimmer_f0.png",
+   "picked": false,
+   "note": "gentler prompt, rejected (arms fold in front of the face instead of sweeping)"
+  },
+  {
+   "id": "swam/kelp16_a",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "tall kelp seaweed swaying slowly and continuously from side to side in a gentle underwater current, a slow wave travels up the stem, the blades ripple, the base stays fixed at the bottom. Same colours, seamless loop.",
+   "first_frame": "art/raw/swam/_first/kelp_f0.png",
+   "no_background": true,
+   "seed": 624,
+   "extra": {
+    "frame_count": 16,
+    "last_frame": {
+     "type": "base64",
+     "base64": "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",
+     "format": "png"
+    }
+   },
+   "last_frame_path": "art/raw/swam/_first/kelp_f0.png",
+   "picked": false,
+   "note": "rejected: blob artefacts in frames 7-12"
+  },
+  {
+   "id": "swam/sleeper8_b",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "limp unconscious body drifting weightlessly underwater in exactly the same spot: the chest rises and falls slowly as if breathing, the hanging arms and legs sway very slowly back and forth like seaweed in a current, the hair billows gently. Very slow, subtle, same character, same colours, seamless loop.",
+   "first_frame": "art/raw/swam/_first/sleeper_f0.png",
+   "no_background": true,
+   "seed": 625,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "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",
+     "format": "png"
+    }
+   },
+   "last_frame_path": "art/raw/swam/_first/sleeper_f0.png",
+   "picked": false,
+   "note": "alternative seed, rejected (legs rearrange erratically)"
+  },
+  {
+   "id": "swam/angler8_b",
+   "endpoint": "animate-with-text-v3",
+   "prompt": "anglerfish hovering in place: the tail fin sweeps slowly from side to side, the small fins wave, the lower jaw opens and closes slightly, the glowing lure on its stalk swings gently back and forth. Same size, same colours, seamless idle loop.",
+   "first_frame": "art/raw/swam/_first/angler_f0.png",
+   "no_background": true,
+   "seed": 626,
+   "extra": {
+    "frame_count": 8,
+    "last_frame": {
+     "type": "base64",
+     "base64": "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",
+     "format": "png"
+    }
+   },
+   "last_frame_path": "art/raw/swam/_first/angler_f0.png",
+   "picked": false,
+   "note": "rejected: eye/teeth flicker, hitch at the loop point"
   }
  ]
 }
